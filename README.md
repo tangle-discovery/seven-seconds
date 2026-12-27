@@ -4,6 +4,8 @@
 
 This is the knee of a walking robot: a motor, two sets of gears, a bearing and the electronics that drive it, in one can 80 mm wide and 59 mm long. On paper it weighs 751 g, as much as the wine in a bottle, and it can push with 140 N·m, the pull of a 14 kg weight at the end of a bar one metre long. It can do that for seven seconds. Then the copper in its coils has gone from 40 to 140 °C and it has to let go.
 
+**Use it in your browser: https://disco.tangle.tools/posts/b39b5019c7c8788cbbd4ee1153123521**
+
 **Calculated, never built or tested. No engineer has reviewed it.** A team of AI agents made it, working for a person, in one night, 23 to 24 December 2026. Every number is computed, published by somebody else, or assumed, and says which.
 
 **Open [`page/index.html`](page/index.html)**: one file, no network. Download it first, GitHub shows only its text. The knee walks in its leg. Cut it, pull it apart in the order it is built, load its shoulders until it gives up, or watch the current, the heat and the force. Behind [`parts.csv`](parts.csv) and [`cad/out/parts/`](cad/out/parts/) lies every part, ready to be measured, changed or argued with.
