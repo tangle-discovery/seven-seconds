@@ -1,0 +1,136 @@
+{
+ "group": "Kollmorgen",
+ "results": {
+  "kM": {
+   "predicted": 0.29039399321803705,
+   "low": 0.261677219008085,
+   "high": 0.32127039272668,
+   "target": 0.2049847722393056,
+   "target_kind": "published",
+   "spent": false
+  },
+  "kT": {
+   "predicted": 0.16263455967290594,
+   "low": 0.16263455967290594,
+   "high": 0.16263455967290597,
+   "target": 0.16263455967290594,
+   "target_kind": "published",
+   "spent": true
+  },
+  "R_LL": {
+   "predicted": 0.41698824657945405,
+   "low": 0.34081153278757415,
+   "high": 0.5149016287917442,
+   "target": 0.8434266660128475,
+   "target_kind": "published",
+   "spent": false
+  },
+  "L_LL": {
+   "predicted": 0.0007458569876483353,
+   "low": 0.0006788711784632103,
+   "high": 0.0009658489491290887,
+   "target": 0.00113,
+   "target_kind": "published",
+   "spent": false
+  },
+  "T_at_Ipk": {
+   "predicted": 3.3330182657727363,
+   "low": 3.1894567732753596,
+   "high": 3.4452922378756505,
+   "target": 3.17,
+   "target_kind": "published",
+   "spent": false
+  },
+  "J_kgcm2": {
+   "predicted": 0.6074423126210999,
+   "low": 0.5960000273200725,
+   "high": 0.6107637569021261,
+   "target": 0.593,
+   "target_kind": "published",
+   "spent": false
+  },
+  "mass_g": {
+   "predicted": 310.1236336334776,
+   "low": 295.229571950304,
+   "high": 316.991119491469,
+   "target": 295,
+   "target_kind": "published",
+   "spent": false
+  },
+  "Tcont": {
+   "predicted": 1.4242269684031292,
+   "low": 1.2872401134322,
+   "high": 1.5601633498867475,
+   "target": 1.21,
+   "target_kind": "published",
+   "spent": false
+  },
+  "Tcont_60": {
+   "predicted": 1.0821283513547724,
+   "low": 0.9781457437546959,
+   "high": 1.191539103438046,
+   "target": 0.96,
+   "target_kind": "published",
+   "spent": false
+  },
+  "Rth_wa": {
+   "predicted": 2.6771967713651454,
+   "low": 2.622580132288181,
+   "high": 2.7234226582879266,
+   "target": 1.93,
+   "target_kind": "published",
+   "spent": false
+  },
+  "cogging_pp": {
+   "predicted": 0.2502456361969801,
+   "low": 0.5139288142716854,
+   "high": 1.2067643655202254,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "sat_ratio": {
+   "predicted": 0.8233740775130276,
+   "low": 0.7879092819356124,
+   "high": 0.8511097425582139,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "turns_eff": {
+   "predicted": 27.94944964153626,
+   "low": 25.94363813223643,
+   "high": 29.829961765677464,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "B_tooth": {
+   "predicted": 1.575606328857342,
+   "low": 1.4926057976307054,
+   "high": 1.6821251850517869,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "copper_g": {
+   "predicted": 97.61674119309791,
+   "low": 77.31146196416088,
+   "high": 106.17606408481583,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "magnet_g": {
+   "predicted": 54.2430227192821,
+   "low": 53.059755021627105,
+   "high": 55.794824016678554,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  }
+ },
+ "note": "ring magnet, material not named: sintered or hot-pressed radial ring assumed (Br 1.25); a bonded ring (Br about 0.72) is solved as the stated alternative. Peak torque at 'peak current', limit not stated",
+ "thermal_error": null,
+ "seconds": 38.2
+}

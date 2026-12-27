@@ -1,0 +1,90 @@
+{
+ "body_kg_per_leg": 20.3,
+ "from_knee_deg": 20,
+ "to_knee_deg": 110,
+ "wires_open": {
+  "seconds": 0.26,
+  "knee_speed_at_the_end_rad_s": 8.19,
+  "top_knee_speed_rad_s": 8.19,
+  "body_speed_at_the_end_m_s": 2.35,
+  "heat_per_knee_J": 0
+ },
+ "wires_joined": {
+  "seconds": 3.15,
+  "knee_speed_at_the_end_rad_s": 0.94,
+  "top_knee_speed_rad_s": 0.94,
+  "body_speed_at_the_end_m_s": 0.27,
+  "heat_per_knee_J": 57
+ },
+ "wires_joined_copper_at_120C": {
+  "seconds": 2.33,
+  "knee_speed_at_the_end_rad_s": 1.26,
+  "top_knee_speed_rad_s": 1.26,
+  "body_speed_at_the_end_m_s": 0.36,
+  "heat_per_knee_J": 56
+ },
+ "one_leg_wires_open": {
+  "seconds": 0.25,
+  "knee_speed_at_the_end_rad_s": 8.24,
+  "top_knee_speed_rad_s": 8.24,
+  "body_speed_at_the_end_m_s": 2.36,
+  "heat_per_knee_J": 0
+ },
+ "one_leg_wires_joined": {
+  "seconds": 1.55,
+  "knee_speed_at_the_end_rad_s": 2.05,
+  "top_knee_speed_rad_s": 2.05,
+  "body_speed_at_the_end_m_s": 0.59,
+  "heat_per_knee_J": 107
+ },
+ "joined_a_tenth_of_a_second_late": {
+  "seconds": 1.68,
+  "knee_speed_at_the_end_rad_s": 0.94,
+  "top_knee_speed_rad_s": 6.35,
+  "body_speed_at_the_end_m_s": 0.27,
+  "heat_per_knee_J": 57
+ },
+ "strongest_brake_Nm": 115,
+ "at_knee_speed_rad_s": 3.36,
+ "brake_Nm_at_knee_speed": {
+  "0.5 rad/s": 30.8,
+  "1.0 rad/s": 59.0,
+  "2.0 rad/s": 100.8,
+  "5.0 rad/s": 102.0,
+  "8.0 rad/s": 74.6,
+  "12.0 rad/s": 52.8,
+  "20.0 rad/s": 32.9
+ },
+ "by_hand_straight_line_iron": {
+  "strongest_brake_Nm": 132,
+  "at_knee_speed_rad_s": 4.06
+ },
+ "magnets_with_wires_joined": {
+  "steady, 20 rad/s": {
+   "A": 106,
+   "share_of_magnet_past_its_knee_percent": {
+    "80 C": 0.0,
+    "100 C": 0.0,
+    "120 C": 0.0
+   }
+  },
+  "first swing, joined at 8 rad/s": {
+   "A": 121,
+   "share_of_magnet_past_its_knee_percent": {
+    "80 C": 0.0,
+    "100 C": 0.0,
+    "120 C": 0.0
+   }
+  },
+  "first swing, joined at 20 rad/s": {
+   "A": 161,
+   "share_of_magnet_past_its_knee_percent": {
+    "80 C": 0.0,
+    "100 C": 0.0,
+    "120 C": 2.77
+   }
+  }
+ },
+ "largest_current_that_spares_the_magnets_at_120_C_A": 127,
+ "kind": "computed: flux from knee/em.py field solves with the iron saturated, magnets at 60 C; no friction, no gear loss, knees straight above ankles; the current's first swing is in the magnet check only"
+}

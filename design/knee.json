@@ -1,0 +1,129 @@
+{
+ "version": 7,
+ "name": "the knee",
+ "_kind": "chosen by the search, computed, not built. Every CAD dimension follows from this file and design/spec.json; nothing else holds a size.",
+ "_source": "analysis/search/freeze.py: search round 2 section 353, then gap set to 0.40 mm and tuned again (try 2 of 72), stage two with three planets, stack set for 4.3 s of 140 N·m standing dead still at copper fill 0.45; version 3: stack 15.05 to 15.35 mm so that the hold is 4.0 s with the lower field code's torque (0.96 of ours); version 4: 15 to 14 turns, because 42 V at 20 rad/s asked for too much field weakening; version 5: ring 2 outside 67.1 to 67.7 mm, because the housing only guides that ring and its rim bends when hot; version 6: 24 loose teeth with 0.02 mm of air in each yoke joint, 24 AWG wire (fill 0.445), stack 15.35 to 15.55 mm; version 7: ring 2 carburised instead of nitrided, because its rim bends both ways at every planet and a nitrided one reaches 0.8 at the peak; still version 7: joint screws 10 to 8, because two of ten met the disc screws' scallops and kept 1.0 mm of thread",
+ "motor": {
+  "type": "in",
+  "slots": 24,
+  "poles": 28,
+  "stator_od_mm": 77.25,
+  "stator_id_mm": 61.03,
+  "rotor_od_mm": 60.23,
+  "rotor_id_mm": 52.87,
+  "gap_mm": 0.4,
+  "magnet_t_mm": 2.42,
+  "magnet_arc": 0.807,
+  "magnet_shape": "parallel",
+  "magnet_grade": "N48SH",
+  "tooth_w_mm": 2.45,
+  "yoke_t_mm": 1.43,
+  "back_iron_mm": 1.26,
+  "slot_open_mm": 2.56,
+  "tip_h_mm": 0.45,
+  "tip_taper_mm": 0.28,
+  "lam": "NO20",
+  "lam_t_mm": 0.2,
+  "stack_mm": 15.55,
+  "magnet_len_mm": 16.55,
+  "fill": 0.445,
+  "turns": 14,
+  "parallel": 2,
+  "slot_liner_mm": 0.25,
+  "strands": 3,
+  "strand_mm": 0.511,
+  "connection": "star",
+  "yoke_joint_mm": 0.02
+ },
+ "gear": {
+  "kind": "planetary2",
+  "ratio": 25.8522,
+  "material": "18CrNiMo7-6",
+  "sun_bore_mm": 6.5,
+  "stage1": {
+   "m_mm": 0.5,
+   "z_sun": 19,
+   "z_planet": 30,
+   "z_ring": 80,
+   "planets": 3,
+   "face_mm": 4.0,
+   "x_sun": 0.378,
+   "x_planet": 0.158,
+   "x_ring": 0.158,
+   "centre_mm": 12.5,
+   "od_mm": 44.20801930150115
+  },
+  "stage2": {
+   "m_mm": 0.6,
+   "z_sun": 26,
+   "z_planet": 38,
+   "z_ring": 103,
+   "planets": 3,
+   "face_mm": 8.0,
+   "x_sun": 0.359,
+   "x_planet": 0.169,
+   "x_ring": 0.169,
+   "centre_mm": 19.5,
+   "od_mm": 67.7,
+   "ring_material": "18CrNiMo7-6",
+   "ring_treatment": "low pressure carburised, case 0.16 to 0.20 mm, sleeve and lugs masked, gas quenched; outside and lugs ground; tooth flanks finished hard, roots never touched after the furnace: analysis/gear/ring2_note.md"
+  }
+ },
+ "mech": {
+  "output_bearing": {
+   "id": "RAU5005",
+   "d_mm": 50.0,
+   "D_mm": 61.0,
+   "B_mm": 5.0,
+   "pitch_mm": 54.7,
+   "shoulder_shaft_mm": 52.5,
+   "shoulder_housing_mm": 57.0
+  },
+  "rotor_bearing": {
+   "id": "6700ZZ",
+   "d_mm": 10.0,
+   "D_mm": 15.0,
+   "B_mm": 4.0
+  },
+  "wall_barrel_mm": 1.375,
+  "wall_min_mm": 0.8,
+  "wire_tube_id_mm": 5.0,
+  "wire_tube_wall_mm": 0.5,
+  "board_t_mm": 1.2,
+  "bus_plug": {
+   "id": "XT30PW22",
+   "long_mm": 12.5,
+   "wide_mm": 15.5,
+   "high_mm": 5.0,
+   "count": 2
+  },
+  "thigh_screws": {
+   "size": "M2.5",
+   "count": 8
+  },
+  "thigh_dowels": {
+   "d_mm": 3.0,
+   "count": 4
+  },
+  "joint_screws": {
+   "size": "M2",
+   "count": 8
+  },
+  "cover_screws": {
+   "size": "M2",
+   "count": 6
+  },
+  "keeper_screws": {
+   "size": "M2",
+   "count": 12
+  },
+  "shank_screws": {
+   "size": "M4",
+   "count": 6
+  },
+  "shank_dowels": {
+   "d_mm": 4.0,
+   "count": 3
+  }
+ }
+}

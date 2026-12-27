@@ -1,0 +1,69 @@
+{
+ "_about": "Pull of the magnets on the rotor during assembly. Computed, analysis/assembly/pull.py, from design/knee.json version 7.",
+ "section": {
+  "slots": 24,
+  "poles": 28,
+  "stator_od_mm": 77.25,
+  "stator_id_mm": 61.03,
+  "rotor_od_mm": 60.23,
+  "rotor_id_mm": 52.87,
+  "gap_mm": 0.4,
+  "magnet_t_mm": 2.42,
+  "magnet_arc": 0.807,
+  "magnet_shape": "parallel",
+  "magnet_grade": "N48SH",
+  "tooth_w_mm": 2.45,
+  "yoke_t_mm": 1.43,
+  "slot_open_mm": 2.56,
+  "tip_h_mm": 0.45,
+  "tip_taper_mm": 0.28
+ },
+ "stack_mm": 15.55,
+ "gap_mm": 0.4,
+ "side": [
+  {
+   "offset_mm": 0.1,
+   "hand_N": 45.0,
+   "fe_N": 44.5,
+   "fe_cross_N": -0.6,
+   "elements": 14703
+  },
+  {
+   "offset_mm": 0.2,
+   "hand_N": 90.3,
+   "fe_N": 91.5,
+   "fe_cross_N": -0.1,
+   "elements": 23613
+  },
+  {
+   "offset_mm": 0.32,
+   "hand_N": 146.3,
+   "fe_N": 148.3,
+   "fe_cross_N": -0.1,
+   "elements": 35915
+  },
+  {
+   "offset_mm": 0.36,
+   "hand_N": 165.4,
+   "fe_N": 166.8,
+   "fe_cross_N": -0.8,
+   "elements": 35733
+  }
+ ],
+ "kind": "computed",
+ "touching_hand_N": 184.8,
+ "mesh_check": {
+  "offset_mm": 0.2,
+  "N": 90.9,
+  "elements": 53021
+ },
+ "axial": {
+  "hand_N": 64.3,
+  "fe_iron_never_saturates_N": 57.4,
+  "fe_N": 22.2,
+  "centred_side_N": 1.24
+ },
+ "touching_fe_extrapolated_N": 186.0,
+ "stiffness_N_per_mm": 445.0,
+ "scaled_from_stack_mm": 15.05
+}

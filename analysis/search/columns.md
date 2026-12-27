@@ -1,0 +1,108 @@
+# Columns of designs.csv.gz and sheet.csv
+
+Written by knee/compose_all.py. One row is one whole actuator. Lengths mm, otherwise SI unless said.
+
+- `id` design number
+- `round` 1 = wide draw, 2 = bred from the front
+- `sec` cross-section number inside its round
+- `tuned_s` 0 = random draw; else stack was solved for this many seconds of hold
+- `runner` in = rotor inside, out = rotor outside
+- `slots` 
+- `poles` 
+- `r_so` stator outer radius mm
+- `r_si` stator inner radius mm
+- `r_ro` rotor outer radius mm
+- `r_ri` rotor inner radius mm, back iron included
+- `gap` magnetic gap mm
+- `h_mag` magnet thickness mm
+- `mag_arc` magnet width, share of a pole pitch
+- `mag_kind` radial, parallel, bread, flat, halbach
+- `grade` magnet grade
+- `w_tooth` tooth width mm
+- `h_yoke` stator yoke mm
+- `h_back` rotor back iron mm
+- `w_slot_open` slot opening mm
+- `tip_h` straight part of the tooth tip mm
+- `tip_taper` sloped part mm
+- `lam` stator sheet
+- `l_stack` stack length mm
+- `fill` bare copper over whole slot
+- `turns` turns per tooth
+- `paths` parallel paths
+- `strands` wires in hand
+- `strand_mm` bare wire diameter mm
+- `gear` planet1, planet2, compound, wolfrom, cyclo, strain
+- `nested` 1 = first stage sits in the motor's bore
+- `ratio` 
+- `s1_zs` teeth, planets, module mm of stage 1
+- `s1_zp` teeth, planets, module mm of stage 1
+- `s1_zr` teeth, planets, module mm of stage 1
+- `s1_n` teeth, planets, module mm of stage 1
+- `s1_m` teeth, planets, module mm of stage 1
+- `s2_zs` teeth, planets, module mm of stage 2
+- `s2_zp` teeth, planets, module mm of stage 2
+- `s2_zr` teeth, planets, module mm of stage 2
+- `s2_n` teeth, planets, module mm of stage 2
+- `s2_m` teeth, planets, module mm of stage 2
+- `gear_sf` lowest margin of the gear
+- `gear_eta` gear efficiency at peak
+- `r_house` housing outer radius mm
+- `len_total` whole length mm
+- `mass_kg` everything counted, knee/actuator.py
+- `m_motor_g` 
+- `m_gear_g` 
+- `m_other_g` 
+- `T_peak` output torque asked, N·m
+- `Nm_per_kg` 
+- `peak_s` seconds at that torque from walking-warm to 140 C at the hottest copper
+- `still_s` same with the joint perfectly still: one phase carries two thirds of the heat
+- `first_s` the shortest of moving copper, still copper and bridge switches
+- `P_walk_W` copper loss walking, bent-knee robot walk
+- `T_walk_C` hottest copper walking
+- `T_house_walk_C` 
+- `T_shift_C` hottest copper in the hard shift (edge.md demand B)
+- `cont_Nm` output torque held for ever, still 25 C air, copper limit
+- `cost` USD at 10,000, knee/cost.py
+- `k_cu` copper loss W per (N·m output)^2 at 20 C, low torque
+- `T_sat` output N·m of the saturation law
+- `n_sat` 
+- `P_other_stand_W` board and iron, standing
+- `C_w` J/K winding
+- `C_h` J/K body
+- `R_wh` K/W winding to body
+- `R_ha` K/W body to still air
+- `beta` K/W hot spot over mean winding
+- `R_wh_still` K/W, joint still
+- `beta_still` K/W, joint still
+- `fe_h` iron loss W per rad/s of rotor
+- `fe_e` iron and magnet eddy loss W per (rad/s)^2
+- `gear_loss_coeff` gear loss torque over output torque
+- `gear_drag_Nm` gear drag at the output
+- `P_iron_rival` iron W at 3,000 motor rpm
+- `P_gear_rival` gear W at 17.5 N·m, 3,000 motor rpm
+- `kM` N·m/sqrt(W) motor alone, 20 C
+- `T_motor` motor torque at peak, N·m
+- `I_phase_pk` A peak at 140 N·m
+- `I_fw` A peak of field weakening needed at 20 rad/s no load on 42 V
+- `mass_drawn` 1 = the housing mass model of this layout is fitted to our own drawing; 0 = not checked by a drawing (outer runners, other gears)
+- `switch_still_s` seconds until the bridge switches are too hot, joint still
+- `I_bus` A at 140 N·m and 8 rad/s
+- `V_ph_pk` V peak per phase at 140 N·m, 8 rad/s, hot copper
+- `V_ph_noload` V peak per phase at 20 rad/s, cold magnets, field weakened by at most a quarter of the peak ampere-turns
+- `ok_48V` both fit 48 V
+- `ok_42V` both fit 42 V
+- `J_rotor` kg m2
+- `J_reflected` kg m2 at the knee
+- `T_landing` N·m through the gear when a foot lands, knee.motion.impact
+- `rpm_noload` rotor rpm at the no-load speed asked
+- `f_elec_Hz` electrical frequency there
+- `B_tooth` T, no load
+- `lobes` gcd(slots, poles): lobes of the radial pull
+- `f_ring_Hz` ring mode with that many lobes, 0 above 6
+- `knee_rad_s_ring` knee speed at which twice the electrical frequency meets it
+- `T_demag_Nm` output torque at which 1 % of the magnet reaches its knee at 80 C
+- `limit` what stops it first
+- `ok` 1 = fits, holds torque, volts, gear, demagnetisation
+- `front` 1 = no design that works is both lighter and longer lasting (still_s)
+- `front_drawn` the same among designs with mass_drawn = 1: the winner comes from these
+- `chosen` 1 = the machine in design/knee.json, the one that is drawn; its section was tuned after the search (analysis/search/freeze.py)

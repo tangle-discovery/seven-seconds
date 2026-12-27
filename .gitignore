@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+.venv/
+build/
+scratch/
+machines/
+cad/.cache/
+dense/out/
+dense/out_*/
+dense/parts_*.csv
+dense/state_*.json
+*.frd
+*.sta
+*.cvg

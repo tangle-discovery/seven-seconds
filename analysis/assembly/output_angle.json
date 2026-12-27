@@ -1,0 +1,165 @@
+{
+ "_about": "The output angle: the drawn copper half-moon over the drawn coils, read by an IPS2550. analysis/assembly/output_angle.py, design version 7. Nothing was built.",
+ "kind": "computed; chip figures published",
+ "drawn": {
+  "target_r": [
+   10.6,
+   13.25
+  ],
+  "target_deg": [
+   172,
+   368
+  ],
+  "copper_mm": 0.035,
+  "send_outer": [
+   13.66,
+   13.42,
+   13.18
+  ],
+  "send_inner": [
+   9.72,
+   9.48,
+   9.24
+  ],
+  "receive": [
+   10.1,
+   12.8
+  ],
+  "trace_mm": 0.12,
+  "gap_mm": 1.3
+ },
+ "chip": {
+  "part": "IPS2550DE1R",
+  "datasheet": "https://www.renesas.com/en/document/dst/ips2550-datasheet",
+  "pages": "supply and temperature 10, accuracy 11, coil limits 14 and 15, output 17 and 18",
+  "figures": {
+   "share_of_a_turn_percent": 0.1,
+   "offset_drift_uV_K": 50.0,
+   "noise_mV": 2.0,
+   "noise_most_mV": 5.0,
+   "amplitude_mV": 900.0,
+   "receive_least_mVpp": 8.0,
+   "send_Vpp": 6.0,
+   "send_most_Vpp": 11.0,
+   "loss_least_ohm": 250.0,
+   "MHz": [
+    2.0,
+    5.6
+   ]
+  }
+ },
+ "copper_rule": "3 mm at least from the coils to any copper plane, better 5: https://www.renesas.com/en/document/ppt/slideshow-tutorial-inductive-position-sensor-design-guidelines",
+ "coils": {
+  "outer turns alone": {
+   "shape_error_deg": 3.13,
+   "received_mVpp_a_turn": 34.4,
+   "one_layer": {
+    "uH": 0.697,
+    "at_MHz": 4.0,
+    "reactance_ohm": 17.5,
+    "series_ohm": 1.5,
+    "parallel_ohm": 205,
+    "needs_at_least_ohm": 250.0,
+    "capacitor_pF": 2270
+   },
+   "two_layers": {
+    "uH": 2.67,
+    "at_MHz": 4.0,
+    "reactance_ohm": 67.1,
+    "series_ohm": 3.0,
+    "parallel_ohm": 1500,
+    "needs_at_least_ohm": 250.0,
+    "capacitor_pF": 593
+   }
+  },
+  "inner turns wound against the outer": {
+   "shape_error_deg": 3.14,
+   "received_mVpp_a_turn": 39.0,
+   "one_layer": {
+    "uH": 0.847,
+    "at_MHz": 4.0,
+    "reactance_ohm": 21.3,
+    "series_ohm": 2.56,
+    "parallel_ohm": 177,
+    "needs_at_least_ohm": 250.0,
+    "capacitor_pF": 1869
+   },
+   "two_layers": {
+    "uH": 3.185,
+    "at_MHz": 4.0,
+    "reactance_ohm": 80.1,
+    "series_ohm": 5.12,
+    "parallel_ohm": 1251,
+    "needs_at_least_ohm": 250.0,
+    "capacitor_pF": 497
+   }
+  },
+  "inner turns wound with the outer": {
+   "shape_error_deg": 3.1,
+   "received_mVpp_a_turn": 10.2,
+   "one_layer": {
+    "uH": 1.458,
+    "at_MHz": 4.0,
+    "reactance_ohm": 36.7,
+    "series_ohm": 2.56,
+    "parallel_ohm": 524,
+    "needs_at_least_ohm": 250.0,
+    "capacitor_pF": 1086
+   },
+   "two_layers": {
+    "uH": 5.629,
+    "at_MHz": 4.0,
+    "reactance_ohm": 141.5,
+    "series_ohm": 5.12,
+    "parallel_ohm": 3907,
+    "needs_at_least_ohm": 250.0,
+    "capacitor_pF": 281
+   }
+  }
+ },
+ "needs_at_least_mVpp": 8.0,
+ "error_deg": {
+  "counted_for": "inner turns wound against the outer",
+  "shape_of_the_field": 3.14,
+  "as_built_adds": {
+   "axis 0.2 mm off": 4.13,
+   "gap 0.2 mm smaller": 0.22,
+   "gap 0.2 mm larger": 0.22,
+   "target tipped 0.1 mm at its rim": 5.95
+  },
+  "chip": 0.36,
+  "raw_all_added": 13.8,
+  "after_a_table": {
+   "what": {
+    "axis moves 0.03 mm under load": 0.6,
+    "gap grows 0.05 mm": 0.06,
+    "tips 0.02 mm at the rim": 1.2,
+    "chip offset, 60 K at 50 uV/K": 0.19
+   },
+   "all_added_with_the_chip": 2.4
+  }
+ },
+ "what_it_must_do": {
+  "job": "After a power cut it must tell which turn the motor is in; from there the motor's own encoder gives the fine angle, divided by the gears.",
+  "may_be_wrong_by_deg": 6.96,
+  "raw_is_enough": false,
+  "with_a_table_is_enough": true,
+  "the_table": "step J5: turn the knee slowly by the motor, both ways, and write down what the coils say"
+ },
+ "left_out": "the copper planes of the board near the coils, the switches' noise, and the board's plated holes",
+ "settle": "Etch the coils on a scrap board, hold the half-moon over them on a dividing head, read the chip's starter kit.",
+ "checked_against": {
+  "one period, 65 mm": {
+   "measured_deg": 0.568,
+   "our_sum_deg": 2.171,
+   "what": "their board; target of plain wings assumed, coil shape a plain sine; their figure has the chip's own error in it",
+   "source": "https://www.renesas.com/en/document/rep/ips2200-r99-reference-design-measurement-report"
+  },
+  "three periods, 32 mm": {
+   "measured_deg": 0.082,
+   "our_sum_deg": 0.7,
+   "what": "their board; target of plain wings assumed, coil shape a plain sine; their figure has the chip's own error in it",
+   "source": "https://www.renesas.com/en/document/rep/ips2550-r149-reference-design-measurement-report"
+  }
+ }
+}

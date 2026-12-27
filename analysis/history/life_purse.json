@@ -1,0 +1,75 @@
+{
+ "rule": {
+  "class_C": 200.0,
+  "class_hours": 20000.0,
+  "halves_every_K": 10.0
+ },
+ "copper_before_the_hold_C": 41,
+ "rows": [
+  {
+   "copper_limit_C": 120.0,
+   "seconds": 3.71,
+   "part_of_life_per_hold": 3.1e-10,
+   "of_that_while_cooling_percent": 88,
+   "holds_in_a_life": 3200000000.0,
+   "hottest_switch_C": 58,
+   "magnet_after_C": 41
+  },
+  {
+   "copper_limit_C": 140.0,
+   "seconds": 4.66,
+   "part_of_life_per_hold": 7.4e-10,
+   "of_that_while_cooling_percent": 80,
+   "holds_in_a_life": 1400000000.0,
+   "hottest_switch_C": 60,
+   "magnet_after_C": 42
+  },
+  {
+   "copper_limit_C": 160.0,
+   "seconds": 5.62,
+   "part_of_life_per_hold": 2.2e-09,
+   "of_that_while_cooling_percent": 73,
+   "holds_in_a_life": 450000000.0,
+   "hottest_switch_C": 62,
+   "magnet_after_C": 42
+  },
+  {
+   "copper_limit_C": 180.0,
+   "seconds": 6.58,
+   "part_of_life_per_hold": 7.4e-09,
+   "of_that_while_cooling_percent": 67,
+   "holds_in_a_life": 130000000.0,
+   "hottest_switch_C": 63,
+   "magnet_after_C": 43
+  },
+  {
+   "copper_limit_C": 200.0,
+   "seconds": 7.55,
+   "part_of_life_per_hold": 2.7e-08,
+   "of_that_while_cooling_percent": 63,
+   "holds_in_a_life": 38000000.0,
+   "hottest_switch_C": 64,
+   "magnet_after_C": 44
+  }
+ ],
+ "hold_time_from_knee_thermal_s": 4.66,
+ "one_hold_a_minute_for_the_design_life": {
+  "holds": 120000,
+  "part_of_life_at_our_limit": 8.9e-05,
+  "at_200_C": 0.0032
+ },
+ "shorter_motor": {
+  "copper_limit_C": 200.0,
+  "seconds": 4.66,
+  "stack_mm": 13.5,
+  "instead_of_mm": 15.55,
+  "grams_saved": 29,
+  "magnets_give_way_at_times_the_peak": 1.54,
+  "before": 1.79
+ },
+ "bent_knee_walk_for_the_design_life": {
+  "copper_C": 82,
+  "part_of_life": 2.8e-05
+ },
+ "kind": "computed from the thermal model; the 10 C rule is published for cotton and paper, its use on enamel and for seconds is assumed"
+}

@@ -1,0 +1,251 @@
+{
+ "kind": "computed: analysis/thermal/sensitivity.py",
+ "design": "the knee v6",
+ "as_designed": {
+  "walk_copper_C": 41.0,
+  "hold_still_s": 4.65,
+  "continuous_still_Nm": 38.5,
+  "stopped_by": "board"
+ },
+ "one_at_a_time": [
+  {
+   "what": "resin between the wires (0.2 to 0.7 W/m/K)",
+   "worst": {
+    "walk_copper_C": 42.0,
+    "hold_still_s": 4.26,
+    "continuous_still_Nm": 38.0,
+    "stopped_by": "copper"
+   },
+   "best": {
+    "walk_copper_C": 40.4,
+    "hold_still_s": 5.33,
+    "continuous_still_Nm": 38.7,
+    "stopped_by": "board"
+   }
+  },
+  {
+   "what": "gap beside the slot liner (0.10 to 0 mm)",
+   "worst": {
+    "walk_copper_C": 41.1,
+    "hold_still_s": 4.63,
+    "continuous_still_Nm": 38.4,
+    "stopped_by": "board"
+   },
+   "best": {
+    "walk_copper_C": 40.9,
+    "hold_still_s": 4.67,
+    "continuous_still_Nm": 38.5,
+    "stopped_by": "board"
+   }
+  },
+  {
+   "what": "bond line stator to housing (0.08 to 0.01 mm)",
+   "worst": {
+    "walk_copper_C": 41.5,
+    "hold_still_s": 4.61,
+    "continuous_still_Nm": 38.2,
+    "stopped_by": "magnet"
+   },
+   "best": {
+    "walk_copper_C": 40.8,
+    "hold_still_s": 4.66,
+    "continuous_still_Nm": 38.6,
+    "stopped_by": "board"
+   }
+  },
+  {
+   "what": "end turns: in air, or potted at 1 W/m/K",
+   "worst": {
+    "walk_copper_C": 41.0,
+    "hold_still_s": 4.65,
+    "continuous_still_Nm": 38.5,
+    "stopped_by": "board"
+   },
+   "best": {
+    "walk_copper_C": 40.3,
+    "hold_still_s": 4.77,
+    "continuous_still_Nm": 38.9,
+    "stopped_by": "board"
+   }
+  },
+  {
+   "what": "heat out of the gears (half to double)",
+   "worst": {
+    "walk_copper_C": 41.1,
+    "hold_still_s": 4.64,
+    "continuous_still_Nm": 38.5,
+    "stopped_by": "board"
+   },
+   "best": {
+    "walk_copper_C": 41.0,
+    "hold_still_s": 4.65,
+    "continuous_still_Nm": 38.5,
+    "stopped_by": "board"
+   }
+  },
+  {
+   "what": "thigh link: a plastic or covered one takes nothing, a big one double",
+   "worst": {
+    "walk_copper_C": 56.6,
+    "hold_still_s": 3.55,
+    "continuous_still_Nm": 26.0,
+    "stopped_by": "board"
+   },
+   "best": {
+    "walk_copper_C": 37.7,
+    "hold_still_s": 4.91,
+    "continuous_still_Nm": 44.3,
+    "stopped_by": "copper"
+   }
+  },
+  {
+   "what": "bolted joint to the thigh (a quarter to double)",
+   "worst": {
+    "walk_copper_C": 43.1,
+    "hold_still_s": 4.49,
+    "continuous_still_Nm": 36.2,
+    "stopped_by": "board"
+   },
+   "best": {
+    "walk_copper_C": 40.6,
+    "hold_still_s": 4.68,
+    "continuous_still_Nm": 39.0,
+    "stopped_by": "board"
+   }
+  },
+  {
+   "what": "knee inside a shell: still air, bare metal inside",
+   "worst": {
+    "walk_copper_C": 57.4,
+    "hold_still_s": 3.5,
+    "continuous_still_Nm": 32.2,
+    "stopped_by": "board"
+   },
+   "best": {
+    "walk_copper_C": 39.6,
+    "hold_still_s": 4.76,
+    "continuous_still_Nm": 38.9,
+    "stopped_by": "board"
+   }
+  },
+  {
+   "what": "motor constant, 10 % off",
+   "worst": {
+    "walk_copper_C": 43.4,
+    "hold_still_s": 3.5,
+    "continuous_still_Nm": 34.6,
+    "stopped_by": "board"
+   },
+   "best": {
+    "walk_copper_C": 39.3,
+    "hold_still_s": 6.04,
+    "continuous_still_Nm": 42.3,
+    "stopped_by": "board"
+   }
+  },
+  {
+   "what": "iron loss, double to half",
+   "worst": {
+    "walk_copper_C": 43.1,
+    "hold_still_s": 4.49,
+    "continuous_still_Nm": 38.5,
+    "stopped_by": "board"
+   },
+   "best": {
+    "walk_copper_C": 40.0,
+    "hold_still_s": 4.73,
+    "continuous_still_Nm": 38.5,
+    "stopped_by": "board"
+   }
+  },
+  {
+   "what": "gear loss, 1.5 times to 0.7",
+   "worst": {
+    "walk_copper_C": 42.6,
+    "hold_still_s": 4.53,
+    "continuous_still_Nm": 38.5,
+    "stopped_by": "board"
+   },
+   "best": {
+    "walk_copper_C": 40.1,
+    "hold_still_s": 4.72,
+    "continuous_still_Nm": 38.5,
+    "stopped_by": "board"
+   }
+  },
+  {
+   "what": "walking torque read from the G1 figure, 20 % off",
+   "worst": {
+    "walk_copper_C": 45.7,
+    "hold_still_s": 4.32,
+    "continuous_still_Nm": 38.5,
+    "stopped_by": "board"
+   },
+   "best": {
+    "walk_copper_C": 37.3,
+    "hold_still_s": 4.92,
+    "continuous_still_Nm": 38.5,
+    "stopped_by": "board"
+   }
+  },
+  {
+   "what": "copper heat capacity, 10 % less fill to 10 % more",
+   "worst": {
+    "walk_copper_C": 41.1,
+    "hold_still_s": 4.11,
+    "continuous_still_Nm": 38.6,
+    "stopped_by": "board"
+   },
+   "best": {
+    "walk_copper_C": 40.9,
+    "hold_still_s": 5.21,
+    "continuous_still_Nm": 38.4,
+    "stopped_by": "board"
+   }
+  }
+ ],
+ "no_way_out_for_the_heat": {
+  "plastic or covered thigh and knee in a shell": {
+   "walk_copper_C": 101.3,
+   "hold_still_s": 1.27,
+   "continuous_still_Nm": 19.6,
+   "stopped_by": "board"
+  },
+  "the same on a 40 C day": {
+   "walk_copper_C": 119.2,
+   "hold_still_s": 0.15,
+   "continuous_still_Nm": 16.6,
+   "stopped_by": "board"
+  },
+  "the same, walking torque 20 % up": {
+   "walk_copper_C": 124.5,
+   "hold_still_s": 0.0,
+   "continuous_still_Nm": 19.6,
+   "stopped_by": "board"
+  },
+  "the same, walking torque 20 % up, 40 C day": {
+   "walk_copper_C": 144.5,
+   "hold_still_s": 0.0,
+   "continuous_still_Nm": 16.6,
+   "stopped_by": "board"
+  }
+ },
+ "all_bad_together": {
+  "walk_copper_C": 173.1,
+  "hold_still_s": 0.0,
+  "continuous_still_Nm": 17.6,
+  "stopped_by": "board"
+ },
+ "all_bad_on_a_40C_day": {
+  "walk_copper_C": 197.1,
+  "hold_still_s": 0.0,
+  "continuous_still_Nm": 14.9,
+  "stopped_by": "board"
+ },
+ "all_good_together": {
+  "walk_copper_C": 30.8,
+  "hold_still_s": 10.44,
+  "continuous_still_Nm": 51.6,
+  "stopped_by": "board"
+ }
+}

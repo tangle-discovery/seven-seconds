@@ -1,0 +1,454 @@
+{
+ "designs": 66291,
+ "rounds": [
+  0,
+  1,
+  2
+ ],
+ "working": 24893,
+ "smallest_ratio_that_works": 12.2,
+ "smallest_ratio_that_holds_5_s": 13.7,
+ "lightest": {
+  "2 s": {
+   "any_gear": {
+    "ratio": 25.2,
+    "gear": "planet2",
+    "mass_g": 666,
+    "holds_still_s": 2.1,
+    "reflected_inertia_kgm2": 0.0372,
+    "landing_torque_Nm": 163
+   },
+   "gear_we_have_drawn": {
+    "ratio": 25.2,
+    "gear": "planet2",
+    "mass_g": 666,
+    "holds_still_s": 2.1,
+    "reflected_inertia_kgm2": 0.0372,
+    "landing_torque_Nm": 163
+   }
+  },
+  "5 s": {
+   "any_gear": {
+    "ratio": 31.2,
+    "gear": "planet2",
+    "mass_g": 727,
+    "holds_still_s": 6.0,
+    "reflected_inertia_kgm2": 0.0613,
+    "landing_torque_Nm": 175
+   },
+   "gear_we_have_drawn": {
+    "ratio": 31.2,
+    "gear": "planet2",
+    "mass_g": 727,
+    "holds_still_s": 6.0,
+    "reflected_inertia_kgm2": 0.0613,
+    "landing_torque_Nm": 175
+   }
+  },
+  "10 s": {
+   "any_gear": {
+    "ratio": 52.4,
+    "gear": "wolfrom",
+    "mass_g": 762,
+    "holds_still_s": 19.2,
+    "reflected_inertia_kgm2": 0.1145,
+    "landing_torque_Nm": 195
+   },
+   "gear_we_have_drawn": {
+    "ratio": 25.2,
+    "gear": "planet2",
+    "mass_g": 772,
+    "holds_still_s": 11.7,
+    "reflected_inertia_kgm2": 0.0555,
+    "landing_torque_Nm": 172
+   }
+  }
+ },
+ "predictions": {
+  "P1": {
+   "said": "26 to 36 for 2 s; a fifth or more higher for 10 s",
+   "found": {
+    "ratio_2s": 25.2,
+    "ratio_5s": 31.2,
+    "ratio_10s": 25.2,
+    "climbs_percent": 0
+   },
+   "hit": {
+    "place": false,
+    "climb": false
+   }
+  },
+  "P2": {
+   "said": "below 12 none holds 5 s",
+   "found": {
+    "working_designs_below_12": 0,
+    "drawn_at_random_below_12": 3733,
+    "longest_hold_of_those_that_fail_s": 7.1,
+    "what_stops_them": {
+     "saturation": 2967,
+     "length": 762,
+     "volts": 4
+    }
+   },
+   "hit": true
+  },
+  "P3": {
+   "said": "at 15 the 5 s machine weighs at least 25 percent more than the best",
+   "found": {
+    "over_the_best_percent": 15
+   },
+   "hit": false
+  },
+  "P4": {
+   "said": "reflected inertia rises nearer the first power of the ratio than the square",
+   "found": {
+    "power": 1.48
+   },
+   "hit": true
+  },
+  "P5": {
+   "said": "landing torque with rubber changes by less than 30 percent from 15 to 35",
+   "found": {
+    "lowest_Nm": 153,
+    "highest_Nm": 175,
+    "change_percent": 14
+   },
+   "hit": true
+  }
+ },
+ "lightest_at_each_ratio": {
+  "2 s": {
+   "10": null,
+   "12": null,
+   "15": {
+    "ratio": 15.6,
+    "gear": "planet2",
+    "mass_g": 739,
+    "holds_still_s": 2.0,
+    "reflected_inertia_kgm2": 0.0218,
+    "landing_torque_Nm": 155
+   },
+   "17.5": {
+    "ratio": 18.2,
+    "gear": "planet2",
+    "mass_g": 712,
+    "holds_still_s": 2.0,
+    "reflected_inertia_kgm2": 0.0258,
+    "landing_torque_Nm": 157
+   },
+   "20": {
+    "ratio": 20.4,
+    "gear": "planet2",
+    "mass_g": 689,
+    "holds_still_s": 2.0,
+    "reflected_inertia_kgm2": 0.0293,
+    "landing_torque_Nm": 159
+   },
+   "22.5": {
+    "ratio": 21.9,
+    "gear": "planet2",
+    "mass_g": 677,
+    "holds_still_s": 2.1,
+    "reflected_inertia_kgm2": 0.0318,
+    "landing_torque_Nm": 160
+   },
+   "25": {
+    "ratio": 25.2,
+    "gear": "planet2",
+    "mass_g": 666,
+    "holds_still_s": 2.1,
+    "reflected_inertia_kgm2": 0.0372,
+    "landing_torque_Nm": 163
+   },
+   "27.5": {
+    "ratio": 28.8,
+    "gear": "planet2",
+    "mass_g": 676,
+    "holds_still_s": 2.0,
+    "reflected_inertia_kgm2": 0.0431,
+    "landing_torque_Nm": 166
+   },
+   "30": {
+    "ratio": 31.2,
+    "gear": "planet2",
+    "mass_g": 675,
+    "holds_still_s": 2.1,
+    "reflected_inertia_kgm2": 0.0476,
+    "landing_torque_Nm": 168
+   },
+   "33": {
+    "ratio": 31.2,
+    "gear": "planet2",
+    "mass_g": 675,
+    "holds_still_s": 2.1,
+    "reflected_inertia_kgm2": 0.0476,
+    "landing_torque_Nm": 168
+   },
+   "40": {
+    "ratio": 41.1,
+    "gear": "wolfrom",
+    "mass_g": 755,
+    "holds_still_s": 6.0,
+    "reflected_inertia_kgm2": 0.0907,
+    "landing_torque_Nm": 186
+   },
+   "52": {
+    "ratio": 52.4,
+    "gear": "wolfrom",
+    "mass_g": 670,
+    "holds_still_s": 2.8,
+    "reflected_inertia_kgm2": 0.1113,
+    "landing_torque_Nm": 194
+   }
+  },
+  "5 s": {
+   "10": null,
+   "12": null,
+   "15": {
+    "ratio": 15.6,
+    "gear": "planet2",
+    "mass_g": 836,
+    "holds_still_s": 6.0,
+    "reflected_inertia_kgm2": 0.0189,
+    "landing_torque_Nm": 153,
+    "rubber_sole": {
+     "teeth_Nm": 153,
+     "foot_N": 1567
+    },
+    "steel_sole": {
+     "teeth_Nm": 337,
+     "foot_N": 4182
+    }
+   },
+   "17.5": {
+    "ratio": 18.2,
+    "gear": "planet2",
+    "mass_g": 800,
+    "holds_still_s": 5.9,
+    "reflected_inertia_kgm2": 0.0337,
+    "landing_torque_Nm": 161,
+    "rubber_sole": {
+     "teeth_Nm": 162,
+     "foot_N": 1630
+    },
+    "steel_sole": {
+     "teeth_Nm": 422,
+     "foot_N": 4694
+    }
+   },
+   "20": {
+    "ratio": 20.4,
+    "gear": "planet2",
+    "mass_g": 768,
+    "holds_still_s": 5.9,
+    "reflected_inertia_kgm2": 0.0382,
+    "landing_torque_Nm": 164,
+    "rubber_sole": {
+     "teeth_Nm": 164,
+     "foot_N": 1648
+    },
+    "steel_sole": {
+     "teeth_Nm": 442,
+     "foot_N": 4846
+    }
+   },
+   "22.5": {
+    "ratio": 21.9,
+    "gear": "planet2",
+    "mass_g": 749,
+    "holds_still_s": 5.2,
+    "reflected_inertia_kgm2": 0.0435,
+    "landing_torque_Nm": 166,
+    "rubber_sole": {
+     "teeth_Nm": 167,
+     "foot_N": 1670
+    },
+    "steel_sole": {
+     "teeth_Nm": 462,
+     "foot_N": 5020
+    }
+   },
+   "25": {
+    "ratio": 25.2,
+    "gear": "planet2",
+    "mass_g": 729,
+    "holds_still_s": 5.9,
+    "reflected_inertia_kgm2": 0.0481,
+    "landing_torque_Nm": 168,
+    "rubber_sole": {
+     "teeth_Nm": 169,
+     "foot_N": 1688
+    },
+    "steel_sole": {
+     "teeth_Nm": 478,
+     "foot_N": 5161
+    }
+   },
+   "27.5": {
+    "ratio": 28.8,
+    "gear": "planet2",
+    "mass_g": 734,
+    "holds_still_s": 6.1,
+    "reflected_inertia_kgm2": 0.0563,
+    "landing_torque_Nm": 172,
+    "rubber_sole": {
+     "teeth_Nm": 173,
+     "foot_N": 1720
+    },
+    "steel_sole": {
+     "teeth_Nm": 503,
+     "foot_N": 5400
+    }
+   },
+   "30": {
+    "ratio": 31.2,
+    "gear": "planet2",
+    "mass_g": 727,
+    "holds_still_s": 6.0,
+    "reflected_inertia_kgm2": 0.0613,
+    "landing_torque_Nm": 175,
+    "rubber_sole": {
+     "teeth_Nm": 175,
+     "foot_N": 1738
+    },
+    "steel_sole": {
+     "teeth_Nm": 516,
+     "foot_N": 5537
+    }
+   },
+   "33": {
+    "ratio": 31.2,
+    "gear": "planet2",
+    "mass_g": 727,
+    "holds_still_s": 6.0,
+    "reflected_inertia_kgm2": 0.0613,
+    "landing_torque_Nm": 175,
+    "rubber_sole": {
+     "teeth_Nm": 175,
+     "foot_N": 1738
+    },
+    "steel_sole": {
+     "teeth_Nm": 516,
+     "foot_N": 5537
+    }
+   },
+   "40": {
+    "ratio": 41.1,
+    "gear": "wolfrom",
+    "mass_g": 755,
+    "holds_still_s": 6.0,
+    "reflected_inertia_kgm2": 0.0907,
+    "landing_torque_Nm": 186,
+    "rubber_sole": {
+     "teeth_Nm": 187,
+     "foot_N": 1838
+    },
+    "steel_sole": {
+     "teeth_Nm": 576,
+     "foot_N": 6206
+    }
+   },
+   "52": {
+    "ratio": 52.4,
+    "gear": "wolfrom",
+    "mass_g": 762,
+    "holds_still_s": 19.2,
+    "reflected_inertia_kgm2": 0.1145,
+    "landing_torque_Nm": 195,
+    "rubber_sole": {
+     "teeth_Nm": 196,
+     "foot_N": 1908
+    },
+    "steel_sole": {
+     "teeth_Nm": 611,
+     "foot_N": 6626
+    }
+   }
+  },
+  "10 s": {
+   "10": null,
+   "12": null,
+   "15": {
+    "ratio": 15.6,
+    "gear": "planet2",
+    "mass_g": 903,
+    "holds_still_s": 13.1,
+    "reflected_inertia_kgm2": 0.022,
+    "landing_torque_Nm": 155
+   },
+   "17.5": {
+    "ratio": 16.9,
+    "gear": "planet2",
+    "mass_g": 878,
+    "holds_still_s": 11.4,
+    "reflected_inertia_kgm2": 0.0357,
+    "landing_torque_Nm": 162
+   },
+   "20": {
+    "ratio": 20.4,
+    "gear": "planet2",
+    "mass_g": 804,
+    "holds_still_s": 10.1,
+    "reflected_inertia_kgm2": 0.0282,
+    "landing_torque_Nm": 158
+   },
+   "22.5": {
+    "ratio": 23.8,
+    "gear": "planet2",
+    "mass_g": 785,
+    "holds_still_s": 11.5,
+    "reflected_inertia_kgm2": 0.052,
+    "landing_torque_Nm": 170
+   },
+   "25": {
+    "ratio": 25.2,
+    "gear": "planet2",
+    "mass_g": 772,
+    "holds_still_s": 11.7,
+    "reflected_inertia_kgm2": 0.0555,
+    "landing_torque_Nm": 172
+   },
+   "27.5": {
+    "ratio": 26.4,
+    "gear": "planet2",
+    "mass_g": 773,
+    "holds_still_s": 10.1,
+    "reflected_inertia_kgm2": 0.0377,
+    "landing_torque_Nm": 163
+   },
+   "30": {
+    "ratio": 31.3,
+    "gear": "planet2",
+    "mass_g": 774,
+    "holds_still_s": 10.2,
+    "reflected_inertia_kgm2": 0.0669,
+    "landing_torque_Nm": 177
+   },
+   "33": {
+    "ratio": 31.3,
+    "gear": "planet2",
+    "mass_g": 774,
+    "holds_still_s": 10.2,
+    "reflected_inertia_kgm2": 0.0669,
+    "landing_torque_Nm": 177
+   },
+   "40": {
+    "ratio": 41.1,
+    "gear": "wolfrom",
+    "mass_g": 883,
+    "holds_still_s": 47.1,
+    "reflected_inertia_kgm2": 0.163,
+    "landing_torque_Nm": 208
+   },
+   "52": {
+    "ratio": 52.4,
+    "gear": "wolfrom",
+    "mass_g": 762,
+    "holds_still_s": 19.2,
+    "reflected_inertia_kgm2": 0.1145,
+    "landing_torque_Nm": 195
+   }
+  }
+ },
+ "kind": "computed by the design search (knee/compose_all.py); masses of gears we have not drawn (mass_drawn = 0) come from a model no drawing has checked; soles assumed"
+}

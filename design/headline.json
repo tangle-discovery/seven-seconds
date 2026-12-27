@@ -1,0 +1,350 @@
+{
+ "_what": "python -m knee.headline --write. Headline numbers of design/knee.json, each with its kind and its script",
+ "design": "the knee",
+ "numbers": {
+  "mass_g": {
+   "value": 751.4,
+   "unit": "g",
+   "kind": "computed",
+   "from": "cad/build.py -> cad/out/masses.json",
+   "what": "every drawn part, screw, wire, glue and grease; the cable to the next joint is not in it",
+   "tol": 0.005
+  },
+  "diameter_mm": {
+   "value": 80.0,
+   "unit": "mm",
+   "kind": "computed",
+   "from": "cad/build.py",
+   "what": "outside diameter",
+   "tol": 0.001
+  },
+  "length_mm": {
+   "value": 59.04,
+   "unit": "mm",
+   "kind": "computed",
+   "from": "cad/build.py",
+   "what": "whole length",
+   "tol": 0.002
+  },
+  "peak_Nm": {
+   "value": 140.0,
+   "unit": "N·m",
+   "kind": "chosen",
+   "from": "design/spec.json",
+   "what": "output torque asked for; the lines below say for how long and how hot",
+   "tol": 0.0
+  },
+  "Nm_per_kg": {
+   "value": 186.3189,
+   "unit": "N·m/kg",
+   "kind": "computed",
+   "from": "peak_Nm / mass_g",
+   "what": "everything counted",
+   "tol": 0.005
+  },
+  "mass_if_wrong_g": {
+   "value": 826.6144,
+   "unit": "g",
+   "kind": "computed",
+   "from": "analysis/mass/g1.py",
+   "what": "what it would weigh if we are as wrong about ours as about the Unitree G1 knee, which our mass model calls 909 g and a scale about 1000 g",
+   "tol": 0.01
+  },
+  "Nm_per_kg_if_wrong": {
+   "value": 169.3655,
+   "unit": "N·m/kg",
+   "kind": "computed",
+   "from": "analysis/mass/g1.py",
+   "what": "and torque per kilogram then",
+   "tol": 0.01
+  },
+  "motor_kM": {
+   "value": 0.3154,
+   "unit": "N·m/sqrt(W)",
+   "kind": "computed",
+   "from": "knee/em.py",
+   "what": "motor constant at 20 C, low current, end turns counted, field cut by the 5 % found on outside motors",
+   "tol": 0.02
+  },
+  "motor_torque_Nm": {
+   "value": 5.7098,
+   "unit": "N·m",
+   "kind": "computed",
+   "from": "knee/gear.py, knee/em.py",
+   "what": "what the motor must give at the peak",
+   "tol": 0.02
+  },
+  "saturation_factor": {
+   "value": 1.2634,
+   "unit": "-",
+   "kind": "computed",
+   "from": "knee/em.py",
+   "what": "copper heat at the peak over what it would be if iron never saturated",
+   "tol": 0.04
+  },
+  "phase_A": {
+   "value": 84.736,
+   "unit": "A peak",
+   "kind": "computed",
+   "from": "knee/em.py",
+   "what": "phase current at the peak",
+   "tol": 0.02
+  },
+  "volts_need": {
+   "value": 40.1487,
+   "unit": "V",
+   "kind": "computed",
+   "from": "knee/compose_all.py",
+   "what": "bus volts needed for 140 N·m at 8 rad/s hot and for 20 rad/s with no load",
+   "tol": 0.02
+  },
+  "demag_margin": {
+   "value": 1.7021,
+   "unit": "x",
+   "kind": "computed",
+   "from": "knee/em.py",
+   "what": "motor torque at which 1 % of a magnet passes its knee at 80 C, over the torque at the peak",
+   "tol": 0.05
+  },
+  "poles_slots": {
+   "value": "24 slots, 28 poles",
+   "unit": "",
+   "kind": "chosen",
+   "from": "design/knee.json",
+   "what": "",
+   "tol": 0.02
+  },
+  "turns": {
+   "value": 14.0,
+   "unit": "",
+   "kind": "chosen",
+   "from": "design/knee.json",
+   "what": "turns on each tooth",
+   "tol": 0.0
+  },
+  "walk_copper_C": {
+   "value": 40.1764,
+   "unit": "C",
+   "kind": "computed",
+   "from": "knee/thermal.py",
+   "what": "hottest copper after two hours of the G1's own walk, scaled to this robot, still room at 25 C",
+   "tol": 0.03
+  },
+  "walk_heat_W": {
+   "value": 6.9142,
+   "unit": "W",
+   "kind": "computed",
+   "from": "knee/thermal.py",
+   "what": "copper, iron and gear heat in that walk, copper at 20 C",
+   "tol": 0.03
+  },
+  "crouch_copper_C": {
+   "value": 77.9667,
+   "unit": "C",
+   "kind": "computed",
+   "from": "knee/thermal.py",
+   "what": "the same after two hours of walking on bent knees",
+   "tol": 0.03
+  },
+  "hold_still_s": {
+   "value": 7.8416,
+   "unit": "s",
+   "kind": "computed",
+   "from": "knee/thermal.py",
+   "what": "peak torque held dead still, one phase hot, from the walk's temperature to 140 C at the hottest copper",
+   "tol": 0.04
+  },
+  "hold_moving_s": {
+   "value": 13.206,
+   "unit": "s",
+   "kind": "computed",
+   "from": "knee/thermal.py",
+   "what": "the same while the knee creeps and the three phases share the heat",
+   "tol": 0.04
+  },
+  "second_code_torque": {
+   "value": 0.9674,
+   "unit": "x",
+   "kind": "computed",
+   "from": "analysis/second/check_final.py",
+   "what": "torque the second field code gives for the same current, over ours, with the magnet drawn the same way (+1.4 %)",
+   "tol": 0.01
+  },
+  "hold_safe_s": {
+   "value": 7.0454,
+   "unit": "s",
+   "kind": "computed",
+   "from": "knee/thermal.py",
+   "what": "the same dead still hold if the second field code is right; copper fills 44.5% of the slot. This is the one we print",
+   "tol": 0.04
+  },
+  "hold_low_s": {
+   "value": 6.2074,
+   "unit": "s",
+   "kind": "computed",
+   "from": "knee/thermal.py",
+   "what": "the same if our motor torque is 7 % high, the middle of our misses on eight TQ motors at their peak (4 to 12 %)",
+   "tol": 0.04
+  },
+  "hold_coat_s": {
+   "value": 4.2311,
+   "unit": "s",
+   "kind": "computed",
+   "from": "knee/thermal.py",
+   "what": "the printed hold if the winding has only a coat of varnish",
+   "tol": 0.04
+  },
+  "hold_epoxy_s": {
+   "value": 5.1387,
+   "unit": "s",
+   "kind": "computed",
+   "from": "knee/thermal.py",
+   "what": "the printed hold if a plain epoxy without filler goes in instead",
+   "tol": 0.04
+  },
+  "hold_safe_fill_35_s": {
+   "value": 4.8964,
+   "unit": "s",
+   "kind": "computed",
+   "from": "knee/thermal.py",
+   "what": "the same with copper in 35% of the slot",
+   "tol": 0.04
+  },
+  "hold_safe_fill_40_s": {
+   "value": 5.9705,
+   "unit": "s",
+   "kind": "computed",
+   "from": "knee/thermal.py",
+   "what": "the same with copper in 40% of the slot",
+   "tol": 0.04
+  },
+  "hold_safe_fill_55_s": {
+   "value": 10.0341,
+   "unit": "s",
+   "kind": "computed",
+   "from": "knee/thermal.py",
+   "what": "the same with copper in 55% of the slot",
+   "tol": 0.04
+  },
+  "continuous_Nm": {
+   "value": 38.6978,
+   "unit": "N·m",
+   "kind": "computed",
+   "from": "knee/thermal.py",
+   "what": "held for ever, dead still, 25 C air; the board stops it",
+   "tol": 0.03
+  },
+  "gear_ratio": {
+   "value": 25.8522,
+   "unit": ":1",
+   "kind": "computed",
+   "from": "design/knee.json",
+   "what": "",
+   "tol": 0.001
+  },
+  "gear_efficiency": {
+   "value": 0.9508,
+   "unit": "-",
+   "kind": "computed",
+   "from": "knee/gear.py",
+   "what": "at the peak, loss law scaled on a measured gearbox",
+   "tol": 0.01
+  },
+  "gear_margin": {
+   "value": 1.2254,
+   "unit": "x",
+   "kind": "computed",
+   "from": "knee/gear.py",
+   "what": "lowest strength factor of the gears: s1_contact_sun",
+   "tol": 0.02
+  },
+  "lost_motion_arcmin": {
+   "value": 5.773,
+   "unit": "arcmin",
+   "kind": "computed",
+   "from": "knee/gear.py",
+   "what": "tooth play at the output, nominal",
+   "tol": 0.05
+  },
+  "pushes": {
+   "value": 22000.0,
+   "unit": "",
+   "kind": "computed",
+   "from": "knee/gear.py push_life",
+   "what": "full 140 N·m squats until one in a hundred of the weakest tooth (planet 2, tooth root) is expected to crack; allowed stresses assumed",
+   "tol": 0.05
+  },
+  "bearing_flat": {
+   "value": 1.6033,
+   "unit": "x",
+   "kind": "computed",
+   "from": "knee/bearing.py",
+   "what": "crossed roller, hard one-foot landing on a flat foot",
+   "tol": 0.02
+  },
+  "bearing_edge": {
+   "value": 0.7096,
+   "unit": "x",
+   "kind": "computed",
+   "from": "knee/bearing.py",
+   "what": "the same landing on the edge of the sole. Under 1 means dents",
+   "tol": 0.02
+  },
+  "bearing_hours": {
+   "value": 31984.4281,
+   "unit": "h",
+   "kind": "computed",
+   "from": "knee/bearing.py",
+   "what": "walking life nine in ten bearings reach",
+   "tol": 0.05
+  },
+  "rival_Nm_per_kg": {
+   "value": 131,
+   "unit": "N·m/kg",
+   "kind": "published",
+   "from": "a published paper design, 22 December 2026: 140 N·m, 1.07 kg, 80 x 67 mm. Nothing built",
+   "what": "",
+   "tol": 0.0
+  },
+  "rival_walk_W": {
+   "value": 22,
+   "unit": "W",
+   "kind": "published",
+   "from": "same page; its duty is not on file",
+   "what": "",
+   "tol": 0.0
+  },
+  "g1_Nm_per_kg": {
+   "value": 120,
+   "unit": "N·m/kg",
+   "kind": "published",
+   "from": "Unitree G1 knee, 120 N·m in about 1,000 g without its cable; the same page's teardown weighed 1,085.1 g with it",
+   "what": "",
+   "tol": 0.0
+  },
+  "cost_1": {
+   "value": 25749.5404,
+   "unit": "USD",
+   "kind": "computed",
+   "from": "knee/cost.py",
+   "what": "each at 1",
+   "tol": 0.03
+  },
+  "cost_100": {
+   "value": 2126.9822,
+   "unit": "USD",
+   "kind": "computed",
+   "from": "knee/cost.py",
+   "what": "each at 100",
+   "tol": 0.03
+  },
+  "cost_10000": {
+   "value": 347.1785,
+   "unit": "USD",
+   "kind": "computed",
+   "from": "knee/cost.py",
+   "what": "each at 10,000",
+   "tol": 0.03
+  }
+ }
+}

@@ -1,0 +1,359 @@
+{
+ "_about": "Each part backed out the way it came in, against what is there at that moment; then a driver on every screw. analysis/assembly/path_check.py, on cad/out/knee.glb.",
+ "design_version": 7,
+ "kind": "computed",
+ "limit_mm": 0.06,
+ "not_seen": "wires, springing rings, the seal lip, fingers",
+ "moves": [
+  {
+   "step": "H1",
+   "out": "front",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "H3",
+   "out": "front",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "M2",
+   "out": "front",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "M3",
+   "out": "rear",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "M5 ring opened to 17 mm",
+   "out": "rear",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "M7 encoder ring",
+   "out": "rear",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "M7 tube guide",
+   "out": "rear",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "R1 sun into the journal",
+   "out": "front",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "R5 front bearing",
+   "out": "rear",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "G1",
+   "out": "rear",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "G3",
+   "out": "front",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "G4",
+   "out": "rear",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "G5",
+   "out": "front",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "G6 seal",
+   "out": "front",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "G6 keeper",
+   "out": "front",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "G7s",
+   "out": "front",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "G7 planets and pins",
+   "out": "rear",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "G7 rear plate",
+   "out": "rear",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "G10",
+   "out": "rear",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "G9 ring one into its cup",
+   "out": "rear",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "G11",
+   "out": "rear",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "J1",
+   "out": "front",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "J2 tube",
+   "out": "front",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "J3 pad",
+   "out": "rear",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "J3 board, straight in",
+   "out": "rear",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "J3t encoder target",
+   "out": "rear",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "J6 cover",
+   "out": "rear",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "J7",
+   "out": "front",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "G2 planet 1",
+   "out": "sideways",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "G2 planet 2",
+   "out": "sideways",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "step": "G2 planet 3",
+   "out": "sideways",
+   "free": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  }
+ ],
+ "must_fail": [
+  {
+   "move": "rear bearing out through the bearing shoulder",
+   "blocked": true,
+   "overlap_mm": 0.445,
+   "after_moving_mm": 2.8
+  },
+  {
+   "move": "rotor cup out through the bulkhead",
+   "blocked": true,
+   "overlap_mm": 0.884,
+   "after_moving_mm": 15.6
+  },
+  {
+   "move": "board forward into the bulkhead",
+   "blocked": true,
+   "overlap_mm": 1.041,
+   "after_moving_mm": 1.6
+  }
+ ],
+ "drivers": [
+  {
+   "screw": "cover_screw",
+   "count": 6,
+   "driver_mm": 3.0,
+   "reaches": true,
+   "blocked_by": "",
+   "depth_mm": 0.0
+  },
+  {
+   "screw": "joint_screw",
+   "count": 10,
+   "driver_mm": 3.0,
+   "reaches": true,
+   "blocked_by": "",
+   "depth_mm": 0.0
+  },
+  {
+   "screw": "keeper_screw",
+   "count": 12,
+   "driver_mm": 3.0,
+   "reaches": true,
+   "blocked_by": "",
+   "depth_mm": 0.0
+  },
+  {
+   "screw": "flange_screw",
+   "count": 3,
+   "driver_mm": 3.0,
+   "reaches": true,
+   "blocked_by": "",
+   "depth_mm": 0.0
+  },
+  {
+   "screw": "board_screw",
+   "count": 4,
+   "driver_mm": 1.7,
+   "reaches": true,
+   "blocked_by": "",
+   "depth_mm": 0.0
+  },
+  {
+   "screw": "ring1_screw",
+   "count": 6,
+   "driver_mm": 3.0,
+   "reaches": true,
+   "blocked_by": "",
+   "depth_mm": 0.0
+  }
+ ],
+ "blocked": []
+}

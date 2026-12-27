@@ -1,0 +1,129 @@
+{
+ "pairs": [
+  {
+   "slots": 12,
+   "poles": 10,
+   "slots_per_pole": "1 + 1/5",
+   "n": 1,
+   "force_waves_round_the_bore": 2,
+   "noisy_class_1931": true,
+   "relative_static_bulge": 0.11111
+  },
+  {
+   "slots": 12,
+   "poles": 14,
+   "slots_per_pole": "1 - 1/7",
+   "n": 1,
+   "force_waves_round_the_bore": 2,
+   "noisy_class_1931": true,
+   "relative_static_bulge": 0.11111
+  },
+  {
+   "slots": 18,
+   "poles": 16,
+   "slots_per_pole": "1 + 1/8",
+   "n": 1,
+   "force_waves_round_the_bore": 2,
+   "noisy_class_1931": true,
+   "relative_static_bulge": 0.11111
+  },
+  {
+   "slots": 18,
+   "poles": 20,
+   "slots_per_pole": "1 - 1/10",
+   "n": 1,
+   "force_waves_round_the_bore": 2,
+   "noisy_class_1931": true,
+   "relative_static_bulge": 0.11111
+  },
+  {
+   "slots": 24,
+   "poles": 22,
+   "slots_per_pole": "1 + 1/11",
+   "n": 1,
+   "force_waves_round_the_bore": 2,
+   "noisy_class_1931": true,
+   "relative_static_bulge": 0.11111
+  },
+  {
+   "slots": 24,
+   "poles": 26,
+   "slots_per_pole": "1 - 1/13",
+   "n": 1,
+   "force_waves_round_the_bore": 2,
+   "noisy_class_1931": true,
+   "relative_static_bulge": 0.11111
+  },
+  {
+   "slots": 24,
+   "poles": 20,
+   "slots_per_pole": "1 + 1/5",
+   "n": 1,
+   "force_waves_round_the_bore": 4,
+   "noisy_class_1931": true,
+   "relative_static_bulge": 0.00444
+  },
+  {
+   "slots": 24,
+   "poles": 28,
+   "slots_per_pole": "1 - 1/7",
+   "n": 1,
+   "force_waves_round_the_bore": 4,
+   "noisy_class_1931": true,
+   "relative_static_bulge": 0.00444
+  },
+  {
+   "slots": 36,
+   "poles": 40,
+   "slots_per_pole": "1 - 1/10",
+   "n": 1,
+   "force_waves_round_the_bore": 4,
+   "noisy_class_1931": true,
+   "relative_static_bulge": 0.00444
+  },
+  {
+   "slots": 36,
+   "poles": 42,
+   "slots_per_pole": "1 - 1/7",
+   "n": 1,
+   "force_waves_round_the_bore": 6,
+   "noisy_class_1931": true,
+   "relative_static_bulge": 0.00082
+  },
+  {
+   "slots": 21,
+   "poles": 20,
+   "slots_per_pole": "1 + 1/20",
+   "n": 1,
+   "force_waves_round_the_bore": 1,
+   "noisy_class_1931": true,
+   "relative_static_bulge": null
+  },
+  {
+   "slots": 27,
+   "poles": 30,
+   "slots_per_pole": "1 - 1/10",
+   "n": 1,
+   "force_waves_round_the_bore": 3,
+   "noisy_class_1931": true,
+   "relative_static_bulge": 0.01562
+  }
+ ],
+ "ring_modes_Hz": {
+  "2": 603,
+  "3": 1706,
+  "4": 3271,
+  "6": 7761
+ },
+ "pull_frequency_Hz": {
+  "1 rad/s at the knee": 115,
+  "3 rad/s at the knee": 346,
+  "8 rad/s at the knee": 922,
+  "20 rad/s at the knee": 2304
+ },
+ "this_machine_waves": 4,
+ "knee_speed_at_resonance_rad_s": 28.4,
+ "knee_speed_where_a_two_wave_pull_would_ring_rad_s": 5.2,
+ "reading": "Every tooth coil pair used in robot joints has slots per pole = 1 plus or minus 1/d: the class the 1931 paper names as the noisy one. What saves a pair is the number of lobes: four lobes bulge the ring 1/25 as much as two under the same pressure.",
+ "kind": "computed; plain ring formula, teeth and copper as dead mass, winding stiffness left out (raises the frequency)"
+}

@@ -1,0 +1,23 @@
+{
+ "_about": "Screws and cables that belong to the robot's legs. Script: analysis/cost/parts.py",
+ "items": [
+  {
+   "what": "thigh bracket to gear housing",
+   "screw": "ISO 4762 M2.5 x 10",
+   "count": 8,
+   "each_g": 0.58,
+   "all_g": 4.6
+  },
+  {
+   "what": "shank to output flange",
+   "screw": "ISO 4762 M4 x 12",
+   "count": 6,
+   "each_g": 1.99,
+   "all_g": 12.0
+  }
+ ],
+ "screws_g": 16.6,
+ "cable_plug_halves": "not weighed",
+ "kind": "computed from head and shank volume at 7.85 g/cm3; lengths assumed, the thickness of thigh bracket and shank decides them",
+ "say": "Not in the 751 g: the 8 M2.5 and 6 M4 screws that bolt it to thigh and shank, about 17 g, and the cable halves of the plugs."
+}

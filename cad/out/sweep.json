@@ -1,0 +1,81 @@
+{
+ "_kind": "computed: cad/sweep.py, every solid rebuilt; motors scaled by hand, not chosen for torque",
+ "variants": {
+  "60 N·m in 62 x 60, 10 kg robot": {
+   "peak_Nm": 60,
+   "od_mm": 62,
+   "stack_mm": 16.28,
+   "slots": 24,
+   "poles": 28,
+   "ratio": 19.72,
+   "teeth1": [
+    19,
+    21,
+    62
+   ],
+   "teeth2": [
+    24,
+    31,
+    87
+   ],
+   "planets": [
+    3,
+    3
+   ],
+   "bearing": "CRBT305A",
+   "length_mm": 56.75,
+   "parts": 82,
+   "pieces": 242,
+   "broken": [],
+   "mass_g": 459.1,
+   "clashes": [
+    "CLASH motor_housing with rear_cover: 0.062 mm3, about 0.042 mm deep",
+    "CLASH bus_plug_1 with board_screw_3: 4.862 mm3, about 0.473 mm deep",
+    "CLASH bus_plug_1 with wire_power_minus: 10.614 mm3, about 0.737 mm deep",
+    "CLASH bus_plug_2 with board_screw_4: 4.862 mm3, about 0.473 mm deep",
+    "CLASH bus_plug_2 with wire_can_low: 1.69 mm3, about 0.361 mm deep"
+   ],
+   "weakest_joint": "output flange to shank",
+   "weakest_joint_factor": 2.09,
+   "length_limit_mm": 60,
+   "holds_peak_still_s": 3.5,
+   "search_seconds": 81,
+   "seconds": 211
+  },
+  "90 N·m in 70 x 60": {
+   "peak_Nm": 90,
+   "od_mm": 70,
+   "stack_mm": 12.89,
+   "slots": 24,
+   "poles": 28,
+   "ratio": 23.93,
+   "teeth1": [
+    19,
+    27,
+    74
+   ],
+   "teeth2": [
+    27,
+    39,
+    105
+   ],
+   "planets": [
+    3,
+    4
+   ],
+   "bearing": "RAU4005",
+   "length_mm": 55.5,
+   "parts": 82,
+   "pieces": 251,
+   "broken": [],
+   "mass_g": 543.0,
+   "clashes": [],
+   "weakest_joint": "output flange to shank",
+   "weakest_joint_factor": 1.53,
+   "length_limit_mm": 60,
+   "holds_peak_still_s": 4.1,
+   "search_seconds": 55,
+   "seconds": 214
+  }
+ }
+}

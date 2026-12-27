@@ -1,0 +1,334 @@
+{
+ "what": "The headline temperature in a second code: 140 N·m dead still, in a two-dimensional slice through the stator, solved with FEniCSx finite elements.",
+ "kind": "computed: analysis/thermal/slice.py (dolfinx 0.11.0, quadratic elements, own mesh)",
+ "design": "the knee v5",
+ "question": "140 N·m dead still from walking-warm until the hottest copper reaches 140 C, copper heat of our own field code in both",
+ "answer": {
+  "network_s": 4.7,
+  "slice_flat_s": 5.8,
+  "slice_with_end_turns_s": 6.02,
+  "slice_with_end_turns_resin_not_counted_s": 4.49,
+  "gap_pct": 28.2,
+  "gap_same_physics_pct": -4.4,
+  "says": "The slice holds longer than the network, and the reason is one thing: the resin between the wires takes up heat too, and the network counts only its conduction. With that switched off in the slice the two codes agree to a few per cent, the network being the longer."
+ },
+ "resin": {
+  "gaps_to_fill_cm3": 7.79,
+  "plain_epoxy_g": 9.0,
+  "parts_list_epoxy_g": 21.3,
+  "in_the_mass_budget_g": 4.9,
+  "parts_list_epoxy_hold_s": 9.33,
+  "parts_list_epoxy_hold_on_lower_field_code_s": 8.1,
+  "says": "The heat counted above is that of a winding with no voids, end turns included, in plain epoxy (0.35 W/m/K). The mass budget holds 5.5 % of the copper's mass, less than either epoxy needs to fill every gap. The potting epoxy in the parts list (CoolTherm EP-2000, 1.9 W/m/K and 2.73 g/cm3 published in DS4323E, 1,000 J/kg/K assumed) would hold longer if it got between the wires, which a filled epoxy may not do: it is sold as an encapsulant, and whether it soaks between 0.5 mm wires is not on file here. The gain follows the grams that are really in the winding: weigh one stator before and after."
+ },
+ "one_at_a_time_s": {
+  "resin holds no heat": -1.46,
+  "liner holds no heat": -0.08,
+  "winding conducts as in the network": -0.19,
+  "perfect iron and glue": 0.02,
+  "no heat across the air gap": -0.0,
+  "both sides of a coil on their own, no end turns (the flat slice)": -0.22,
+  "note": "seconds the hold changes when one thing is switched in the slice with end turns"
+ },
+ "end_turns": {
+  "what": "A flat slice has none. They carry a third of the copper with the same current density and lose almost nothing, and they join the two sides of a coil. Here every point of the winding gets its share of end turn (heat and heat capacity) and is tied to its mirror point across the tooth through the copper of the two end turns.",
+  "why": "In the slot shared by two hot coils the middle has no cooler neighbour; the other side of the same coil has one. Copper evens that out in about half a second, a flat slice cannot.",
+  "flat_slice_same_physics_s": 4.29,
+  "network_without_end_turns_s": 4.88,
+  "network_without_the_link_between_phases_s": 4.06,
+  "network_without_either_s": 4.15,
+  "still_left_out": "heat from the end turns to the air and to the housing, and the difference along a wire"
+ },
+ "lower_field_code": {
+  "network_s": 4.17,
+  "slice_resin_counted_s": 5.33,
+  "slice_resin_not_counted_s": 3.98,
+  "note": "start temperature of the full-torque case; a machine with 4 % less torque walks about half a degree warmer"
+ },
+ "own_loads": {
+  "walk_two_hours": {
+   "hottest_C": 40.9,
+   "wall_C": 38.0,
+   "network_hottest_C": 40.8,
+   "network_wall_C": 37.6,
+   "rise_over_wall_K": {
+    "slice": 2.83,
+    "network": 3.18
+   },
+   "heat_W": 9.36,
+   "outside_W_per_K": 0.718,
+   "film": {
+    "case_W_per_m2K": 17.8,
+    "case_W_per_K": 0.337,
+    "thigh_W_per_K": 0.381,
+    "kind": "computed, Churchill and Bernstein 1977, sizes as in the network, barrel wall as drawn (1.4 mm)"
+   },
+   "note": "settled state, losses from the network's loss functions, own film outside; the slice cannot carry gears, rotor and board, their heat is only added at the wall"
+  },
+  "still_s": 5.78,
+  "still_resin_not_counted_s": 4.31,
+  "ampere_turns": 559.0,
+  "peak_A_per_mm2": 64.2,
+  "note": "ampere-turns read between the second field code's two solved points (analysis/second/final2d_check.json), magnets brought from 80 C to walking temperature at 0.11 % per K, plain two-dimensional: nothing for the longer magnets, nothing for the ends"
+ },
+ "checks": {
+  "mesh_pct": [
+   -0.0,
+   0.0
+  ],
+  "time_step_pct": -0.0,
+  "nothing_leaves_the_winding": {
+   "slice_s": 5.26,
+   "closed_form_s": 5.25
+  },
+  "at_100_Nm_same_physics": {
+   "slice_s": 12.85,
+   "network_s": 13.24,
+   "network_longer_pct": 3.0
+  }
+ },
+ "runs": {
+  "flat slice, coarse mesh": {
+   "s": 5.802,
+   "unknowns": 9633,
+   "step_s": 0.02,
+   "wall_s": 10.0
+  },
+  "flat slice, fine mesh": {
+   "s": 5.802,
+   "unknowns": 38081,
+   "step_s": 0.02,
+   "wall_s": 17.2
+  },
+  "flat slice, half the time step": {
+   "s": 5.802,
+   "unknowns": 9633,
+   "step_s": 0.01,
+   "wall_s": 5.9
+  },
+  "flat slice, resin and liner hold no heat": {
+   "s": 4.286,
+   "unknowns": 9633,
+   "step_s": 0.02,
+   "wall_s": 3.4
+  },
+  "with end turns, coarse mesh": {
+   "s": 6.023,
+   "unknowns": 9633,
+   "step_s": 0.02,
+   "wall_s": 10.9
+  },
+  "with end turns, finer mesh": {
+   "s": 6.024,
+   "unknowns": 19521,
+   "step_s": 0.02,
+   "wall_s": 27.9
+  },
+  "with end turns, resin and liner hold no heat": {
+   "s": 4.494,
+   "unknowns": 9633,
+   "step_s": 0.02,
+   "wall_s": 5.5
+  },
+  "with end turns, resin holds no heat": {
+   "s": 4.564,
+   "unknowns": 9633,
+   "step_s": 0.02,
+   "wall_s": 12.5
+  },
+  "with end turns, liner holds no heat": {
+   "s": 5.947,
+   "unknowns": 9633,
+   "step_s": 0.02,
+   "wall_s": 14.3
+  },
+  "with end turns, winding conducts as in the network": {
+   "s": 5.832,
+   "unknowns": 9633,
+   "step_s": 0.02,
+   "wall_s": 23.7
+  },
+  "with end turns, perfect iron and glue": {
+   "s": 6.047,
+   "unknowns": 9633,
+   "step_s": 0.02,
+   "wall_s": 5.4
+  },
+  "with end turns, no heat across the air gap": {
+   "s": 6.023,
+   "unknowns": 9633,
+   "step_s": 0.02,
+   "wall_s": 9.0
+  },
+  "nothing leaves the winding": {
+   "s": 5.265,
+   "unknowns": 9633,
+   "step_s": 0.02,
+   "wall_s": 2.2
+  },
+  "100 N·m, with end turns, resin and liner hold no heat": {
+   "s": 12.846,
+   "unknowns": 9633,
+   "step_s": 0.02,
+   "wall_s": 30.6
+  },
+  "4 % less torque, with end turns, resin counted": {
+   "s": 5.334,
+   "unknowns": 9633,
+   "step_s": 0.02,
+   "wall_s": 6.8
+  },
+  "4 % less torque, with end turns, resin not counted": {
+   "s": 3.985,
+   "unknowns": 9633,
+   "step_s": 0.02,
+   "wall_s": 9.5
+  },
+  "with end turns, every gap filled with the potting epoxy of the parts list": {
+   "s": 9.327,
+   "unknowns": 9633,
+   "step_s": 0.02,
+   "wall_s": 18.5
+  },
+  "the same on 4 % less torque": {
+   "s": 8.096,
+   "unknowns": 9633,
+   "step_s": 0.02,
+   "wall_s": 18.8
+  },
+  "own loads and own start temperature, with end turns": {
+   "s": 5.778,
+   "unknowns": 9633,
+   "step_s": 0.02,
+   "wall_s": 11.2
+  },
+  "own loads and own start temperature, with end turns, resin and liner hold no heat": {
+   "s": 4.312,
+   "unknowns": 9633,
+   "step_s": 0.02,
+   "wall_s": 9.9
+  }
+ },
+ "size": {
+  "coarse": {
+   "dofs": 9633,
+   "cells": 2352,
+   "winding_window_mm2": 15.803,
+   "slot_half_mm2": 19.361,
+   "copper_mm2": 8.713,
+   "copper_from_drawn_wires_mm2": 8.715,
+   "copper_share_inside_the_liner": 0.551
+  },
+  "fine": {
+   "dofs": 38081,
+   "cells": 9408,
+   "winding_window_mm2": 15.803,
+   "slot_half_mm2": 19.362,
+   "copper_mm2": 8.713,
+   "copper_from_drawn_wires_mm2": 8.715,
+   "copper_share_inside_the_liner": 0.551
+  }
+ },
+ "start_C": {
+  "winding": 39.74,
+  "teeth": 38.52,
+  "yoke": 37.93,
+  "wall": 37.58,
+  "magnets": 38.87,
+  "source": "network after two hours of the G1's walk"
+ },
+ "copper_W_at_20C": 344.19,
+ "inputs": {
+  "k_resin": {
+   "value": 0.35,
+   "unit": "W/m/K",
+   "kind": "assumed",
+   "source": "same resin as the network's, so that the two codes differ in method and not in opinion"
+  },
+  "k_paper": {
+   "value": 0.139,
+   "unit": "W/m/K",
+   "kind": "published",
+   "source": "Nomex 410 data sheet, as in knee/thermal.py"
+  },
+  "film_mm": {
+   "value": 0.05,
+   "unit": "mm",
+   "kind": "assumed",
+   "source": "resin film beside the liner, as in the network"
+  },
+  "k_iron": {
+   "value": 23.75,
+   "unit": "W/m/K",
+   "kind": "published",
+   "source": "thin 3 % silicon sheet in its plane, 95 % iron"
+  },
+  "glue_mm": {
+   "value": 0.03,
+   "unit": "mm",
+   "kind": "assumed",
+   "source": "as in the network"
+  },
+  "k_glue": {
+   "value": 0.15,
+   "unit": "W/m/K",
+   "kind": "assumed",
+   "source": "as in the network"
+  },
+  "k_wall": {
+   "value": 130.0,
+   "unit": "W/m/K",
+   "kind": "published",
+   "source": "7075-T6"
+  },
+  "k_air": {
+   "value": 0.0285,
+   "unit": "W/m/K",
+   "kind": "published",
+   "source": "air at 60 C"
+  },
+  "rc_cu": {
+   "value": 3449600.0,
+   "unit": "J/m3/K",
+   "kind": "published",
+   "source": "copper"
+  },
+  "rc_resin": {
+   "value": 1380000.0,
+   "unit": "J/m3/K",
+   "kind": "assumed",
+   "source": "unfilled epoxy: 1,150 kg/m3 and 1,200 J/kg/K; handbook 1,000 to 1,400"
+  },
+  "rc_paper": {
+   "value": 1200000.0,
+   "unit": "J/m3/K",
+   "kind": "assumed",
+   "source": "Nomex 410: about 1,000 kg/m3, 1,200 J/kg/K"
+  },
+  "rc_iron": {
+   "value": 3343050.0,
+   "unit": "J/m3/K",
+   "kind": "published",
+   "source": "sheet"
+  },
+  "rc_wall": {
+   "value": 2697600.0,
+   "unit": "J/m3/K",
+   "kind": "published",
+   "source": "7075"
+  },
+  "rho20": {
+   "value": 1.724e-08,
+   "unit": "ohm m",
+   "kind": "published",
+   "source": "copper at 20 C"
+  },
+  "alpha": {
+   "value": 0.00393,
+   "unit": "1/K",
+   "kind": "published",
+   "source": "copper"
+  }
+ },
+ "seconds": 261
+}

@@ -1,0 +1,116 @@
+{
+ "rollers": 48,
+ "saddle": [
+  {
+   "high_to_low_um": 2,
+   "no_play": {
+    "hardest_roller_N": 14,
+    "all_rollers_N": 204
+   },
+   "play_3um_at_25C": {
+    "hardest_roller_N": 0,
+    "all_rollers_N": 0
+   },
+   "squeezed_6um_at_-10C": {
+    "hardest_roller_N": 65,
+    "all_rollers_N": 2261
+   }
+  },
+  {
+   "high_to_low_um": 5,
+   "no_play": {
+    "hardest_roller_N": 38,
+    "all_rollers_N": 564
+   },
+   "play_3um_at_25C": {
+    "hardest_roller_N": 14,
+    "all_rollers_N": 126
+   },
+   "squeezed_6um_at_-10C": {
+    "hardest_roller_N": 92,
+    "all_rollers_N": 2306
+   }
+  },
+  {
+   "high_to_low_um": 10,
+   "no_play": {
+    "hardest_roller_N": 83,
+    "all_rollers_N": 1219
+   },
+   "play_3um_at_25C": {
+    "hardest_roller_N": 56,
+    "all_rollers_N": 676
+   },
+   "squeezed_6um_at_-10C": {
+    "hardest_roller_N": 140,
+    "all_rollers_N": 2739
+   }
+  },
+  {
+   "high_to_low_um": 14.2,
+   "no_play": {
+    "hardest_roller_N": 122,
+    "all_rollers_N": 1800
+   },
+   "play_3um_at_25C": {
+    "hardest_roller_N": 94,
+    "all_rollers_N": 1215
+   },
+   "squeezed_6um_at_-10C": {
+    "hardest_roller_N": 181,
+    "all_rollers_N": 3294
+   }
+  },
+  {
+   "high_to_low_um": 20,
+   "no_play": {
+    "hardest_roller_N": 179,
+    "all_rollers_N": 2634
+   },
+   "play_3um_at_25C": {
+    "hardest_roller_N": 149,
+    "all_rollers_N": 2020
+   },
+   "squeezed_6um_at_-10C": {
+    "hardest_roller_N": 239,
+    "all_rollers_N": 4120
+   }
+  }
+ ],
+ "robot_on_one_leg_hardest_roller_N": 155,
+ "plate_turned_on_a_barrel_with_the_same_5um_saddle_cold": [
+  {
+   "turned_deg": 0,
+   "all_rollers_N": 2253,
+   "hardest_roller_N": 47
+  },
+  {
+   "turned_deg": 45,
+   "all_rollers_N": 2414,
+   "hardest_roller_N": 112
+  },
+  {
+   "turned_deg": 90,
+   "all_rollers_N": 2739,
+   "hardest_roller_N": 140
+  }
+ ],
+ "flat_but_leaning_seat": [
+  {
+   "out_of_square_arcmin": 0.3,
+   "height_across_the_seat_um": 5.3,
+   "foot_moves_sideways_mm": 0.04
+  },
+  {
+   "out_of_square_arcmin": 0.8,
+   "height_across_the_seat_um": 14.2,
+   "foot_moves_sideways_mm": 0.1
+  }
+ ],
+ "aluminium_seat_closes_on_the_steel_ring_um": {
+  "0 C": 13.3,
+  "-10 C": 19.9,
+  "-20 C": 26.6
+ },
+ "kind": "computed; rings follow the seat on one side and are stiff on the other, so loads are upper bounds; saddle heights assumed, none measured"
+}

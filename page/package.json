@@ -1,0 +1,19 @@
+{
+  "name": "seven-seconds",
+  "private": true,
+  "type": "module",
+  "description": "The page of the knee: node build.mjs writes index.html",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "esbuild": "0.25.10",
+    "meshoptimizer": "1.3.0"
+  }
+}

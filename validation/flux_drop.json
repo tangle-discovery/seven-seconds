@@ -1,0 +1,33 @@
+{
+ "motors": [
+  "RI50",
+  "GL80",
+  "N5065",
+  "Drone A",
+  "Drone B",
+  "Exo 36s40p",
+  "U8"
+ ],
+ "error_pct": {
+  "RI50": 2.7,
+  "GL80": -0.8,
+  "N5065": 17.8,
+  "Drone A": 8.6,
+  "Drone B": 3.0,
+  "Exo 36s40p": 11.3,
+  "U8": 6.0
+ },
+ "common_factor": 0.9351,
+ "leave_one_out_error_pct": {
+  "RI50": -4.6,
+  "GL80": -8.3,
+  "N5065": 12.0,
+  "Drone A": 1.8,
+  "Drone B": -4.3,
+  "Exo 36s40p": 4.8,
+  "U8": -1.0
+ },
+ "rms_before": 9.0,
+ "rms_leave_one_out": 6.3,
+ "rms_blind": 6.5
+}

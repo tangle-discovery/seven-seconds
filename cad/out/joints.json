@@ -1,0 +1,93 @@
+{
+ "_kind": "computed by hand, cad/joints.py; strengths assumed",
+ "torque_shares": {
+  "ring2": 0.7984,
+  "ring1": 0.1629,
+  "motor": 0.0387
+ },
+ "overload_Nm": 210.0,
+ "wanted_factor": 1.5,
+ "joints": [
+  {
+   "joint": "thigh bracket to gear housing",
+   "carried_by": "4 dowels 3.0 mm h6 in reamed H7, screws only clamp",
+   "torque_Nm": 210.0,
+   "hardest_N": 2092,
+   "shear_MPa": 295.9,
+   "bearing_MPa": 174.3,
+   "factor": 2.37,
+   "wall_beside_dowel_mm": 0.85
+  },
+  {
+   "joint": "ring 2 to gear housing",
+   "carried_by": "6 lugs 5 H7/g6, bond only fills the play",
+   "torque_Nm": 167.7,
+   "hardest_N": 1199,
+   "shear_MPa": 109.4,
+   "bearing_MPa": 242.1,
+   "factor": 2.48
+  },
+  {
+   "joint": "output flange to shank",
+   "carried_by": "3 dowels 4.0 mm",
+   "torque_Nm": 210.0,
+   "hardest_N": 5072,
+   "shear_MPa": 403.7,
+   "bearing_MPa": 301.9,
+   "factor": 1.73
+  },
+  {
+   "joint": "ring 1 in its 7075 cup",
+   "carried_by": "Loctite 648 over the whole seat",
+   "torque_Nm": 34.2,
+   "shear_MPa": 1.73,
+   "factor": 4.19
+  },
+  {
+   "joint": "sun 1 tail in the rotor journal",
+   "carried_by": "Loctite 648 over the tail",
+   "torque_Nm": 8.12,
+   "shear_MPa": 3.84,
+   "factor": 1.88
+  },
+  {
+   "joint": "sun 2 in the carrier-1 plate",
+   "carried_by": "26 teeth in a wire-cut bore of the same form",
+   "torque_Nm": 42.3,
+   "hardest_N": 313,
+   "bearing_MPa": 148.4,
+   "factor": 7.41
+  }
+ ],
+ "torque_sensor": {
+  "webs": 12,
+  "web_mm": [
+   8.86,
+   2.5,
+   0.85
+  ],
+  "force_per_web_N": 280,
+  "mean_shear_MPa": 37.2,
+  "strain_45deg_ue": 348,
+  "root_bending_MPa": 31.5,
+  "twist_stiffness_Nm_per_rad": 2601888,
+  "signal_mV_per_V": 0.697,
+  "ripple": "three planets give waves of order 3, 6, 9, 12 round the ring; four bridges a quarter turn apart add to zero for all but 12",
+  "kind": "computed by hand: parabolic shear in a web; the web is wider than it is long, so the finite element numbers below count, not these",
+  "finite_element": {
+   "source": "analysis/structure/sleeve.json",
+   "torque_Nm": 140,
+   "strain_on_the_gauged_webs_ue": [
+    167,
+    169
+   ],
+   "peak_MPa": 413,
+   "factor_at_1_5_times": 1.29,
+   "drawn_for_ring_od_mm": 67.7
+  },
+  "strain_to_quote_ue": 167,
+  "quoted_from": "finite elements, analysis/structure/sleeve.json",
+  "signal": "good"
+ },
+ "ok": true
+}

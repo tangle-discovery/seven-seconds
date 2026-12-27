@@ -1,0 +1,94 @@
+file,part,how many in one knee,material,made or bought,drawing sheet,solids in the file,faces,size x mm,size y mm,size z mm,volume mm3,closed when opened with Open CASCADE,what the file is
+cad/out/parts/bearing_keeper.step,bearing_keeper,1,EN AW-7075-T6,made,cad/drawings/22_bearing_keeper.svg,1,46,70.6,70.6,1.6,2129.0,yes,exact solid
+cad/out/parts/board_screw.step,board_screw,4,"steel 12.9 / 10.9, black",bought: ISO 4762 M2 class 12.9,,1,12,3.8,3.8,5,29.9,yes,"exact outside, no thread cut"
+cad/out/parts/board.step,board,1,"FR-4, 6 layers, 70 um",made,cad/drawings/26_board.svg,1,14,73.2,73.2,1.2,4726.4,yes,"the bare board with its holes; no copper, no circuit"
+cad/out/parts/brake_switch.step,brake_switch,3,epoxy package,bought: BSZ075N08NS5ATMA1,,3,18,40.99,9.87,1,32.7,yes,plain blocks that keep the room free; order by part number
+cad/out/parts/bus_plug_pins.step,bus_plug_pins,2,gold plated brass,bought: XT30PW(2+2)-M.G.B,,4,12,13.34,9.47,2,48.4,yes,"simplified; bought, not made"
+cad/out/parts/bus_plug.step,bus_plug,2,PA66,bought: XT30PW(2+2)-M.G.B,,1,11,18.46,16.45,5,659.1,yes,"simplified; bought, not made"
+cad/out/parts/can_transceiver.step,can_transceiver,1,epoxy package,bought: TCAN3414DR,,1,6,6.79,7.4,1.4,41.2,yes,plain blocks that keep the room free; order by part number
+cad/out/parts/capacitor.step,capacitor,25,X7R ceramic,bought: GRM32EC72A106KE05L,,25,150,68.59,32.82,2.5,500,yes,plain blocks that keep the room free; order by part number
+cad/out/parts/carrier1_front.step,carrier1_front,1,"18CrNiMo7-6, case hardened 60 HRC, ground",made,cad/drawings/15_carrier1_front.svg,1,229,34.7,34.7,8.1,2060.5,yes,exact solid
+cad/out/parts/carrier1_rear.step,carrier1_rear,1,"18CrNiMo7-6, case hardened 60 HRC, ground",made,cad/drawings/16_carrier1_rear.svg,1,19,34.7,34.7,1.4,797.1,yes,exact solid
+cad/out/parts/carrier2.step,carrier2,1,EN AW-7075-T6,made,cad/drawings/20_carrier2.svg,1,98,55.2,55.19,19.15,14589.6,yes,exact solid
+cad/out/parts/circlip_washer.step,circlip_washer,1,C75S / 17-7PH,bought: stamped shim washer 10 x 11 x 0.3,,1,4,11,11,0.3,4.8,yes,exact solid
+cad/out/parts/coil.step,coil,24,"Cu-ETP, enamel grade 2, class 200",made,,1,294,5.09,9.35,22.79,671.5,yes,"the outline of the wound copper as one solid, no single wires"
+cad/out/parts/cover_screw.step,cover_screw,6,"steel 12.9 / 10.9, black",bought: ISO 14581 M2 Torx,,1,42,3.8,3.8,3,12.9,yes,"exact outside, no thread cut"
+cad/out/parts/encoder_chip_motor.step,encoder_chip_motor,1,epoxy package,bought: MA732GQ-Z,,1,6,3,3,0.9,8.1,yes,plain blocks that keep the room free; order by part number
+cad/out/parts/encoder_chip_output.step,encoder_chip_output,1,epoxy package,bought: IPS2550DE1R,,1,6,6.31,6.53,1.1,24.2,yes,plain blocks that keep the room free; order by part number
+cad/out/parts/encoder_magnet_motor.step,encoder_magnet_motor,1,"NdFeB N48SH, NiCuNi or epoxy coated",bought: custom diametric ring 15.2 x 9.0 x 2.4 N48SH,,1,4,15.2,15.2,2.4,281.9,yes,exact solid
+cad/out/parts/encoder_target.step,encoder_target,1,EN AW-6082-T6,made,cad/drawings/24_encoder_target.svg,3,17,27,27,1.48,354.7,yes,exact solid
+cad/out/parts/flange_screw.step,flange_screw,3,"steel 12.9 / 10.9, black",bought: ISO 14581 M2.5 Torx,,1,42,4.7,4.7,6,35.2,yes,"exact outside, no thread cut"
+cad/out/parts/flange_shim.step,flange_shim,1,C75S / 17-7PH,made,cad/drawings/28_flange_shim.svg,1,16,49,49,0.15,118.9,yes,exact solid
+cad/out/parts/gap_pad.step,gap_pad,1,silicone,made,,1,6,61.56,29.59,0.5,541.3,yes,"simplified; bought, not made"
+cad/out/parts/gate_driver.step,gate_driver,1,epoxy package,bought: DRV8353RSRGZT,,1,6,8.11,8.11,1,49,yes,plain blocks that keep the room free; order by part number
+cad/out/parts/gauge_leads.step,gauge_leads,1,polyimide flex with copper tracks,made,,5,49,72.64,67.86,32.64,70.8,yes,exact solid
+cad/out/parts/gear_housing.step,gear_housing,1,EN AW-7075-T6,made,cad/drawings/19_gear_housing.svg,1,408,80,80,26.39,17495.9,yes,exact solid
+cad/out/parts/grease_shield.step,grease_shield,1,PEEK 450G,made,cad/drawings/10_grease_shield.svg,1,18,42.06,42.07,1.98,1014.4,yes,exact solid
+cad/out/parts/grommet.step,grommet,1,silicone,made,,1,7,4.98,4.98,5,62.6,yes,"simplified; bought, not made"
+cad/out/parts/inductor.step,inductor,1,epoxy package,bought: not on file,,1,6,6.41,6.41,2.4,60,yes,plain blocks that keep the room free; order by part number
+cad/out/parts/joint_screw.step,joint_screw,8,"steel 12.9 / 10.9, black",bought: ISO 14581 M2 Torx,,1,42,3.8,3.8,3,12.9,yes,"exact outside, no thread cut"
+cad/out/parts/jumper_u.step,jumper_u,1,"Cu-ETP, enamel grade 2, class 200",made,,1,8,75.57,75.56,0.71,67.9,yes,the wire as one solid
+cad/out/parts/jumper_v.step,jumper_v,1,"Cu-ETP, enamel grade 2, class 200",made,,1,8,75.57,75.57,0.71,67.9,yes,the wire as one solid
+cad/out/parts/jumper_w.step,jumper_w,1,"Cu-ETP, enamel grade 2, class 200",made,,1,8,75.57,75.55,0.71,67.9,yes,the wire as one solid
+cad/out/parts/keeper_screw.step,keeper_screw,12,"steel 12.9 / 10.9, black",bought: ISO 14581 M2 Torx,,1,42,3.8,3.8,6,22.4,yes,"exact outside, no thread cut"
+cad/out/parts/magnet.step,magnet,28,"NdFeB N48SH, NiCuNi or epoxy coated",made,,1,6,2.53,5.45,16.55,209.6,yes,exact solid
+cad/out/parts/microcontroller.step,microcontroller,1,epoxy package,bought: STM32G431CBU6,,1,6,9.83,9.83,0.6,29.4,yes,plain blocks that keep the room free; order by part number
+cad/out/parts/mosfet.step,mosfet,12,epoxy package,bought: ISC016N08NM8ATMA1,,12,72,56.45,25.99,1,380.1,yes,plain blocks that keep the room free; order by part number
+cad/out/parts/motor_housing.step,motor_housing,1,EN AW-6082-T6,made,cad/drawings/03_motor_housing.svg,1,124,80,80,34.24,17820.9,yes,exact solid
+cad/out/parts/needles1.step,needles1,3,100Cr6,bought: NRB-1.50X3.80,,13,39,10.38,10.44,3.6,145.7,yes,"races and rolling parts without cage or seal; bought, not made"
+cad/out/parts/needles2.step,needles2,3,100Cr6,"bought: NRB1,5X7,8-G2",,23,69,16.93,16.97,7.6,544.3,yes,"races and rolling parts without cage or seal; bought, not made"
+cad/out/parts/output_bearing_inner.step,output_bearing_inner,1,100Cr6,bought: RAU5005C0,,1,7,54.2,54.2,5,1478.8,yes,"races and rolling parts without cage or seal; bought, not made"
+cad/out/parts/output_bearing_outer.step,output_bearing_outer,1,100Cr6,bought: RAU5005C0,,1,7,61,60.99,5,2395.8,yes,"races and rolling parts without cage or seal; bought, not made"
+cad/out/parts/output_bearing_rollers.step,output_bearing_rollers,1,100Cr6,bought: RAU5005C0,,72,216,57.43,57.43,2.73,420.3,yes,"races and rolling parts without cage or seal; bought, not made"
+cad/out/parts/output_flange.step,output_flange,1,EN AW-7075-T6,made,cad/drawings/21_output_flange.svg,1,32,54,54,3.3,4105.3,yes,exact solid
+cad/out/parts/output_seal.step,output_seal,1,PTFE with 15% graphite,made,,1,8,58.9,58.9,0.7,161.3,yes,exact solid
+cad/out/parts/phase_lead.step,phase_lead,1,"Cu-ETP, enamel grade 2, class 200",made,,6,18,43.45,8.51,3.9,28.2,yes,the wire as one solid
+cad/out/parts/pin1.step,pin1,3,100Cr6,made,cad/drawings/12_pin1.svg,1,5,6.5,6.5,7.7,145.7,yes,exact solid
+cad/out/parts/pin2.step,pin2,3,100Cr6,made,cad/drawings/14_pin2.svg,1,5,13,13,13.9,884.3,yes,exact solid
+cad/out/parts/planet1.step,planet1,3,"18CrNiMo7-6, case hardened 60 HRC, ground",made,cad/drawings/11_planet1.svg,1,183,16.12,16.06,4,361.6,yes,exact solid
+cad/out/parts/planet2.step,planet2,3,"18CrNiMo7-6, case hardened 60 HRC, ground",made,cad/drawings/13_planet2.svg,1,231,24.17,24.12,8,1463.8,yes,exact solid
+cad/out/parts/plug_gasket.step,plug_gasket,2,silicone,made,,1,10,16.08,6.43,5.38,18.0,yes,"simplified; bought, not made"
+cad/out/parts/preload_spring.step,preload_spring,1,C75S / 17-7PH,bought: CM15-L1,,1,50,14.8,14.8,2.56,46.2,yes,exact solid
+cad/out/parts/rear_cover.step,rear_cover,1,EN AW-6082-T6,made,cad/drawings/27_rear_cover.svg,1,43,77.36,78.49,4.8,4771.6,yes,exact solid
+cad/out/parts/ring1_cup.step,ring1_cup,1,EN AW-7075-T6,made,cad/drawings/09_ring1_cup.svg,1,88,75.57,74.03,7.55,4534.6,yes,exact solid
+cad/out/parts/ring1_screw.step,ring1_screw,6,"steel 12.9 / 10.9, black",bought: ISO 14581 M2 Torx,,1,42,3.8,3.8,3,12.9,yes,"exact outside, no thread cut"
+cad/out/parts/ring1.step,ring1,1,"31CrMoV9, gas nitrided",made,cad/drawings/08_ring1.svg,1,483,44.21,44.21,6.15,1610.7,yes,exact solid
+cad/out/parts/ring2.step,ring2,1,"18CrNiMo7-6, low pressure carburised, case 0.16 to 0.20 mm",made,cad/drawings/18_ring2.svg,1,795,72.2,67.68,13.65,6111.6,yes,exact solid
+cad/out/parts/rotor_bearing_front.step,rotor_bearing_front,1,100Cr6,bought: 6700ZZ,,15,32,15,15,4,233.6,yes,"races and rolling parts without cage or seal; bought, not made"
+cad/out/parts/rotor_bearing_rear.step,rotor_bearing_rear,1,100Cr6,bought: 6700ZZ,,15,32,15,15,4,233.6,yes,"races and rolling parts without cage or seal; bought, not made"
+cad/out/parts/rotor_cup.step,rotor_cup,1,"C15 / 1.0401 low carbon steel, phosphated",made,cad/drawings/04_rotor_cup.svg,1,33,55.39,55.38,23.44,5868.3,yes,exact solid
+cad/out/parts/shaft_circlip.step,shaft_circlip,1,C75S / 17-7PH,bought: DIN 471 10x1.0,,1,22,13.5,12.19,1,46.7,yes,exact solid
+cad/out/parts/shank_dowel.step,shank_dowel,3,100Cr6,bought: ISO 8734 4 m6 x 10,,1,3,4,4,9.6,120.5,yes,exact solid
+cad/out/parts/shunt.step,shunt,3,epoxy package,bought: CSS2H-2512R-L500F,,3,18,36.55,12.05,0.6,36.4,yes,plain blocks that keep the room free; order by part number
+cad/out/parts/small_parts.step,small_parts,1,X7R ceramic,bought: not on file,,52,312,61.6,56.91,1.1,26.6,yes,plain blocks that keep the room free; order by part number
+cad/out/parts/star_ring.step,star_ring,1,"Cu-ETP, enamel grade 2, class 200",bought: not on file,,1,8,75.57,75.57,0.71,67.9,yes,the wire as one solid
+cad/out/parts/stator_core.step,stator_core,24,"NO20-1350N, 0.2 mm, bonded",made,cad/drawings/06_stator_core.svg,1,16,8.23,10.07,15.55,503.4,yes,"one tooth of 24, exact outline; the sheets are not split"
+cad/out/parts/stator_insulation.step,stator_insulation,24,"LCP / PPS GF30 end plates, Nomex 410 liners","bought: Nomex 410, 0.13 mm (5 mil)",cad/drawings/07_stator_insulation.svg,4,24,5.88,9.67,15.55,71.3,yes,the set for one tooth
+cad/out/parts/sun1.step,sun1,1,"18CrNiMo7-6, case hardened 60 HRC, ground",made,cad/drawings/05_sun1.svg,1,122,10.79,10.82,27.04,545.0,yes,exact solid
+cad/out/parts/sun2.step,sun2,1,"18CrNiMo7-6, case hardened 60 HRC, ground",made,cad/drawings/17_sun2.svg,1,212,17.2,17.11,13.95,1348.1,yes,exact solid
+cad/out/parts/thigh_dowel.step,thigh_dowel,4,100Cr6,bought: ISO 8734 dowel 3 m6 x 8,,1,3,3,3,8,56.5,yes,exact solid
+cad/out/parts/thrust_ring.step,thrust_ring,1,PEEK 450G,made,,1,4,33.5,33.5,0.65,414.7,yes,exact solid
+cad/out/parts/torque_chip.step,torque_chip,1,epoxy package,bought: ADS1220IPWR,,1,6,7.88,8.12,1.1,35.2,yes,plain blocks that keep the room free; order by part number
+cad/out/parts/torque_gauge.step,torque_gauge,6,polyimide flex with copper tracks,bought: SGT-1D/350-SY11,,1,6,3.56,6.09,5.1,2.5,yes,"simplified; bought, not made"
+cad/out/parts/tube_guide.step,tube_guide,1,PEEK 450G,made,cad/drawings/25_tube_guide.svg,1,11,20.99,21.19,2.8,239.4,yes,exact solid
+cad/out/parts/vent.step,vent,1,ePTFE vent membrane,made,,1,3,7,7,0.3,11.5,yes,"simplified; bought, not made"
+cad/out/parts/washer1.step,washer1,6,100Cr6,made,,1,4,13.1,13.1,0.3,30.1,yes,exact solid
+cad/out/parts/washer2.step,washer2,6,100Cr6,made,,1,4,19.6,19.6,0.3,50.1,yes,exact solid
+cad/out/parts/winding_sensor_1.step,winding_sensor_1,1,"glass bead thermistor, TEWA TT2-10KC8-3",bought: TT2-10KC8-3,,3,9,1.86,2.45,1.14,2.2,yes,"simplified; bought, not made"
+cad/out/parts/winding_sensor_2.step,winding_sensor_2,1,"glass bead thermistor, TEWA TT2-10KC8-3",bought: TT2-10KC8-3,,3,9,1.38,2.32,1.14,2.2,yes,"simplified; bought, not made"
+cad/out/parts/winding_sensor_3.step,winding_sensor_3,1,"glass bead thermistor, TEWA TT2-10KC8-3",bought: TT2-10KC8-3,,3,9,2.21,2.42,1.14,2.2,yes,"simplified; bought, not made"
+cad/out/parts/wire_can_high.step,wire_can_high,1,"28 AWG, PTFE",bought: not on file,,1,6,19.79,3.55,70.78,49.9,yes,exact solid
+cad/out/parts/wire_can_low.step,wire_can_low,1,"28 AWG, PTFE",bought: not on file,,1,6,14.51,14.51,70.83,49.9,yes,exact solid
+cad/out/parts/wire_power_minus.step,wire_power_minus,1,"18 AWG, PTFE",bought: not on file,,1,6,10.05,19.02,71.79,255.8,yes,exact solid
+cad/out/parts/wire_power_plus.step,wire_power_plus,1,"18 AWG, PTFE",bought: not on file,,1,6,20.45,1.9,71.74,255.7,yes,exact solid
+cad/out/parts/wire_tube.step,wire_tube,1,EN AW-6082-T6,made,cad/drawings/23_wire_tube.svg,1,7,7.65,8,54.52,487.1,yes,exact solid
+cad/out/step/board.step,group: the board with all its parts,,,,,125,777,73.2,76.26,8.4,8666.8,yes,
+cad/out/step/housings.step,group: both housings and their screws,,,,,21,1175,80,80,56.49,40495.5,yes,
+cad/out/step/output.step,"group: output bearing, flange, keeper",,,,,96,971,70.6,70.6,10.4,11545.0,yes,
+cad/out/step/rotor.step,"group: rotor cup, magnets, sun 1",,,,,64,467,60.22,60.22,27.34,13128.9,yes,
+cad/out/step/stage1.step,group: first gear stage,,,,,64,2010,75.57,75.4,22.3,13997.7,yes,
+cad/out/step/stage2.step,group: second gear stage,,,,,94,1917,74.81,67.86,49.59,29764.2,yes,
+cad/out/step/stator.step,group: 24 teeth with coils and insulation,,,,,163,8093,77.24,77.24,26.77,30213.2,yes,
+cad/out/step/wires.step,group: the wires through the middle,,,,,6,38,41.37,23.8,71.79,1161.0,yes,
+analysis/assembly/tool.step,the tool that lowers the rotor between the magnets' pull,,,,,12,177,84,84,118.54,133480.0,yes,
+cad/out/knee.step,the whole knee,,,,,633,15448,80,80,73.04,148972.4,yes,

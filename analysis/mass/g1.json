@@ -1,0 +1,24 @@
+{
+ "kind": "computed",
+ "model_g": 909.1,
+ "weighed_with_cable_g": 1085.1,
+ "without_cable_g": 1000.0999999999999,
+ "cable_kind": "published as an estimate: 'about 1,000 g without'",
+ "error_pct": -9.1,
+ "motor_g": 385.9,
+ "gear_g": 210.7,
+ "rest_g": 312.5,
+ "length_mm": 64.9,
+ "length_real_mm": 64,
+ "motor_parts_g": {
+  "iron": 201.0,
+  "copper": 103.5,
+  "magnets": 33.9,
+  "back_iron": 47.5
+ },
+ "fill_assumed": 0.4,
+ "gear": {
+  "ratio": 20.278195488721806,
+  "sf_min": 1.2438543340956862
+ }
+}

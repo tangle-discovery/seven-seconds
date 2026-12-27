@@ -1,0 +1,436 @@
+{
+ "_about": "Tooth root stress of one stage, three ways: ISO 6336-3 by hand (knee.gear), CalculiX (quadratic triangles, tooth sector, point load at the outer point of\nsingle contact), NGSolve (own mesher, 4th order curved elements, whole gears, Hertz-shaped traction, needles as a cosine pressure).\nPlane strain, 1 mm of face, line load w = Ft/b in N/mm WITHOUT load factors, so the three compare the same thing. The factors K are applied afterwards.\npython analysis/gear/tooth_fe.py [stage]      writes tooth_fe_<stage>.json\npython analysis/gear/tooth_fe.py --check     exit 1 when the saved files no longer belong to the design",
+ "stage": {
+  "m_mm": 0.6,
+  "z_sun": 26,
+  "z_planet": 38,
+  "z_ring": 103,
+  "planets": 3,
+  "face_mm": 8.0,
+  "x_sun": 0.359,
+  "x_planet": 0.169,
+  "x_ring": 0.169,
+  "centre_mm": 19.5,
+  "od_mm": 67.7,
+  "ring_material": "18CrNiMo7-6",
+  "ring_treatment": "low pressure carburised, case 0.16 to 0.20 mm, sleeve and lugs masked, gas quenched; outside and lugs ground; tooth flanks finished hard, roots never touched after the furnace: analysis/gear/ring2_note.md"
+ },
+ "line_load_t_N_mm": 150.7321274763135,
+ "Ft_N": 1205.857019810508,
+ "single_contact_radii_mm": {
+  "sun": 8.13985971507817,
+  "planet_sun": 11.674811680257164,
+  "planet_ring": 11.51100338940463,
+  "ring": 30.88591643215039
+ },
+ "parts": {
+  "sun": {
+   "hand_ISO_MPa": 802.0715328227925,
+   "calculix": [
+    {
+     "sigma": 620.2869663223123,
+     "at_mm": [
+      0.671323,
+      7.30886
+     ],
+     "nodes": 3672,
+     "straightened": 0,
+     "h_mm": 0.09999999999999999,
+     "log": null
+    },
+    {
+     "sigma": 633.232995239139,
+     "at_mm": [
+      0.687073,
+      7.29081
+     ],
+     "nodes": 5427,
+     "straightened": 0,
+     "h_mm": 0.049999999999999996,
+     "log": null
+    },
+    {
+     "sigma": 635.563257278521,
+     "at_mm": [
+      0.676263,
+      7.30282
+     ],
+     "nodes": 9669,
+     "straightened": 0,
+     "h_mm": 0.024999999999999998,
+     "log": null
+    },
+    {
+     "sigma": 635.105057610424,
+     "at_mm": [
+      0.670973,
+      7.3093
+     ],
+     "nodes": 21630,
+     "straightened": 0,
+     "h_mm": 0.012499999999999999,
+     "log": null
+    }
+   ],
+   "ngsolve": [
+    {
+     "R": {
+      "sigma": 632.7895533570133,
+      "at_mm": [
+       0.6730577842714113,
+       7.306684157984065
+      ]
+     },
+     "L": {
+      "sigma": 8.556345048620926,
+      "at_mm": [
+       -0.6964745531062487,
+       7.281499900326366
+      ]
+     },
+     "dofs": 57980,
+     "h_mm": 0.15,
+     "order": 4,
+     "net_force": [
+      20.12531299652789,
+      8.472356117890826
+     ],
+     "foundation_N_and_Nmm": null,
+     "umax_mm": 0.006217203436836097
+    },
+    {
+     "R": {
+      "sigma": 634.9950997726064,
+      "at_mm": [
+       0.6686732949895583,
+       7.312249662888463
+      ]
+     },
+     "L": {
+      "sigma": 1.7577233454172472,
+      "at_mm": [
+       -0.834539390163073,
+       7.217296677986654
+      ]
+     },
+     "dofs": 59248,
+     "h_mm": 0.075,
+     "order": 4,
+     "net_force": [
+      20.12531299652789,
+      8.472356117890826
+     ],
+     "foundation_N_and_Nmm": null,
+     "umax_mm": 0.006184699519787809
+    },
+    {
+     "R": {
+      "sigma": 630.8318936933313,
+      "at_mm": [
+       0.6692902276755228,
+       7.311447224916826
+      ]
+     },
+     "L": {
+      "sigma": 1.5371188429861036,
+      "at_mm": [
+       -0.8335348602629719,
+       7.217421139396109
+      ]
+     },
+     "dofs": 62960,
+     "h_mm": 0.0375,
+     "order": 4,
+     "net_force": [
+      20.12531299652789,
+      8.472356117890826
+     ],
+     "foundation_N_and_Nmm": null,
+     "umax_mm": 0.006195306173419244
+    }
+   ],
+   "calculix_MPa": 635.105057610424,
+   "ngsolve_MPa": 630.8318936933313,
+   "gap_fe_pct": -0.6728278834954415,
+   "gap_iso_ccx_pct": 26.28958362268097,
+   "conv_ccx_pct": -0.07209347973622382,
+   "conv_ngs_pct": -0.655628064022229
+  },
+  "planet": {
+   "hand_ISO_MPa": 862.2211150490946,
+   "calculix": [
+    {
+     "sigma": 661.0260911345589,
+     "at_mm": [
+      0.655635,
+      10.8332
+     ],
+     "nodes": 3481,
+     "straightened": 0,
+     "h_mm": 0.09999999999999999,
+     "log": null
+    },
+    {
+     "sigma": 674.3496876496217,
+     "at_mm": [
+      0.663595,
+      10.8217
+     ],
+     "nodes": 5343,
+     "straightened": 0,
+     "h_mm": 0.049999999999999996,
+     "log": null
+    },
+    {
+     "sigma": 673.6849355737721,
+     "at_mm": [
+      0.668077,
+      10.8157
+     ],
+     "nodes": 9739,
+     "straightened": 0,
+     "h_mm": 0.024999999999999998,
+     "log": null
+    },
+    {
+     "sigma": 673.405820902669,
+     "at_mm": [
+      0.670458,
+      10.8127
+     ],
+     "nodes": 21906,
+     "straightened": 0,
+     "h_mm": 0.012499999999999999,
+     "log": null
+    }
+   ],
+   "ngsolve": [
+    {
+     "R": {
+      "sigma": 498.3106803266848,
+      "at_mm": [
+       0.6273377489066772,
+       10.888362539998408
+      ]
+     },
+     "L": {
+      "sigma": 6.098386353119281,
+      "at_mm": [
+       -0.7006452442588744,
+       10.780617579006945
+      ]
+     },
+     "dofs": 105118,
+     "h_mm": 0.15,
+     "order": 4,
+     "net_force": [
+      -300.82182787530667,
+      -6.023680866391395
+     ],
+     "foundation_N_and_Nmm": [
+      1.2091134548840299,
+      -0.7275719385308819,
+      23.16170961373299
+     ],
+     "umax_mm": 0.04882021228081634
+    },
+    {
+     "R": {
+      "sigma": 500.4634634477629,
+      "at_mm": [
+       0.6289057569881049,
+       10.884457417326574
+      ]
+     },
+     "L": {
+      "sigma": 2.2780410072496124,
+      "at_mm": [
+       -0.8448507213446061,
+       10.71814899290629
+      ]
+     },
+     "dofs": 108722,
+     "h_mm": 0.075,
+     "order": 4,
+     "net_force": [
+      -300.82182787530667,
+      -6.023680866391395
+     ],
+     "foundation_N_and_Nmm": [
+      1.3289421371585952,
+      -0.680493492628196,
+      21.76452669718442
+     ],
+     "umax_mm": 0.04982074620286136
+    },
+    {
+     "R": {
+      "sigma": 498.3382179790748,
+      "at_mm": [
+       0.6273377489066772,
+       10.888362539998408
+      ]
+     },
+     "L": {
+      "sigma": 1.8857449676997362,
+      "at_mm": [
+       -0.8448507213446061,
+       10.71814899290629
+      ]
+     },
+     "dofs": 115842,
+     "h_mm": 0.0375,
+     "order": 4,
+     "net_force": [
+      -300.82182787530667,
+      -6.023680866391395
+     ],
+     "foundation_N_and_Nmm": [
+      1.699235719694185,
+      -0.5350120745044938,
+      17.53345217534822
+     ],
+     "umax_mm": 0.052933690707288324
+    }
+   ],
+   "calculix_MPa": 673.405820902669,
+   "ngsolve_MPa": 498.3382179790748,
+   "gap_fe_pct": -25.99734030943247,
+   "gap_iso_ccx_pct": 28.03885685058789,
+   "conv_ccx_pct": -0.04143103940202897,
+   "conv_ngs_pct": -0.42465546916191643
+  },
+  "ring": {
+   "hand_ISO_MPa": 611.3648006248895,
+   "calculix": [
+    {
+     "sigma": 598.4840189459893,
+     "at_mm": [
+      0.779302,
+      31.6905
+     ],
+     "nodes": 3559,
+     "straightened": 0,
+     "h_mm": 0.09999999999999999,
+     "log": null
+    },
+    {
+     "sigma": 601.9990027054538,
+     "at_mm": [
+      0.774508,
+      31.6859
+     ],
+     "nodes": 5415,
+     "straightened": 0,
+     "h_mm": 0.049999999999999996,
+     "log": null
+    },
+    {
+     "sigma": 609.4360785978799,
+     "at_mm": [
+      0.780978,
+      31.6921
+     ],
+     "nodes": 9860,
+     "straightened": 0,
+     "h_mm": 0.024999999999999998,
+     "log": null
+    },
+    {
+     "sigma": 609.1715691812191,
+     "at_mm": [
+      0.776417,
+      31.6878
+     ],
+     "nodes": 21887,
+     "straightened": 0,
+     "h_mm": 0.012499999999999999,
+     "log": null
+    }
+   ],
+   "ngsolve": [
+    {
+     "R": {
+      "sigma": 570.17506006557,
+      "at_mm": [
+       0.7681264825655983,
+       31.679224099803044
+      ]
+     },
+     "L": {
+      "sigma": 6.250779698568294,
+      "at_mm": [
+       -0.8320228793747313,
+       31.72453922177883
+      ]
+     },
+     "dofs": 311816,
+     "h_mm": 0.15,
+     "order": 4,
+     "net_force": [
+      -5.314918758835873,
+      2.009642118314872
+     ],
+     "foundation_N_and_Nmm": null,
+     "umax_mm": 0.005303594058709895
+    },
+    {
+     "R": {
+      "sigma": 575.7970692619374,
+      "at_mm": [
+       0.7676711601724363,
+       31.678718050662084
+      ]
+     },
+     "L": {
+      "sigma": 3.9563092362546968,
+      "at_mm": [
+       -0.9063953254259055,
+       31.738510411728353
+      ]
+     },
+     "dofs": 313946,
+     "h_mm": 0.075,
+     "order": 4,
+     "net_force": [
+      -5.314918758835873,
+      2.009642118314872
+     ],
+     "foundation_N_and_Nmm": null,
+     "umax_mm": 0.00547786440515025
+    },
+    {
+     "R": {
+      "sigma": 545.3969589420822,
+      "at_mm": [
+       0.762790519603289,
+       31.673039736640312
+      ]
+     },
+     "L": {
+      "sigma": 0.8589794194616047,
+      "at_mm": [
+       -0.911837999959435,
+       31.738364184457154
+      ]
+     },
+     "dofs": 321418,
+     "h_mm": 0.0375,
+     "order": 4,
+     "net_force": [
+      -5.314918758835873,
+      2.009642118314872
+     ],
+     "foundation_N_and_Nmm": null,
+     "umax_mm": 0.0054203355768624875
+    }
+   ],
+   "calculix_MPa": 609.1715691812191,
+   "ngsolve_MPa": 545.3969589420822,
+   "gap_fe_pct": -10.46907200952527,
+   "gap_iso_ccx_pct": 0.36003509596127525,
+   "conv_ccx_pct": -0.04340232322139759,
+   "conv_ngs_pct": -5.279657008123085
+  }
+ }
+}

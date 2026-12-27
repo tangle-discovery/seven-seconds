@@ -1,0 +1,59 @@
+what,value,unit,kind,where it comes from
+"Outside, across",80.0,mm,computed,"design/headline.json, diameter_mm"
+Length,59.04,mm,computed,"design/headline.json, length_mm"
+"Weight, everything counted",751.4,g,computed,"design/headline.json, mass_g"
+"Weight, piece by piece, the heavier answer of each line",761,g,computed,dense/mass.md
+Weight if the model is as wrong as on a real knee,826.614,g,computed,"design/headline.json, mass_if_wrong_g"
+Hardest push,140.0,N m,chosen,"design/headline.json, peak_Nm"
+Hardest push per kilogram,186.319,N m/kg,computed,"design/headline.json, Nm_per_kg"
+"How long it holds the hardest push, standing still, from 40 C to 140 C",7.045,s,computed,"design/headline.json, hold_safe_s"
+The same by our own field program,7.842,s,computed,"design/headline.json, hold_still_s"
+The same if the motor gives 7 % less,6.207,s,computed,"design/headline.json, hold_low_s"
+The same if resin only coats the wires,4.231,s,computed,"design/headline.json, hold_coat_s"
+The same if copper fills 35 % of the slot,4.896,s,computed,"design/headline.json, hold_safe_fill_35_s"
+The same while the knee creeps,13.206,s,computed,"design/headline.json, hold_moving_s"
+"Push it can hold for ever, standing still, air 25 C",38.698,N m,computed,"design/headline.json, continuous_Nm"
+Copper after two hours of walking,40.176,C,computed,"design/headline.json, walk_copper_C"
+Copper after two hours on bent knees,77.967,C,computed,"design/headline.json, crouch_copper_C"
+Full pushes until one in a hundred of the weakest teeth cracks,22000.0,,computed,"design/headline.json, pushes"
+Teeth of the motor,24,,chosen,design/knee.json
+Magnets,28,,chosen,design/knee.json
+Air between magnets and iron,0.4,mm,chosen,design/knee.json
+Length of the iron,15.55,mm,chosen,design/knee.json
+Outside of the iron,77.25,mm,chosen,design/knee.json
+Outside of the magnets,60.23,mm,chosen,design/knee.json
+Magnet thickness,2.42,mm,chosen,design/knee.json
+Turns on each tooth,14,,chosen,design/knee.json
+Wires side by side in a turn,3,,chosen,design/knee.json
+Bare wire,0.511,mm,chosen,design/knee.json
+Copper in the slot,0.445,share,assumed,design/knee.json; nobody has wound it
+Motor torque at the hardest push,5.71,N m,computed,"design/headline.json, motor_torque_Nm"
+Current in one phase at the hardest push,84.736,A peak,computed,"design/headline.json, phase_A"
+Battery,48,V,chosen,design/spec.json
+Gear ratio,25.852,to 1,computed,(1 + 80/19) x (1 + 103/26)
+"Sun 1, teeth",19,,chosen,design/knee.json
+"Planet 1, teeth",30,,chosen,design/knee.json
+"Ring 1, teeth",80,,chosen,design/knee.json
+"Sun 2, teeth",26,,chosen,design/knee.json
+"Planet 2, teeth",38,,chosen,design/knee.json
+"Ring 2, teeth",103,,chosen,design/knee.json
+"Stage 1, module",0.5,mm,chosen,design/knee.json
+"Stage 2, module",0.6,mm,chosen,design/knee.json
+"Stage 1, width of the teeth",4.0,mm,chosen,design/knee.json
+"Stage 2, width of the teeth",8.0,mm,chosen,design/knee.json
+Planets in each stage,3,,chosen,design/knee.json
+Gear efficiency at the hardest push,0.951,-,computed,"design/headline.json, gear_efficiency"
+"Weakest place of the gears, strength over need (first sun, flank)",1.225,x,computed,"design/headline.json, gear_margin"
+"Ring 2, tooth root, at 140 N m",1.6,x,computed,analysis/gear/ring2_note.md
+"Ring 2, tooth root, at a landing of 210 N m",1.15,x,computed,analysis/gear/ring2_note.md
+Play at the knee with the teeth of the ordering sheet,5.773,arcmin,computed,"design/headline.json, lost_motion_arcmin"
+Play at the knee with the teeth as drawn in the STEP files,18.7,arcmin,computed,"second reader, from 0.02 mm off each flank"
+"Output bearing, crossed rollers",50 x 61 x 5,mm,published,THK RAU5005
+Rotor bearings,10 x 15 x 4,mm,published,6700ZZ
+Hole through the middle for wires,5.0,mm,chosen,design/knee.json
+"Robot, weight",45,kg,assumed,design/spec.json
+"Robot, height",1.45,m,assumed,design/spec.json
+Hardest landing planned for,210,N m,assumed,1.5 times the hardest push
+Price of one,25749.54,USD,computed,"design/headline.json, cost_1"
+Price of each of a hundred,2126.982,USD,computed,"design/headline.json, cost_100"
+Price of each of ten thousand,347.178,USD,computed,"design/headline.json, cost_10000"

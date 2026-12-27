@@ -1,0 +1,12 @@
+{
+ "_about": "THK's own curve of tilt against moment for RAU5005 at zero radial clearance. Read off the printed chart by pixel.",
+ "kind": "published by the maker as a theoretical value, not a test",
+ "source": "THK catalogue 389E, page 3, chart Moment Rigidity Comparison, copy at https://thk.ru/cataloguespdf/389E_RAU.pdf",
+ "reading_error_mrad": 0.001,
+ "moment_Nm": [2, 5, 10, 15, 19.5],
+ "tilt_mrad": [0.0243, 0.0555, 0.1036, 0.1493, 0.1890],
+ "radial_clearance_C0_um": [0, 15],
+ "clearance_note": "389E page 6: the 5 mm wide sizes are sold in C0 only, 0 to 15 um, no preload, no seals, normal grade",
+ "bore_tolerance_um": [-12, 0], "outside_tolerance_um": [-13, 0],
+ "fit_advice": {"RAU": "shaft g5 or g6, housing H7", "source": "https://www.thk.com/jp/en/products/cross_roller_ring/cross_roller_ring/design/0001/ , read through a search summary, not page by page"}
+}

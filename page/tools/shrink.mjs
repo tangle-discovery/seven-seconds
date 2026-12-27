@@ -1,0 +1,21 @@
+// node shrink.mjs JOBS.json  -> for each mesh: three levels of detail that share one list of points, quantised and coded. Called by dense/pack.py.
+import { readFileSync, writeFileSync } from 'node:fs'; import { MeshoptSimplifier as S, MeshoptEncoder as E } from 'meshoptimizer';
+import { split } from '../live/crease.js';
+await S.ready; await E.ready; const J = JSON.parse(readFileSync(process.argv[2])), raw = readFileSync(J.raw), base = raw.buffer.slice(raw.byteOffset, raw.byteOffset + raw.length);
+// oct (x, y, z) => { const s = Math.abs(x) + Math.abs(y) + Math.abs(z) || 1; let u = x / s, v = y / s; if (z < 0) { const a = (1 - Math.abs(v)) * (u < 0 ? -1 : 1), b = (1 - Math.abs(u)) * (v < 0 ? -1 : 1); u = a; v = b; } return [Math.round(u * 127), Math.round(v * 127)]; };
+const order = I => { const t = I.slice(), [m, n] = E.reorderMesh(t, true, true), back = new Uint32Array(n); m.forEach((v, i) => { if (v < n) back[v] = i; }); return t.map(v => back[v]); };
+for (const j of J.jobs) {
+  const V = new Float32Array(base, j.v, j.nv * 3), N = new Float32Array(base, j.n, j.nv * 3); let I = new Uint32Array(base, j.f, j.nf * 3).slice(); const sc = S.getScale(V, 3) || 1, L = [];
+  for (const [k, e] of j.err.entries()) { const w = j.w[k] / sc, fl = ['ErrorAbsolute', 'Prune']; if (k) fl.push('Permissive'); let q, m = 1; do { [q] = S.simplifyWithAttributes(I, V, 3, N, 3, [w * m, w * m, w * m].map(x => x / (m > 1 ? 1.5 : 1)), null, 0, e * m, fl); m *= 1.6; } while (!k && q.length > j.cap * 3 && m < 4.2); if (q.length >= 3) I = q.slice(); L.push(I); if (!k) I = I.slice(); }
+  // one point for each place (the page works out the normals again), in the order the finest level uses them
+  let lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9]; for (const i of L[0]) for (let a = 0; a < 3; a++) { const x = V[i * 3 + a]; if (x < lo[a]) lo[a] = x; if (x > hi[a]) hi[a] = x; }
+  const step = Math.max(Math.max(hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2]) / 65535, j.step), Q = i => [0, 1, 2].map(a => Math.max(0, Math.min(65535, Math.round((V[i * 3 + a] - lo[a]) / step)))), book = new Map(), pt = [], id = new Int32Array(j.nv).fill(-1);
+  const weld = l => { const o = []; for (let t = 0; t < l.length; t += 3) { const c = [0, 1, 2].map(k => { const i = l[t + k]; if (id[i] < 0) { const q = Q(i), key = q[0] * 4294967296 + q[1] * 65536 + q[2]; let n = book.get(key); if (n === undefined) { book.set(key, n = pt.length); pt.push(q); } id[i] = n; } return id[i]; }); if (c[0] !== c[1] && c[1] !== c[2] && c[2] !== c[0]) o.push(...c); } return new Uint32Array(o.length ? o : [0, 0, 0]); };
+  const f = weld(L[0]), [remap, n] = E.reorderMesh(f, true, true), lod = [f]; for (const l of L.slice(1)) { const w = weld(l); lod.push(w.length > .85 * lod.findLast(x => x.length).length ? new Uint32Array(0) : order(w).map(v => remap[v])); }
+  // the coarsest level first, with its own points in front, so that the page can show the whole machine before the rest is there
+  const kc = lod.findLastIndex(l => l.length), seen = new Uint8Array(n), first = []; for (const v of lod[kc]) if (!seen[v]) { seen[v] = 1; first.push(v); } first.sort((a, b) => a - b); const nc = first.length, to = new Uint32Array(n); let q = 0; for (const v of first) to[v] = q++; for (let v = 0; v < n; v++) if (!seen[v]) to[v] = q++;
+  const U = new Uint16Array(n * 4); pt.forEach((p, i) => { const r = remap[i]; if (r < n) p.forEach((x, a) => U[to[r] * 4 + a] = x); }); const L2 = lod.map(l => l.map(v => to[v])), room = new Uint16Array(n * 6 * 8 + 64);
+  const gc = split(U, nc, L2[kc].slice(), [], room, 0, Math.max(j.soft, 55)), g = kc ? split(U, n, L2[0].slice(), [], room, 0, j.soft) : 0, by = (a, b) => new Uint8Array(U.buffer.slice(a * 8, b * 8));
+  const vc = E.encodeVertexBufferLevel(by(0, nc), nc, 8, 3, 1), vb = kc && n > nc ? E.encodeVertexBufferLevel(by(nc, n), n - nc, 8, 3, 1) : new Uint8Array(0), ib = L2.map(l => l.length ? E.encodeIndexBuffer(new Uint8Array(l.buffer, l.byteOffset, l.byteLength), l.length, 4) : new Uint8Array(0));
+  const head = Buffer.from(JSON.stringify({ n, nc, g, gc, kc, lo, step, ni: L2.map(l => l.length), vc: vc.length, vb: vb.length, ib: ib.map(b => b.length) })), len = Buffer.alloc(4); len.writeUInt32LE(head.length); writeFileSync(j.out, Buffer.concat([len, head, vc, vb, ...ib]));
+}

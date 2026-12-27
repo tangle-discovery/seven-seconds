@@ -1,0 +1,194 @@
+{
+ "_about": "Bus plug under a hard push, analysis/assembly/plug.py. A sum, not a test.",
+ "kind": "computed",
+ "rms_limit_A": {
+  "XT30PW22": 13.7,
+  "XT60PW": 24.0
+ },
+ "inputs": {
+  "bus_A_at_48V": {
+   "value": 40.0,
+   "kind": "computed",
+   "source": "faults.md F07: 140 N.m at 8 rad/s, copper at 140 C"
+  },
+  "bus_A_at_42V": {
+   "value": 46.0,
+   "kind": "computed",
+   "source": "faults.md F07"
+  },
+  "bus_A_with_motor_error": {
+   "value": 53.0,
+   "kind": "computed",
+   "source": "faults.md F07: 7 A more if the torque model errs as it does on eight motors"
+  },
+  "travel_rad": {
+   "value": 2.9671,
+   "kind": "published",
+   "source": "https://raw.githubusercontent.com/unitreerobotics/unitree_ros/master/robots/g1_description/g1_29dof.urdf left_knee_joint limits"
+  },
+  "contact_mOhm": {
+   "value": 1.5,
+   "kind": "published",
+   "source": "https://www.china-amass.com/public/upload/20240608/de5851c8aab643bce61911b73c16e601.pdf (at most, current method)"
+  },
+  "contact_J_per_K": {
+   "value": 0.25,
+   "low": 0.15,
+   "high": 0.4,
+   "kind": "assumed",
+   "source": "one pole, both halves: 2 mm pin 10 mm long, sleeve 3 over 2 mm, solder tail, 78 mm3 of brass, 0.66 g at 380 J/kgK; settle by weighing a cut plug"
+  },
+  "room_K": {
+   "value": 50.0,
+   "kind": "assumed",
+   "source": "120 C limit of the sheet less a 70 C board bay"
+  }
+ },
+ "one_full_travel_s": 0.37,
+ "rows": [
+  {
+   "plug": "XT30PW22",
+   "case": "bus_A_at_48V",
+   "who": "this knee alone",
+   "bus_A": 40.0,
+   "times_rating": 2.0,
+   "K_per_s_no_heat_lost": 16.0,
+   "K_in_one_full_travel": 5.9,
+   "s_to_use_the_room": 3.1,
+   "K_if_held_for_ever": 340
+  },
+  {
+   "plug": "XT30PW22",
+   "case": "bus_A_at_48V",
+   "who": "this knee, and an ankle on the same chain drawing as much",
+   "bus_A": 80.0,
+   "times_rating": 4.0,
+   "K_per_s_no_heat_lost": 64.0,
+   "K_in_one_full_travel": 23.7,
+   "s_to_use_the_room": 0.8,
+   "K_if_held_for_ever": 1360
+  },
+  {
+   "plug": "XT30PW22",
+   "case": "bus_A_at_42V",
+   "who": "this knee alone",
+   "bus_A": 46.0,
+   "times_rating": 2.3,
+   "K_per_s_no_heat_lost": 21.2,
+   "K_in_one_full_travel": 7.8,
+   "s_to_use_the_room": 2.4,
+   "K_if_held_for_ever": 450
+  },
+  {
+   "plug": "XT30PW22",
+   "case": "bus_A_at_42V",
+   "who": "this knee, and an ankle on the same chain drawing as much",
+   "bus_A": 92.0,
+   "times_rating": 4.6,
+   "K_per_s_no_heat_lost": 84.6,
+   "K_in_one_full_travel": 31.4,
+   "s_to_use_the_room": 0.6,
+   "K_if_held_for_ever": 1799
+  },
+  {
+   "plug": "XT30PW22",
+   "case": "bus_A_with_motor_error",
+   "who": "this knee alone",
+   "bus_A": 53.0,
+   "times_rating": 2.65,
+   "K_per_s_no_heat_lost": 28.1,
+   "K_in_one_full_travel": 10.4,
+   "s_to_use_the_room": 1.8,
+   "K_if_held_for_ever": 597
+  },
+  {
+   "plug": "XT30PW22",
+   "case": "bus_A_with_motor_error",
+   "who": "this knee, and an ankle on the same chain drawing as much",
+   "bus_A": 106.0,
+   "times_rating": 5.3,
+   "K_per_s_no_heat_lost": 112.4,
+   "K_in_one_full_travel": 41.7,
+   "s_to_use_the_room": 0.4,
+   "K_if_held_for_ever": 2388
+  },
+  {
+   "plug": "XT60PW",
+   "case": "bus_A_at_48V",
+   "who": "this knee alone",
+   "bus_A": 40.0,
+   "times_rating": 1.14,
+   "K_per_s_no_heat_lost": 4.2,
+   "K_in_one_full_travel": 1.6,
+   "s_to_use_the_room": 12.0,
+   "K_if_held_for_ever": 111
+  },
+  {
+   "plug": "XT60PW",
+   "case": "bus_A_at_48V",
+   "who": "this knee, and an ankle on the same chain drawing as much",
+   "bus_A": 80.0,
+   "times_rating": 2.29,
+   "K_per_s_no_heat_lost": 16.7,
+   "K_in_one_full_travel": 6.2,
+   "s_to_use_the_room": 3.0,
+   "K_if_held_for_ever": 444
+  },
+  {
+   "plug": "XT60PW",
+   "case": "bus_A_at_42V",
+   "who": "this knee alone",
+   "bus_A": 46.0,
+   "times_rating": 1.31,
+   "K_per_s_no_heat_lost": 5.5,
+   "K_in_one_full_travel": 2.1,
+   "s_to_use_the_room": 9.0,
+   "K_if_held_for_ever": 147
+  },
+  {
+   "plug": "XT60PW",
+   "case": "bus_A_at_42V",
+   "who": "this knee, and an ankle on the same chain drawing as much",
+   "bus_A": 92.0,
+   "times_rating": 2.63,
+   "K_per_s_no_heat_lost": 22.1,
+   "K_in_one_full_travel": 8.2,
+   "s_to_use_the_room": 2.3,
+   "K_if_held_for_ever": 587
+  },
+  {
+   "plug": "XT60PW",
+   "case": "bus_A_with_motor_error",
+   "who": "this knee alone",
+   "bus_A": 53.0,
+   "times_rating": 1.51,
+   "K_per_s_no_heat_lost": 7.3,
+   "K_in_one_full_travel": 2.7,
+   "s_to_use_the_room": 6.8,
+   "K_if_held_for_ever": 195
+  },
+  {
+   "plug": "XT60PW",
+   "case": "bus_A_with_motor_error",
+   "who": "this knee, and an ankle on the same chain drawing as much",
+   "bus_A": 106.0,
+   "times_rating": 3.03,
+   "K_per_s_no_heat_lost": 29.4,
+   "K_in_one_full_travel": 10.9,
+   "s_to_use_the_room": 1.7,
+   "K_if_held_for_ever": 780
+  }
+ ],
+ "says": [
+  "At 8 rad/s the whole travel of the knee lasts 0.37 s, so 140 N.m at that speed cannot last longer than that in one push.",
+  "Worst case alone, 53 A: the small plug is at 2.65 times its rating and warms 10.4 K in that push. It would take 1.8 s to use up 50 K.",
+  "With an equal ankle on the same chain, 106 A: 41.7 K a push, 0.4 s to 50 K. The bigger plug: 10.9 K and 1.7 s.",
+  "Averaged over a gait the current must stay under 14 A root mean square through the first plug, ankle included: 20 A is the 85 K point, the bay leaves 50 K, and 10 K of that is kept for the push (we first wrote 20). The bigger plug: 24 A. Above that, feed the ankle by its own wire.",
+  "The maker rates neither plug for these peaks. Going over a rating on a sum is our choice, and one clamp meter and one thermocouple on a plug would settle it in an hour."
+ ],
+ "price_of_the_bigger_plug": {
+  "taller_mm": 3.4,
+  "heavier_g_for_two": 4.8,
+  "also": "CAN then needs its own small plug: no signal pins"
+ }
+}

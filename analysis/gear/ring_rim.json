@@ -1,0 +1,49 @@
+{
+ "_about": "Ring 2 when the housing only guides it: tooth root stress with the rim free to bend between planets until it meets the housing. NGSolve, whole ring, three planets.\nEvery tooth sees the whole pattern once per planet, so the swing at one root spot is what counts. The gap is a fixed size, so a harder pull closes it sooner and the factor falls: 210 N\u00b7m is run by itself, not scaled. Writes ring_rim.json. python analysis/gear/ring_rim.py",
+ "torque_out_Nm": 140,
+ "line_load_t_N_mm": 150.73212747631354,
+ "gripped": {
+  "loaded_root_MPa": 583.1056462954648,
+  "swing_MPa": 764.6788282971073,
+  "at_max": 40.8207649281934,
+  "at_min": -723.8580633689139,
+  "dofs": 240428,
+  "finer_mesh_swing_MPa": 757.4772955768707,
+  "finer_mesh_dofs": 336144
+ },
+ "guided": [
+  {
+   "torque_out_Nm": 140,
+   "swing_over_gripped": 2.201089991696806,
+   "rim_mm": 2.1,
+   "rim_in_modules": 3.5000000000000004,
+   "gap_um": 63.0,
+   "loaded_root_MPa": 358.78426003917497,
+   "swing_MPa": 1683.1269158272034,
+   "at_max": 384.13249084148345,
+   "at_min": -1298.99442498572,
+   "raw_swing_MPa": 2971.078465264902,
+   "over_gripped": 0.6152988953521054,
+   "steps": 29,
+   "last_step_mm": 0.0002977218837920169,
+   "dofs": 240010
+  },
+  {
+   "torque_out_Nm": 210.0,
+   "swing_over_gripped": 2.0412336109742584,
+   "rim_mm": 2.1,
+   "rim_in_modules": 3.5000000000000004,
+   "gap_um": 63.0,
+   "loaded_root_MPa": 569.0030939611588,
+   "swing_MPa": 2341.3321888807036,
+   "at_max": 483.4681576540817,
+   "at_min": -1857.8640312266218,
+   "raw_swing_MPa": 2786.1993833690735,
+   "over_gripped": 0.6505431706656691,
+   "steps": 30,
+   "last_step_mm": 0.00016696616361817213,
+   "dofs": 240010
+  }
+ ],
+ "kind": "computed, no K factors"
+}

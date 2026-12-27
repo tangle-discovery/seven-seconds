@@ -1,0 +1,8 @@
+{
+ "drawing_g": 751.8,
+ "pieces_g": 738.8,
+ "robot_cables_g": 29.2,
+ "heavier_of_two_g": 761.0,
+ "status": "computed",
+ "made_by": "dense/weigh.py"
+}

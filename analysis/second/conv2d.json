@@ -1,0 +1,212 @@
+{
+ "note": "levels halve every element of one mesh; reference is order 3, level 2",
+ "order1": [
+  {
+   "level": 0,
+   "dofs": 971,
+   "ke": 0.0807728,
+   "T_arkkio": 10.1026,
+   "T_maxwell": 10.1047,
+   "Bm_min": 0.144968,
+   "Bm_inset": 0.146372,
+   "Bm_1pct": 0.340284
+  },
+  {
+   "level": 1,
+   "dofs": 3791,
+   "ke": 0.0812477,
+   "T_arkkio": 10.1587,
+   "T_maxwell": 10.2713,
+   "Bm_min": 0.123894,
+   "Bm_inset": 0.125102,
+   "Bm_1pct": 0.412339
+  },
+  {
+   "level": 2,
+   "dofs": 14981,
+   "ke": 0.0815119,
+   "T_arkkio": 10.116,
+   "T_maxwell": 10.0263,
+   "Bm_min": 0.0846381,
+   "Bm_inset": 0.102489,
+   "Bm_1pct": 0.41233
+  },
+  {
+   "level": 3,
+   "dofs": 59561,
+   "ke": 0.0816561,
+   "T_arkkio": 10.1041,
+   "T_maxwell": 10.073,
+   "Bm_min": 0.0497561,
+   "Bm_inset": 0.198863,
+   "Bm_1pct": 0.417935
+  }
+ ],
+ "order2": [
+  {
+   "level": 0,
+   "dofs": 3791,
+   "ke": 0.0814178,
+   "T_arkkio": 10.1094,
+   "T_maxwell": 10.1302,
+   "Bm_min": 0.134162,
+   "Bm_inset": 0.189601,
+   "Bm_1pct": 0.423371
+  },
+  {
+   "level": 1,
+   "dofs": 14981,
+   "ke": 0.0816676,
+   "T_arkkio": 10.1032,
+   "T_maxwell": 10.0859,
+   "Bm_min": 0.101864,
+   "Bm_inset": 0.206755,
+   "Bm_1pct": 0.41989
+  },
+  {
+   "level": 2,
+   "dofs": 59561,
+   "ke": 0.0817252,
+   "T_arkkio": 10.1016,
+   "T_maxwell": 10.1065,
+   "Bm_min": 0.0681418,
+   "Bm_inset": 0.223914,
+   "Bm_1pct": 0.418355
+  }
+ ],
+ "order3": [
+  {
+   "level": 0,
+   "dofs": 8461,
+   "ke": 0.0816285,
+   "T_arkkio": 10.1052,
+   "T_maxwell": 10.1082,
+   "Bm_min": 0.158801,
+   "Bm_inset": 0.232762,
+   "Bm_1pct": 0.416296
+  },
+  {
+   "level": 1,
+   "dofs": 33571,
+   "ke": 0.0817259,
+   "T_arkkio": 10.1024,
+   "T_maxwell": 10.0998,
+   "Bm_min": 0.104256,
+   "Bm_inset": 0.230364,
+   "Bm_1pct": 0.420557
+  },
+  {
+   "level": 2,
+   "dofs": 133741,
+   "ke": 0.0817215,
+   "T_arkkio": 10.1012,
+   "T_maxwell": 10.1014,
+   "Bm_min": 0.0704116,
+   "Bm_inset": 0.227614,
+   "Bm_1pct": 0.419972
+  }
+ ],
+ "production_h2_order3": {
+  "level": 0,
+  "dofs": 11671,
+  "ke": 0.0816678,
+  "T_arkkio": 10.1041,
+  "T_maxwell": 10.1041,
+  "Bm_min": 0.125785,
+  "Bm_inset": 0.226729,
+  "Bm_1pct": 0.418198
+ },
+ "error_pct_and_order": {
+  "ke": {
+   "order1": {
+    "error_pct": [ -1.16093, -0.579834, -0.256459, -0.0800272 ],
+    "observed_order": 0.874098,
+    "richardson_limit": 0.0818292
+   },
+   "order2": {
+    "error_pct": [ -0.371692, -0.0660185, 0.00444239 ],
+    "observed_order": 2.1171,
+    "richardson_limit": 0.0817424
+   },
+   "order3": {
+    "error_pct": [ -0.113798, 0.00531854, 0.0 ],
+    "observed_order": null,
+    "richardson_limit": null
+   },
+   "production_error_pct": -0.0656987
+  },
+  "T_arkkio": {
+   "order1": {
+    "error_pct": [ 0.0137297, 0.569724, 0.146992, 0.0286627 ],
+    "observed_order": 1.83694,
+    "richardson_limit": 10.0994
+   },
+   "order2": {
+    "error_pct": [ 0.0807161, 0.0197048, 0.00359083 ],
+    "observed_order": 1.92077,
+    "richardson_limit": 10.101
+   },
+   "order3": {
+    "error_pct": [ 0.0394839, 0.0116385, 0.0 ],
+    "observed_order": 1.25853,
+    "richardson_limit": 10.1004
+   },
+   "production_error_pct": 0.0283444
+  },
+  "Bm_inset": {
+   "order1": {
+    "error_pct": [ -35.6927, -45.0373, -54.9723, -12.6313 ],
+    "observed_order": null,
+    "richardson_limit": null
+   },
+   "order2": {
+    "error_pct": [ -16.7007, -9.1638, -1.62535 ],
+    "observed_order": -0.000303073,
+    "richardson_limit": null
+   },
+   "order3": {
+    "error_pct": [ 2.2621, 1.20842, 0.0 ],
+    "observed_order": -0.197697,
+    "richardson_limit": null
+   },
+   "production_error_pct": -0.388758
+  },
+  "Bm_1pct": {
+   "order1": {
+    "error_pct": [ -18.9744, -1.81756, -1.81955, -0.484858 ],
+    "observed_order": null,
+    "richardson_limit": null
+   },
+   "order2": {
+    "error_pct": [ 0.809395, -0.0194926, -0.384992 ],
+    "observed_order": 1.18131,
+    "richardson_limit": 0.417144
+   },
+   "order3": {
+    "error_pct": [ -0.875232, 0.139353, 0.0 ],
+    "observed_order": null,
+    "richardson_limit": null
+   },
+   "production_error_pct": -0.422412
+  },
+  "Bm_min": {
+   "order1": {
+    "error_pct": [ 105.886, 75.9567, 20.2047, -29.3354 ],
+    "observed_order": 0.170426,
+    "richardson_limit": -0.22843
+   },
+   "order2": {
+    "error_pct": [ 90.5394, 44.6694, -3.22354 ],
+    "observed_order": -0.062261,
+    "richardson_limit": null
+   },
+   "order3": {
+    "error_pct": [ 125.532, 48.0667, 0.0 ],
+    "observed_order": 0.688519,
+    "richardson_limit": 0.0150765
+   },
+   "production_error_pct": 78.6429
+  }
+ },
+ "seconds": 209.359
+}

@@ -1,0 +1,122 @@
+{
+ "_about": "The knee's rubber end stops (dense/sub/thigh.py stop_bumper): how much of a blow does the rubber take before it is flat? By hand.\n\nRubber as a block glued to its steel plate, pressed by the shin's hard face at the stop's radius. Pressure s = Ec / 3 (1 / l^2 - l), l the height left over the height at rest; Ec = E (1 + 2 k S^2); S = pressed area over free side area. Energy is the area under that curve.\nE from the hardness by Gent 1958. A quick blow meets stiffer rubber than a slow one: `quick` multiplies the pressure, 1 to 2. Friction at the knee, bending of bracket and shin and the rubber's own losses are left out.\npython analysis/structure/stop.py        writes stop.json",
+ "bumper": {
+  "area_mm2": 240.4,
+  "rubber_over_the_plate_mm": 4.4,
+  "radius_mm": 57.0,
+  "shape_factor": 0.803,
+  "hardness_shore_A": 70.0,
+  "E_MPa": 5.52,
+  "E_in_the_block_MPa": 9.29,
+  "flat_at_deg": 4.42
+ },
+ "rubber_can_take": {
+  "pressed_share": 0.5,
+  "energy_J": 2.05,
+  "energy_if_quick_twice_J": 4.09,
+  "knee_Nm": 148,
+  "degrees": 2.21,
+  "free_leg_speed_rad_s": 4.06,
+  "free_leg_speed_if_quick_twice_rad_s": 5.75
+ },
+ "moving": {
+  "leg_kgm2": 0.2078,
+  "rotor_at_the_knee_kgm2": 0.04,
+  "together_kgm2": 0.2478
+ },
+ "a_motor": {
+  "torque_Nm": 140,
+  "leaning_slowly": {
+   "pressed_share": 0.488,
+   "degrees": 2.16,
+   "knee_Nm": 140,
+   "within_the_rubber": true
+  },
+  "from_rest_at_the_rubber": {
+   "pressed_share": 0.745,
+   "degrees": 3.3,
+   "knee_Nm": "no value: past 60 % the rubber is no spring any more and the steel behind it takes the blow",
+   "within_the_rubber": false
+  }
+ },
+ "b_free_leg": [
+  {
+   "knee_rad_s": 8.0,
+   "energy_J": 7.9,
+   "rubber_takes_pct": 26,
+   "rubber_takes_if_quick_twice_pct": 52,
+   "brake_with_the_motor_deg": 3.2,
+   "pressed_share": 0.743,
+   "degrees": 3.29,
+   "knee_Nm": "no value: past 60 % the rubber is no spring any more and the steel behind it takes the blow",
+   "within_the_rubber": false
+  },
+  {
+   "knee_rad_s": 9.4,
+   "energy_J": 10.9,
+   "rubber_takes_pct": 19,
+   "rubber_takes_if_quick_twice_pct": 37,
+   "brake_with_the_motor_deg": 4.5,
+   "pressed_share": 0.793,
+   "degrees": 3.51,
+   "knee_Nm": "no value: past 60 % the rubber is no spring any more and the steel behind it takes the blow",
+   "within_the_rubber": false
+  },
+  {
+   "knee_rad_s": 13.3,
+   "energy_J": 21.9,
+   "rubber_takes_pct": 9,
+   "rubber_takes_if_quick_twice_pct": 19,
+   "brake_with_the_motor_deg": 9.0,
+   "pressed_share": 0.878,
+   "degrees": 3.88,
+   "knee_Nm": "no value: past 60 % the rubber is no spring any more and the steel behind it takes the blow",
+   "within_the_rubber": false
+  },
+  {
+   "knee_rad_s": 18.8,
+   "energy_J": 43.8,
+   "rubber_takes_pct": 5,
+   "rubber_takes_if_quick_twice_pct": 9,
+   "brake_with_the_motor_deg": 17.9,
+   "pressed_share": 0.933,
+   "degrees": 4.13,
+   "knee_Nm": "no value: past 60 % the rubber is no spring any more and the steel behind it takes the blow",
+   "within_the_rubber": false
+  },
+  {
+   "knee_rad_s": 23.1,
+   "energy_J": 66.1,
+   "rubber_takes_pct": 3,
+   "rubber_takes_if_quick_twice_pct": 6,
+   "brake_with_the_motor_deg": 27.1,
+   "pressed_share": 0.954,
+   "degrees": 4.22,
+   "knee_Nm": "no value: past 60 % the rubber is no spring any more and the steel behind it takes the blow",
+   "within_the_rubber": false
+  }
+ ],
+ "c_leg_drops_straight": {
+  "what": "no power, no brake, no friction: the shank falls from level to hanging and meets the straight stop",
+  "energy_J": 7.0,
+  "speed_rad_s": 7.5,
+  "rubber_takes_pct": 29,
+  "pressed_share": 0.723,
+  "degrees": 3.2,
+  "knee_Nm": "no value: past 60 % the rubber is no spring any more and the steel behind it takes the blow",
+  "within_the_rubber": false
+ },
+ "block_needed_for_8_rad_s": {
+  "times_this_volume": 3.9,
+  "volume_mm3": 4097
+ },
+ "kinds": {
+  "E": "published relation: A. N. Gent, On the relation between indentation hardness and Young's modulus, Rubber Chemistry and Technology 31 (4), 896-906, 1958, doi 10.5254/1.3542351, as printed in Wikipedia's article Shore durometer; the paper itself was not opened",
+  "shape_constant": "0.53, assumed",
+  "limit": "0.5, assumed",
+  "quick": "1 to 2, assumed",
+  "hardness": "assumed in dense/sub/thigh.py",
+  "rest": "computed by hand"
+ },
+ "answer": "Leaning on it, yes: 140 N·m presses the rubber by 49 %, just inside our limit of 50. Full torque all at once, no: 74 %, from rest and already touching. A free leg, no: at 8 rad/s it carries 7.9 J and the rubber takes 2.0 J, or 4.1 J if quick rubber is twice as stiff. The rubber alone stops a leg of 4.1 to 5.8 rad/s. The drive has to brake first: 3.2 degrees at full torque from 8 rad/s."
+}

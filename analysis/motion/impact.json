@@ -1,0 +1,164 @@
+{
+ "kind": "computed: analysis/motion/impact.py, knee.motion.impact",
+ "design": "the knee v7",
+ "inputs": {
+  "rotor_inertia_kgm2": {
+   "value": 5.980551036565415e-05,
+   "of_it_gears": 5.528619081363268e-07,
+   "kind": "computed: knee.em and knee.gear"
+  },
+  "at_the_joint_kgm2": 0.04,
+  "ratio": 25.8522,
+  "gear_stiffness_Nm_per_rad": {
+   "value": 58271.0,
+   "kind": "computed: knee.gear"
+  },
+  "sole_N_per_m": {
+   "value": 100000.0,
+   "kind": "assumed: 10 mm rubber; a press test of one sole settles it"
+  },
+  "end_stop_Nm_per_rad": {
+   "value": 3000.0,
+   "kind": "assumed: rubber"
+  }
+ },
+ "rows": [
+  {
+   "case": "one foot, step down of 5 cm",
+   "torque_Nm": 145.0,
+   "by_hand_Nm": [
+    93.0,
+    189.0
+   ],
+   "foot_force_N": 1341.0,
+   "body_weights": 3.0,
+   "knee_force_N": 1244.0,
+   "knee_rate_rad_s": 9.4
+  },
+  {
+   "case": "one foot, step down of 10 cm",
+   "torque_Nm": 165.0,
+   "by_hand_Nm": [
+    114.0,
+    210.0
+   ],
+   "foot_force_N": 1655.0,
+   "body_weights": 3.7,
+   "knee_force_N": 1429.0,
+   "knee_rate_rad_s": 13.3
+  },
+  {
+   "case": "one foot, step down of 20 cm",
+   "torque_Nm": 189.0,
+   "by_hand_Nm": [
+    143.0,
+    239.0
+   ],
+   "foot_force_N": 2050.0,
+   "body_weights": 4.6,
+   "knee_force_N": 1622.0,
+   "knee_rate_rad_s": 18.8
+  },
+  {
+   "case": "one foot, step down of 30 cm",
+   "torque_Nm": 207.0,
+   "by_hand_Nm": [
+    165.0,
+    261.0
+   ],
+   "foot_force_N": 2336.0,
+   "body_weights": 5.3,
+   "knee_force_N": 1779.0,
+   "knee_rate_rad_s": 23.1
+  },
+  {
+   "case": "both feet, jump from 30 cm",
+   "torque_Nm": 186.0,
+   "by_hand_Nm": [
+    142.0,
+    261.0
+   ],
+   "foot_force_N": 2086.0,
+   "body_weights": 4.7,
+   "knee_force_N": 1603.0,
+   "knee_rate_rad_s": 23.1
+  },
+  {
+   "case": "foot catches a kerb in mid swing",
+   "torque_Nm": 102.0,
+   "by_hand_Nm": [
+    93.0,
+    93.0
+   ],
+   "foot_force_N": 1073.0,
+   "body_weights": 2.4,
+   "knee_force_N": null,
+   "knee_rate_rad_s": 8.0
+  },
+  {
+   "case": "rubber end stop",
+   "torque_Nm": 49.0,
+   "by_hand_Nm": [
+    50.0,
+    50.0
+   ],
+   "foot_force_N": null,
+   "body_weights": null,
+   "knee_force_N": null,
+   "knee_rate_rad_s": 8.0
+  }
+ ],
+ "worst": {
+  "case": "one foot, step down of 30 cm",
+  "torque_Nm": 207.0,
+  "by_hand_Nm": [
+   165.0,
+   261.0
+  ],
+  "foot_force_N": 2336.0,
+  "body_weights": 5.3,
+  "knee_force_N": 1779.0,
+  "knee_rate_rad_s": 23.1
+ },
+ "over_peak": 1.48,
+ "steel_end_stop": {
+  "torque_Nm": 493.0,
+  "by_hand_if_the_leg_stays_put_Nm": 401.0,
+  "says": "a bare steel stop is not allowed: it needs rubber"
+ },
+ "sweep": {
+  "what": "landing on one foot from 10 cm, one assumption moved at a time",
+  "rows": [
+   {
+    "change": "soft sole, 30 kN/m",
+    "torque_Nm": 150.0,
+    "foot_force_N": 1320.0
+   },
+   {
+    "change": "hard sole, 300 kN/m",
+    "torque_Nm": 199.0,
+    "foot_force_N": 2232.0
+   },
+   {
+    "change": "rotor twice as heavy",
+    "torque_Nm": 183.0,
+    "foot_force_N": 1803.0
+   },
+   {
+    "change": "ratio 10, rotor as here",
+    "torque_Nm": 145.0,
+    "foot_force_N": 1509.0
+   },
+   {
+    "change": "motor switched off on touch-down",
+    "torque_Nm": 61.0,
+    "foot_force_N": 922.0
+   }
+  ]
+ },
+ "time_step": {
+  "4 us": 164.734,
+  "2 us": 164.734,
+  "1 us": 164.734
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "group": "T-Motor",
+ "results": {
+  "kM": {
+   "predicted": 0.24298942174058025,
+   "low": 0.21299726727154686,
+   "high": 0.28308526119258826,
+   "target": 0.21794017790887804,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "kT": {
+   "predicted": 0.08631044877515243,
+   "low": 0.07673786029509999,
+   "high": 0.08596656156864933,
+   "target": 0.0814,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "R_LL": {
+   "predicted": 0.1681217896255899,
+   "low": 0.11698143376296609,
+   "high": 0.1977598404543749,
+   "target": 0.186,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "L_LL": {
+   "predicted": 0.00013578752140363872,
+   "low": 9.238811338192577e-05,
+   "high": 0.0001442580414390325,
+   "target": 0.000138,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "J_kgcm2": {
+   "predicted": 0.6040867479525686,
+   "low": 0.5275437362842123,
+   "high": 0.6640616362235598,
+   "target": 1.2,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "mass_g": {
+   "predicted": 168.86433922005043,
+   "low": 153.69004026125086,
+   "high": 176.73239840405645,
+   "target": 240,
+   "target_kind": "published",
+   "spent": false
+  },
+  "cogging_pp": {
+   "predicted": 0.02104218060813901,
+   "low": 0.0,
+   "high": 0.0,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "turns_eff": {
+   "predicted": 16.0,
+   "low": 13.654968485239626,
+   "high": 16.280342771270323,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "B_tooth": {
+   "predicted": 1.366819168170701,
+   "low": 1.283319411934111,
+   "high": 1.605862951265092,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "copper_g": {
+   "predicted": 58.975461638309945,
+   "low": 46.64341413170694,
+   "high": 66.30587182382627,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "magnet_g": {
+   "predicted": 20.624032320910164,
+   "low": 16.198847805984496,
+   "high": 23.827132067673567,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  }
+ },
+ "note": "cross-section borrowed from its sister GL80: a weak test. Delta winding, star-equivalent values; turns counted by eye and strands in parallel unknown",
+ "thermal_error": null,
+ "seconds": 11.8
+}

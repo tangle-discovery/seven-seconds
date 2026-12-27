@@ -1,0 +1,134 @@
+{
+ "cast": {
+  "rgb": [
+   146,
+   138,
+   124
+  ],
+  "metal": 0.55,
+  "rough": 0.62,
+  "what": "sand-cast AZ91 magnesium, anodised matt"
+ },
+ "machined": {
+  "rgb": [
+   205,
+   206,
+   204
+  ],
+  "metal": 1.0,
+  "rough": 0.27,
+  "what": "7075 aluminium, turned or milled, clear anodised"
+ },
+ "rubber": {
+  "rgb": [
+   30,
+   30,
+   31
+  ],
+  "metal": 0.0,
+  "rough": 0.82,
+  "what": "moulded nitrile, 60 Shore A"
+ },
+ "anodised": {
+  "rgb": [
+   44,
+   46,
+   50
+  ],
+  "metal": 0.75,
+  "rough": 0.42,
+  "what": "6082 aluminium, black hard anodised"
+ },
+ "enamel": {
+  "rgb": [
+   104,
+   126,
+   110
+  ],
+  "metal": 0.0,
+  "rough": 0.34,
+  "coat": 0.25,
+  "what": "machine-tool enamel, grey green"
+ },
+ "glass": {
+  "rgb": [
+   12,
+   16,
+   28
+  ],
+  "metal": 0.0,
+  "rough": 0.04,
+  "coat": 1.0,
+  "what": "coated lens"
+ },
+ "steel": {
+  "rgb": [
+   120,
+   118,
+   112
+  ],
+  "metal": 1.0,
+  "rough": 0.35,
+  "what": "zinc-nickel plated screws, hardened pins"
+ },
+ "webbing": {
+  "rgb": [
+   176,
+   120,
+   44
+  ],
+  "metal": 0.0,
+  "rough": 0.9,
+  "what": "polyester strap"
+ },
+ "polymer": {
+  "rgb": [
+   58,
+   60,
+   62
+  ],
+  "metal": 0.0,
+  "rough": 0.55,
+  "what": "glass-filled nylon"
+ },
+ "signal": {
+  "rgb": [
+   168,
+   44,
+   30
+  ],
+  "metal": 0.0,
+  "rough": 0.4,
+  "what": "emergency stop button"
+ },
+ "knee": {
+  "rgb": [
+   50,
+   50,
+   53
+  ],
+  "metal": 0.8,
+  "rough": 0.38,
+  "what": "6082 and 7075 aluminium, hard anodised near black, rims turned bright afterwards"
+ },
+ "sawn": {
+  "rgb": [
+   198,
+   196,
+   190
+  ],
+  "metal": 1.0,
+  "rough": 0.3,
+  "what": "the same casting, sawn through"
+ },
+ "plug": {
+  "rgb": [
+   206,
+   158,
+   34
+  ],
+  "metal": 0.0,
+  "rough": 0.42,
+  "what": "yellow nylon of the XT30 family of plugs"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "gear_stiffness_Nm_per_rad": 58271,
+ "ratio": 25.8522,
+ "reflected_inertia_kgm2": 0.0301,
+ "torque_through_the_gear_Nm": [
+  {
+   "fall": "landing",
+   "sole": "steel sole",
+   "our solid gears": 405,
+   "spring gear": 168
+  },
+  {
+   "fall": "landing",
+   "sole": "hard plastic sole",
+   "our solid gears": 244,
+   "spring gear": 164
+  },
+  {
+   "fall": "landing",
+   "sole": "thin rubber",
+   "our solid gears": 186,
+   "spring gear": 167
+  },
+  {
+   "fall": "landing",
+   "sole": "10 mm rubber",
+   "our solid gears": 160,
+   "spring gear": 151
+  },
+  {
+   "fall": "stumble",
+   "sole": "steel sole",
+   "our solid gears": 395,
+   "spring gear": 98
+  },
+  {
+   "fall": "stumble",
+   "sole": "hard plastic sole",
+   "our solid gears": 274,
+   "spring gear": 98
+  },
+  {
+   "fall": "stumble",
+   "sole": "thin rubber",
+   "our solid gears": 149,
+   "spring gear": 96
+  },
+  {
+   "fall": "stumble",
+   "sole": "10 mm rubber",
+   "our solid gears": 80,
+   "spring gear": 85
+  }
+ ],
+ "own_stop": {
+  "fall": "knee into its own rubber stop",
+  "our solid gears": 41,
+  "spring gear": 54
+ },
+ "dead_stop_at_8_rad_s_Nm": 350,
+ "spring_gear_windup_at_peak_deg": 4.0,
+ "kind": "computed with knee/motion.py impact: 0.10 m drop on one foot, or a kerb at 8 rad/s; sole stiffnesses and rotor inertia assumed"
+}

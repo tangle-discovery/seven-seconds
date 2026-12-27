@@ -1,0 +1,110 @@
+{
+ "case": "The rival design's stated case, ours beside a G1-like knee: 17.5 N\u00b7m at the output, motor at 3,000 rpm, 40 C still air, 0.32 W/K to the leg, his limits",
+ "kind": "computed",
+ "design": "the knee v7",
+ "ours": {
+  "joint_speed_rad_s": 12.15,
+  "C": {
+   "windings": 121.1,
+   "housing": 114.2,
+   "gears": 129.3,
+   "rotor": 124.7
+  },
+  "heat_W": {
+   "copper_20C": 5.3,
+   "iron": 17.3,
+   "gear": 15.5
+  },
+  "continuous_Nm": 0.0,
+  "limited_by": "housing"
+ },
+ "g1_like": {
+  "joint_speed_rad_s": 13.96,
+  "C": {
+   "windings": 122.6,
+   "housing": 113.4,
+   "gears": 130.2,
+   "rotor": 124.1
+  },
+  "heat_W": {
+   "copper_20C": 8.0,
+   "iron": 8.8,
+   "gear": 18.0
+  },
+  "continuous_Nm": 6.42,
+  "limited_by": "housing"
+ },
+ "g1_like_with_our_gear_loss": {
+  "joint_speed_rad_s": 13.96,
+  "C": {
+   "windings": 122.2,
+   "housing": 113.0,
+   "gears": 129.6,
+   "rotor": 123.6
+  },
+  "heat_W": {
+   "copper_20C": 7.9,
+   "iron": 8.8,
+   "gear": 17.8
+  },
+  "continuous_Nm": 6.49,
+  "limited_by": "housing"
+ },
+ "his_page": {
+  "continuous_Nm": 8.7,
+  "kind": "published",
+  "source": "https://grantgao.net/g1-actuator/",
+  "note": "his calculation, 95 % per stage"
+ },
+ "g1_like_em": {
+  "kM20": 0.2980942214837448,
+  "sat_T": 9.201181078051253,
+  "sat_n": 2.0828225382874783,
+  "fe_h": 0.015564439668741204,
+  "fe_e": 3.983613809138965e-05,
+  "J_rotor_kgm2": 4.384070018705366e-05,
+  "T_max_demag_Nm": 8.078977008659718
+ },
+ "g1_hardware_walk": {
+  "ours": {
+   "torque_rms_Nm": 15.65,
+   "mean_motor_rpm": 478,
+   "C": {
+    "windings": 61.8,
+    "housing": 58.9,
+    "gears": 60.6,
+    "rotor": 60.3
+   },
+   "heat_W": {
+    "copper_20C": 3.97,
+    "iron": 1.35,
+    "gear": 1.59
+   }
+  },
+  "g1_like": {
+   "torque_rms_Nm": 15.65,
+   "mean_motor_rpm": 416,
+   "C": {
+    "windings": 68.5,
+    "housing": 63.7,
+    "gears": 65.3,
+    "rotor": 65.0
+   },
+   "heat_W": {
+    "copper_20C": 6.09,
+    "iron": 0.82,
+    "gear": 1.6
+   }
+  },
+  "note": "a real G1's measured knee torque and speed, scaled to 45 kg, in the same 40 C air and mounting"
+ },
+ "what_it_would_take_Nm": {
+  "as is": 0.0,
+  "iron loss halved": 8.67,
+  "gear drag halved": 1.65,
+  "gear friction down a quarter": 0.0,
+  "motor constant up 10 %": 0.0,
+  "iron and drag halved": 10.72,
+  "iron and drag halved, friction down a quarter": 12.39
+ }
+}

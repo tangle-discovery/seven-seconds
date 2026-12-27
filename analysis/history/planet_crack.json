@@ -1,0 +1,36 @@
+{
+ "pressure_on_the_planets_own_race": {
+  "peak, 140 N m": {
+   "stage1_MPa": 1995,
+   "stage2_MPa": 1641
+  },
+  "people's walk, 10 N m rms": {
+   "stage1_MPa": 525,
+   "stage2_MPa": 432
+  },
+  "a G1's walk, 16 N m rms": {
+   "stage1_MPa": 667,
+   "stage2_MPa": 549
+  }
+ },
+ "helicopter_2016_outer_race_MPa": {
+  "maker": 1800,
+  "independent": 1843,
+  "kind": "published, AIBN SL 2018/04 tables 11 and 12, the bearing type that broke"
+ },
+ "rim_under_the_teeth_mm": 2.25,
+ "knee_degrees_between_ticks_of_one_bad_tooth": {
+  "stage2": {
+   "ring_tooth": 120.0,
+   "planet_tooth_once_a_turn": 132.8,
+   "sun_tooth": 30.3
+  },
+  "stage1": {
+   "ring_tooth": 24.2,
+   "planet_tooth_once_a_turn": 27.2,
+   "sun_tooth": 5.7
+  }
+ },
+ "reading": "A walking knee swings about 60 degrees. A bad ring tooth ticks once or not at all in that, always at the same angle; a bad sun tooth ticks every few steps of the protractor. A crack through the rim from the needle side does not tick until the rim opens.",
+ "kind": "computed; needle load share 5/Z and needle end corners assumed; a planet tooth meets the ring once and the sun once in each turn, on opposite flanks"
+}

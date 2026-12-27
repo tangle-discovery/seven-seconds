@@ -1,0 +1,190 @@
+{
+ "_about": "How high the 48 V rail goes when a braking knee has no battery to feed. analysis/assembly/surge.py. Sums on data sheets and the motor model; nothing was built.",
+ "kind": "computed",
+ "design_version": 7,
+ "clamp": {
+  "part": "SMBJ58A",
+  "source": "https://www.vishay.com/docs/88392/smbj.pdf page 2: opens 64.4 to 71.2 V at 1 mA, 93.6 V at 6.4 A (10/1000 us), 600 W",
+  "slope_ohm": 3.5,
+  "slope_kind": "computed: a straight line through the two published points of the hardest part",
+  "stays_under_80_V_up_to_A": 2.5
+ },
+ "limits_V": {
+  "bridge_switch": [
+   80,
+   "https://www.infineon.com/assets/row/public/documents/24/49/infineon-isc016n08nm8-datasheet-en.pdf page 3"
+  ],
+  "brake_switch": [
+   80,
+   "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsz075n08ns5-datasheet-en.pdf page 1"
+  ],
+  "gate_driver_VM_pin": [
+   80,
+   "https://www.ti.com/lit/ds/symlink/drv8353.pdf, Absolute Maximum Ratings, VM"
+  ],
+  "gate_driver_VDRAIN_pin": [
+   102,
+   "same table"
+  ],
+  "capacitor": [
+   100,
+   "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM32EC72A106KE05-01.pdf page 2"
+  ]
+ },
+ "brake_feeds_the_clamp": [
+  {
+   "knee_rad_s": 2,
+   "power_back_W": 62,
+   "braking_Nm": 62,
+   "clamp_A": 0.8,
+   "clamp_V_soft_part": 67.6,
+   "clamp_V_hard_part": 74.1,
+   "clamp_W": 62
+  },
+  {
+   "knee_rad_s": 4,
+   "power_back_W": 243,
+   "braking_Nm": 117,
+   "clamp_A": 3.0,
+   "clamp_V_soft_part": 75.6,
+   "clamp_V_hard_part": 81.6,
+   "clamp_W": 243
+  },
+  {
+   "knee_rad_s": 8,
+   "power_back_W": 833,
+   "braking_Nm": 157,
+   "clamp_A": 8.3,
+   "clamp_V_soft_part": 95.1,
+   "clamp_V_hard_part": 100.3,
+   "clamp_W": 833
+  },
+  {
+   "knee_rad_s": 12,
+   "power_back_W": 1460,
+   "braking_Nm": 157,
+   "clamp_A": 12.6,
+   "clamp_V_soft_part": 110.6,
+   "clamp_V_hard_part": 115.5,
+   "clamp_W": 1460
+  },
+  {
+   "knee_rad_s": 20,
+   "power_back_W": 2715,
+   "braking_Nm": 157,
+   "clamp_A": 19.5,
+   "clamp_V_soft_part": 134.9,
+   "clamp_V_hard_part": 139.4,
+   "clamp_W": 2715
+  }
+ ],
+ "every_switch_open": {
+  "braking at the peak, 85 A, 8 rad/s, rail at 48 V": {
+   "no_clamp": 107.3,
+   "with_clamp": {
+    "volts": 100.3,
+    "amps": 85,
+    "clamp_A": 8.3
+   },
+   "no_clamp_old_hot_capacitors": 134.6
+  },
+  "braking at the peak, 85 A, 8 rad/s, full battery": {
+   "no_clamp": 113.0,
+   "with_clamp": {
+    "volts": 104.9,
+    "amps": 85,
+    "clamp_A": 9.6
+   },
+   "no_clamp_old_hot_capacitors": 139.1
+  },
+  "half of it, 42 A, 8 rad/s, rail at 48 V": {
+   "no_clamp": 64.4,
+   "with_clamp": {
+    "volts": 64.4,
+    "amps": 42,
+    "clamp_A": 0.0
+   },
+   "no_clamp_old_hot_capacitors": 73.9
+  },
+  "standing, 10 A, rail at 38 V": {
+   "no_clamp": 38.6,
+   "with_clamp": {
+    "volts": 38.6,
+    "amps": 10,
+    "clamp_A": 0.0
+   },
+   "no_clamp_old_hot_capacitors": 38.9
+  }
+ },
+ "low_switches_closed": {
+  "4 rad/s": {
+   "first_swing_A": 109,
+   "steady_A": 87,
+   "rail_if_the_driver_then_lets_go_before_the_brake_switches_hold": {
+    "rail at 48 V": 105.7,
+    "rail at 38 V": 93.5
+   }
+  },
+  "8 rad/s": {
+   "first_swing_A": 160,
+   "steady_A": 101,
+   "rail_if_the_driver_then_lets_go_before_the_brake_switches_hold": {
+    "rail at 48 V": 125.7,
+    "rail at 38 V": 113.4
+   }
+  },
+  "20 rad/s": {
+   "first_swing_A": 220,
+   "steady_A": 106,
+   "rail_if_the_driver_then_lets_go_before_the_brake_switches_hold": {
+    "rail at 48 V": 141.7,
+    "rail at 38 V": 131.1
+   }
+  }
+ },
+ "cure": {
+  "what": "A comparator on the rail closes the three low switches. The current then runs round in the motor and nothing reaches the rail.",
+  "trip_V": 64.0,
+  "trip_band_V": [
+   62.7,
+   65.3
+  ],
+  "all_delays_together_us": 3.0,
+  "highest_rail_V_usual": 69.4,
+  "highest_rail_V_worst": 74.0,
+  "delay_that_would_reach_80_V_us": 4.4,
+  "grams": 0,
+  "kind": "chosen; the 2 % band and the 3 us are assumed and must be measured",
+  "why_not_lower": "a full battery is 54.6 V and the ripple at the peak adds 5.9 V to it; 2.2 V are left before it trips by mistake"
+ },
+ "ripple_at_the_peak_V": {
+  "as the label says": 2.2,
+  "half left, what brake.py assumed": 4.7,
+  "by the curve, 48 V": 10.0,
+  "by the curve, full battery": 11.8,
+  "by the curve, full battery, old and hot": 23.0,
+  "cable_uH": 1.0,
+  "resonance_with_the_cable_kHz": 19.6,
+  "kind": "computed; 1 uH and 30 mOhm of cable assumed"
+ },
+ "plugging_into_a_live_lead_V": {
+  "30 mOhm in the loop": {
+   "no_clamp": 142.4,
+   "with_clamp": 139.7
+  },
+  "100 mOhm in the loop": {
+   "no_clamp": 76.8,
+   "with_clamp": 76.7
+  },
+  "kind": "computed; 1 uH assumed"
+ },
+ "switches_of_100_V": {
+  "part": "ISC022N10NM6, 100 V, 2.24 mOhm at most",
+  "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-isc022n10nm6-datasheet-en.pdf",
+  "more_heat_in_a_leg_at_90_A_W": 3.6,
+  "warmer_solder_after_10_s_K": 7.7,
+  "more_resistance_percent": 37,
+  "price": "not on file",
+  "not_enough_alone": "the gate driver's VM pin and the three brake switches stop at 80 V too; it needs a separate supply for VM and other brake switches as well"
+ }
+}

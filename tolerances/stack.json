@@ -1,0 +1,1072 @@
+{
+ "_about": "Tolerance stacks of the knee, worst case and Monte Carlo, ending in what a user feels.\n\nEverything nominal is read from design/knee.json and design/spec.json; loads come from knee/gear.py, knee/bearing.py and knee/motion.py. The only numbers that live here\nare the tolerances themselves (TOL), each with its kind. Change one and run again:\n\n    python tolerances/stack.py            writes stack.json, stack.md\n\n1 air gap       how thin the gap gets, how far the rotor sits off centre, and the sideways pull that makes (N)\n2 load sharing  pin position error against tooth springiness: the hardest worked planet, Kgamma\n3 lost motion   tooth play, runout, needle clearance: arc minutes at the knee, millimetres at the foot\n4 fits          aluminium round steel from cold to hot: play of the output bearing (knee.bearing.seat_heat), gap round the guided second ring gear, play of its lugs\n5 ripple        cogging and gear error as Nm at the output\n",
+ "design": "the knee",
+ "tolerances": {
+  "magnet_t_um": {
+   "value": 30,
+   "kind": "assumed: ground NdFeB arcs, +-0.03 mm is a common catalogue class; a supplier drawing settles it"
+  },
+  "glue_um": {
+   "value": 15,
+   "kind": "assumed: magnet bond line 0.05 +-0.015 mm set by glass beads"
+  },
+  "rotor_turned_od_grade": {
+   "value": 6,
+   "kind": "assumed: rotor seat under the magnets turned to IT6"
+  },
+  "stator_bore_um": {
+   "value": 20,
+   "kind": "assumed: laser cut, bonded stack, bore radius +-0.02 mm, not ground"
+  },
+  "seat_coax_um": {
+   "value": 10,
+   "kind": "assumed: stator seat to rotor bearing boss, bored in one clamping, 0.02 mm total runout"
+  },
+  "bearing_play_um": {
+   "value": [
+    3,
+    13
+   ],
+   "kind": "published range for CN clearance of small ball bearings, ISO 5753, 10 to 18 mm bore: 3 to 18; matched pair with a wave spring leaves about 3 to 13"
+  },
+  "rotor_runout_um": {
+   "value": 10,
+   "kind": "assumed: rotor ring to its own shaft, 0.02 mm total runout after turning on the shaft"
+  },
+  "boss_tilt_mrad": {
+   "value": 0.25,
+   "kind": "assumed: bearing pair seat errors of 5 um over the span"
+  },
+  "gear_quality": {
+   "value": 6,
+   "kind": "assumed: ISO 1328 quality 6 ground external gears; ring skived, quality 7"
+  },
+  "ring_quality": {
+   "value": 7,
+   "kind": "assumed"
+  },
+  "thin_um": {
+   "value": [
+    6,
+    16
+   ],
+   "kind": "assumed: tooth thinning of each flank pair at the pitch circle, the drawing's allowance"
+  },
+  "pin_pos_um": {
+   "value": 8,
+   "kind": "assumed: true position of planet pins, jig bored or milled in one clamping, +-0.008 mm tangential and radial"
+  },
+  "centre_um": {
+   "value": 6,
+   "kind": "assumed: sun axis to ring axis"
+  },
+  "needle_play_um": {
+   "value": [
+    5,
+    15
+   ],
+   "kind": "assumed: radial clearance of the needle row, pin h5 and bore G6"
+  },
+  "planet_thick_um": {
+   "value": 3,
+   "kind": "assumed: tooth thickness difference inside one matched set of planets"
+  },
+  "ring_guide_um": {
+   "value": [
+    30,
+    79
+   ],
+   "kind": "ISO 286: 67.7 F7/h6 on the diameter, as drawn"
+  },
+  "lug_play_um": {
+   "value": [
+    4,
+    24
+   ],
+   "kind": "ISO 286: lugs 5 H7/g6, as drawn"
+  },
+  "fpt_share": {
+   "value": 0.5,
+   "kind": "assumed: transmission error amplitude as a share of the single pitch error of the worse gear"
+  }
+ },
+ "air_gap": {
+  "nominal_um": 400.0,
+  "worst_min_um": 300.4958284570266,
+  "mc_min_um": {
+   "mean": 394.2972233708116,
+   "p50": 394.25952099404975,
+   "p99": 431.0820295487065,
+   "p01": 357.2440383473864,
+   "max": 457.0986542025196,
+   "min": 331.04654662359167
+  },
+  "hot_change_um": 14.312899999999999,
+  "eccentricity_worst_um": 29.94375,
+  "eccentricity_um": {
+   "mean": 5.696694022843344,
+   "p50": 5.265820567999726,
+   "p99": 14.440579422138962,
+   "p01": 0.57589667701049,
+   "max": 22.364685779919945,
+   "min": 0.02158042081764199
+  },
+  "pull_N_per_mm": 445.0,
+  "pull_worst_N": 13.32496875,
+  "pull_N": {
+   "mean": 2.5350288401652885,
+   "p50": 2.343290152759878,
+   "p99": 6.426057842851838,
+   "p01": 0.25627402126966803,
+   "max": 9.952285172064375,
+   "min": 0.009603287263850685
+  },
+  "parts_um": {
+   "size": [
+    30,
+    15,
+    4.560421542973342,
+    20
+   ],
+   "eccentricity": [
+    10,
+    6.5,
+    10,
+    3.44375
+   ]
+  }
+ },
+ "load_sharing": {
+  "stage1": {
+   "ours": {
+    "planets": 3,
+    "floating": true,
+    "spring_N_um": 8.822116852773334,
+    "windup_um": 44.19373858638728,
+    "Kgamma": {
+     "mean": 1.0000000000000004,
+     "p50": 1.0000000000000002,
+     "p99": 1.0000000000000007,
+     "p01": 1.0000000000000002,
+     "max": 1.0000000000000007,
+     "min": 1.0000000000000002
+    }
+   },
+   "stiff_sun": {
+    "planets": 3,
+    "floating": false,
+    "spring_N_um": 8.822116852773334,
+    "windup_um": 44.19373858638728,
+    "Kgamma": {
+     "mean": 1.1153329958220952,
+     "p50": 1.106432555536239,
+     "p99": 1.2882392921365946,
+     "p01": 1.0127466609588394,
+     "max": 1.3944523757492355,
+     "min": 1.00109498227048
+    }
+   },
+   "walking": {
+    "planets": 3,
+    "floating": true,
+    "spring_N_um": 8.822116852773334,
+    "windup_um": 8.838747717277458,
+    "Kgamma": {
+     "mean": 1.0000000000000004,
+     "p50": 1.0000000000000004,
+     "p99": 1.0000000000000004,
+     "p01": 1.0,
+     "max": 1.000000000000001,
+     "min": 0.9999999999999998
+    }
+   }
+  },
+  "stage2": {
+   "ours": {
+    "planets": 3,
+    "floating": true,
+    "spring_N_um": 17.753558554870335,
+    "windup_um": 67.92198961597506,
+    "Kgamma": {
+     "mean": 1.0,
+     "p50": 1.0000000000000002,
+     "p99": 1.0000000000000007,
+     "p01": 1.0,
+     "max": 1.0000000000000007,
+     "min": 0.9999999999999998
+    }
+   },
+   "stiff_sun": {
+    "planets": 3,
+    "floating": false,
+    "spring_N_um": 17.753558554870335,
+    "windup_um": 67.92198961597506,
+    "Kgamma": {
+     "mean": 1.0808268657535844,
+     "p50": 1.0747821201455243,
+     "p99": 1.202616300020308,
+     "p01": 1.0091959402336743,
+     "max": 1.2997901649644983,
+     "min": 1.0003965524933687
+    }
+   },
+   "walking": {
+    "planets": 3,
+    "floating": true,
+    "spring_N_um": 17.753558554870335,
+    "windup_um": 13.584397923195013,
+    "Kgamma": {
+     "mean": 1.0,
+     "p50": 1.0000000000000002,
+     "p99": 1.0000000000000004,
+     "p01": 1.0,
+     "max": 1.0000000000000007,
+     "min": 0.9999999999999999
+    }
+   }
+  }
+ },
+ "load_sharing_by_planet_count": {
+  "3": {
+   "mean": 1.0,
+   "p50": 1.0000000000000002,
+   "p99": 1.0000000000000007,
+   "p01": 1.0,
+   "max": 1.0000000000000007,
+   "min": 0.9999999999999998
+  },
+  "4": {
+   "mean": 1.028750480648841,
+   "p50": 1.024513991720521,
+   "p99": 1.0900143798544648,
+   "p01": 1.000500728725522,
+   "max": 1.140516464675564,
+   "min": 1.0000071020249766
+  },
+  "5": {
+   "mean": 1.0671585738813938,
+   "p50": 1.0638005293394477,
+   "p99": 1.1551674522064888,
+   "p01": 1.0069898408420792,
+   "max": 1.224623427789252,
+   "min": 1.0000663777227332
+  },
+  "6": {
+   "mean": 1.0994942506256067,
+   "p50": 1.095070019472888,
+   "p99": 1.2141483719068713,
+   "p01": 1.020582206269741,
+   "max": 1.323569740332501,
+   "min": 1.006909491008202
+  }
+ },
+ "lost_motion": {
+  "lever_mm": 420.0,
+  "stages": {
+   "stage2": {
+    "at_output_arcmin": {
+     "mean": 4.330923518698967,
+     "p50": 4.33810238665959,
+     "p99": 6.081535583606531,
+     "p01": 2.514993319786599,
+     "max": 7.568941301152142,
+     "min": 0.3817482375327628
+    },
+    "worst_arcmin": 11.57986460126298,
+    "tightest_arcmin": 0.0,
+    "jam_check_um": -6.684698373833285
+   },
+   "stage1": {
+    "at_output_arcmin": {
+     "mean": 1.3738812456972442,
+     "p50": 1.3774680599314975,
+     "p99": 1.8951426873632293,
+     "p01": 0.8259456514111521,
+     "max": 2.3098735493968956,
+     "min": 0.3744075730645331
+    },
+    "worst_arcmin": 3.5703002087489906,
+    "tightest_arcmin": 0.0,
+    "jam_check_um": -5.410582665249077
+   }
+  },
+  "total_arcmin": {
+   "mean": 5.7048047643962105,
+   "p50": 5.709859821053156,
+   "p99": 7.540212342702383,
+   "p01": 3.8152354436262743,
+   "max": 9.133507254624803,
+   "min": 1.5706262130519937
+  },
+  "worst_arcmin": 15.15016481001197,
+  "foot_mm": {
+   "mean": 0.6969733842552128,
+   "p50": 0.6975909759329827,
+   "p99": 0.9212107217577014,
+   "p01": 0.466118941610455,
+   "max": 1.1158684169359363,
+   "min": 0.19188819115121059
+  },
+  "foot_worst_mm": 1.8509418070814303,
+  "gear_windup": {
+   "peak_mm_at_foot": 1.0090847073562907,
+   "walking_mm_at_foot": 0.1404609212053158,
+   "note": "teeth, pins and carriers only; housing and output bearing join in analysis/structure"
+  }
+ },
+ "fits": {
+  "output bearing": {
+   "hub": "f6",
+   "seat": "N6",
+   "rows": [
+    {
+     "T_C": -10.0,
+     "hub_interference_um": [
+      -55.51016838923116,
+      -43.35340790813689,
+      -31.378082393628556
+     ],
+     "seat_interference_um": [
+      23.145334224067657,
+      36.836257646870784,
+      50.84537698436217
+     ],
+     "play_um": [
+      -17.39225359265489,
+      -6.787041891392925,
+      3.687543680713621
+     ],
+     "free_tilt_mrad": [
+      0.0,
+      0.0,
+      0.06741396125619051
+     ],
+     "hub_pressure_MPa": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "ring_hoop_MPa": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "T_C": 20.0,
+     "hub_interference_um": [
+      -39.16016838923117,
+      -27.003407908136886,
+      -15.028082393628559
+     ],
+     "seat_interference_um": [
+      3.1983342240676564,
+      16.88925764687079,
+      30.898376984362162
+     ],
+     "play_um": [
+      -9.65633960168816,
+      0.9488720995738067,
+      11.423457671680351
+     ],
+     "free_tilt_mrad": [
+      0.0,
+      0.01734683911469482,
+      0.2088383486596042
+     ],
+     "hub_pressure_MPa": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "ring_hoop_MPa": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "T_C": 80.0,
+     "hub_interference_um": [
+      -6.460168389231173,
+      5.69659209186311,
+      17.671917606371434
+     ],
+     "seat_interference_um": [
+      -36.69566577593235,
+      -23.00474235312921,
+      -8.995623015637836
+     ],
+     "play_um": [
+      -10.818305709434469,
+      2.608282432504954,
+      14.279391789100933
+     ],
+     "free_tilt_mrad": [
+      0.0,
+      0.04768340827248545,
+      0.26104921003840825
+     ],
+     "hub_pressure_MPa": [
+      0.0,
+      1.1914277035269147,
+      3.6960364848222524
+     ],
+     "ring_hoop_MPa": [
+      0.0,
+      18.666679302677867,
+      57.90760744352226
+     ]
+    }
+   ],
+   "note": "1 build in 100 low, median, 1 in 100 high; um on the diameter, minus = preload or loose"
+  },
+  "second ring gear": {
+   "gap_on_diameter_um": [
+    {
+     "T_C": -10.0,
+     "low": 5.831100000000003,
+     "high": 54.831100000000006
+    },
+    {
+     "T_C": 20.0,
+     "low": 30.0,
+     "high": 79.0
+    },
+    {
+     "T_C": 80.0,
+     "low": 78.33779999999999,
+     "high": 127.33779999999999
+    }
+   ],
+   "lug_play_arcmin": [
+    0.3835700720541076,
+    2.301420432324645
+   ],
+   "reading": "the play in the lug slots adds to the lost motion the day the glue in them lets go"
+  },
+  "rotor bearing in boss": [
+   {
+    "T_C": -10.0,
+    "clearance_um": [
+     -4.904999999999999,
+     6.342954334487114
+    ]
+   },
+   {
+    "T_C": 20.0,
+    "clearance_um": [
+     0.0,
+     11.247954334487114
+    ]
+   },
+   {
+    "T_C": 80.0,
+    "clearance_um": [
+     9.809999999999999,
+     21.057954334487114
+    ]
+   }
+  ]
+ },
+ "ripple": {
+  "gear_error_urad": {
+   "mean": 3.525356428714753e-05,
+   "p50": 3.373845489773407e-05,
+   "p99": 7.483168681528889e-05,
+   "p01": 8.740577998904077e-06,
+   "max": 0.00011644793231541028,
+   "min": 1.056404400285617e-06
+  },
+  "gear_error_worst_urad": 170.94409909495027,
+  "stages": {
+   "stage2": {
+    "te_urad": {
+     "mean": 27.099517492009852,
+     "p50": 25.49411943115501,
+     "p99": 65.28095682662935,
+     "p01": 3.096790522130139,
+     "max": 109.0899532114398,
+     "min": 0.13873825649438004
+    },
+    "worst_urad": 131.36809518814385,
+    "planets_out_of_step": true
+   },
+   "stage1": {
+    "te_urad": {
+     "mean": 8.154046795137676,
+     "p50": 7.672628914749074,
+     "p99": 19.694822188077413,
+     "p01": 0.9113767656173842,
+     "max": 32.34303675326673,
+     "min": 0.028375116891563332
+    },
+    "worst_urad": 39.57600390680642,
+    "planets_out_of_step": true
+   }
+  },
+  "foot_on_ground_Nm": {
+   "p50": 0.18353275986787698,
+   "p99": 0.4070745399695525,
+   "worst": 0.929913429204821
+  },
+  "rigid_vice_Nm": {
+   "p50": 1.9659609679193262,
+   "p99": 4.360489414478248,
+   "worst": 9.96102007443668
+  },
+  "leg_stiffness_Nm_rad": 6000.0,
+  "leg_kind": "assumed: shank tube, ankle and foot pad in series; a shake test of a leg settles it",
+  "phase_kind": "assumed: 0.6 rad of scatter in each planet's phase",
+  "peak_Nm": 140,
+  "motor": {
+   "_what": "Cogging and torque ripple of the motor in design/knee.json, in N\u00b7m at the knee, and what uneven tooth joints and an off-centre rotor add.   python analysis/em/ripple.py     writes ripple.json\n2-D fields, whole circle where a fault breaks the fourfold symmetry, one sector otherwise (same answer, checked), magnets at 80 C, current following the rotor as a perfect sine, 36 rotor positions over one pole pitch. Torque is read from the vector\npotential on two rings in the gap. Three loads: no current, and the ampere-turns of 40 and 140 N\u00b7m. At the knee = at the motor x gear ratio, nothing taken off for friction.\nNot in it: skewed or uneven magnets, current error of the drive, currents circling between the two parallel paths, damage at cut tooth edges, the ends of the stack.",
+   "kind": "computed",
+   "design": "the knee",
+   "version": 7,
+   "ratio": 25.8522,
+   "ampere_turns": {
+    "0": 0.0,
+    "40": 149.0,
+    "140": 558.7
+   },
+   "_keys": "mesh fineness > case > N\u00b7m at the knee",
+   "mesh": {
+    "1.0": {
+     "perfect, all joints 0.02 mm": {
+      "0": {
+       "mean_motor_Nm": 0.0,
+       "pp_motor_mNm": 101.38,
+       "pp_knee_Nm": 2.621,
+       "pp_pct_of_mean": null,
+       "amplitude_mNm_by_order_per_turn": {
+        "28": 0.0,
+        "56": 0.0,
+        "84": 0.0,
+        "112": 0.0,
+        "168": 50.69,
+        "336": 0.0
+       },
+       "positions": 24,
+       "unknowns": 2516,
+       "motor_Nm": [
+        0.0,
+        -0.05069,
+        0.0,
+        0.05069,
+        0.0,
+        -0.05069,
+        0.0,
+        0.05069,
+        0.0,
+        -0.05069,
+        0.0,
+        0.05069,
+        0.0,
+        -0.05069,
+        0.0,
+        0.05069,
+        0.0,
+        -0.05069,
+        0.0,
+        0.05069,
+        0.0,
+        -0.05069,
+        0.0,
+        0.05069
+       ]
+      },
+      "40": {
+       "mean_motor_Nm": 1.5493,
+       "pp_motor_mNm": 104.68,
+       "pp_knee_Nm": 2.706,
+       "pp_pct_of_mean": 6.76,
+       "amplitude_mNm_by_order_per_turn": {
+        "28": 0.0,
+        "56": 0.0,
+        "84": 6.03,
+        "112": 0.0,
+        "168": 49.34,
+        "336": 5.25
+       },
+       "positions": 24,
+       "unknowns": 2516,
+       "motor_Nm": [
+        1.54569,
+        1.50069,
+        1.54124,
+        1.59714,
+        1.54366,
+        1.50462,
+        1.55624,
+        1.60537,
+        1.54569,
+        1.50069,
+        1.54124,
+        1.59714,
+        1.54366,
+        1.50462,
+        1.55624,
+        1.60537,
+        1.54569,
+        1.50069,
+        1.54124,
+        1.59714,
+        1.54366,
+        1.50462,
+        1.55624,
+        1.60537
+       ]
+      },
+      "140": {
+       "mean_motor_Nm": 5.6101,
+       "pp_motor_mNm": 176.23,
+       "pp_knee_Nm": 4.556,
+       "pp_pct_of_mean": 3.14,
+       "amplitude_mNm_by_order_per_turn": {
+        "28": 0.0,
+        "56": 0.0,
+        "84": 85.31,
+        "112": 0.0,
+        "168": 29.8,
+        "336": 7.79
+       },
+       "positions": 24,
+       "unknowns": 2516,
+       "motor_Nm": [
+        5.5325,
+        5.49762,
+        5.56678,
+        5.66022,
+        5.67385,
+        5.67099,
+        5.65156,
+        5.627,
+        5.5325,
+        5.49762,
+        5.56678,
+        5.66022,
+        5.67385,
+        5.67099,
+        5.65156,
+        5.627,
+        5.5325,
+        5.49762,
+        5.56678,
+        5.66022,
+        5.67385,
+        5.67099,
+        5.65156,
+        5.627
+       ]
+      }
+     },
+     "no joints at all": {
+      "0": {
+       "mean_motor_Nm": -0.0,
+       "pp_motor_mNm": 92.52,
+       "pp_knee_Nm": 2.392,
+       "pp_pct_of_mean": null,
+       "amplitude_mNm_by_order_per_turn": {
+        "28": 0.0,
+        "56": 0.0,
+        "84": 0.0,
+        "112": 0.0,
+        "168": 46.26,
+        "336": 0.0
+       },
+       "positions": 24,
+       "unknowns": 2516,
+       "motor_Nm": [
+        0.0,
+        -0.04626,
+        0.0,
+        0.04626,
+        0.0,
+        -0.04626,
+        0.0,
+        0.04626,
+        0.0,
+        -0.04626,
+        0.0,
+        0.04626,
+        0.0,
+        -0.04626,
+        0.0,
+        0.04626,
+        0.0,
+        -0.04626,
+        0.0,
+        0.04626,
+        0.0,
+        -0.04626,
+        0.0,
+        0.04626
+       ]
+      },
+      "40": {
+       "mean_motor_Nm": 1.5685,
+       "pp_motor_mNm": 102.25,
+       "pp_knee_Nm": 2.643,
+       "pp_pct_of_mean": 6.52,
+       "amplitude_mNm_by_order_per_turn": {
+        "28": 0.0,
+        "56": 0.0,
+        "84": 7.51,
+        "112": 0.0,
+        "168": 47.42,
+        "336": 5.1
+       },
+       "positions": 24,
+       "unknowns": 2516,
+       "motor_Nm": [
+        1.56994,
+        1.52202,
+        1.5561,
+        1.61258,
+        1.56436,
+        1.52521,
+        1.57327,
+        1.62427,
+        1.56994,
+        1.52202,
+        1.5561,
+        1.61258,
+        1.56436,
+        1.52521,
+        1.57327,
+        1.62427,
+        1.56994,
+        1.52202,
+        1.5561,
+        1.61258,
+        1.56436,
+        1.52521,
+        1.57327,
+        1.62427
+       ]
+      },
+      "140": {
+       "mean_motor_Nm": 5.662,
+       "pp_motor_mNm": 185.75,
+       "pp_knee_Nm": 4.802,
+       "pp_pct_of_mean": 3.28,
+       "amplitude_mNm_by_order_per_turn": {
+        "28": 0.0,
+        "56": 0.0,
+        "84": 90.06,
+        "112": 0.0,
+        "168": 29.88,
+        "336": 7.64
+       },
+       "positions": 24,
+       "unknowns": 2516,
+       "motor_Nm": [
+        5.58021,
+        5.5448,
+        5.61776,
+        5.71567,
+        5.73054,
+        5.72734,
+        5.7042,
+        5.67547,
+        5.58021,
+        5.5448,
+        5.61776,
+        5.71567,
+        5.73054,
+        5.72734,
+        5.7042,
+        5.67547,
+        5.58021,
+        5.5448,
+        5.61776,
+        5.71567,
+        5.73054,
+        5.72734,
+        5.7042,
+        5.67547
+       ]
+      }
+     }
+    },
+    "1.5": {
+     "perfect, all joints 0.02 mm": {
+      "0": {
+       "mean_motor_Nm": 0.0,
+       "pp_motor_mNm": 119.76,
+       "pp_knee_Nm": 3.096,
+       "pp_pct_of_mean": null,
+       "amplitude_mNm_by_order_per_turn": {
+        "28": 0.0,
+        "56": 0.0,
+        "84": 0.0,
+        "112": 0.0,
+        "168": 65.76,
+        "336": 3.38
+       },
+       "positions": 36,
+       "unknowns": 4788,
+       "motor_Nm": [
+        0.0,
+        -0.05988,
+        -0.05402,
+        0.0,
+        0.05402,
+        0.05988,
+        0.0,
+        -0.05988,
+        -0.05402,
+        0.0,
+        0.05402,
+        0.05988,
+        0.0,
+        -0.05988,
+        -0.05402,
+        0.0,
+        0.05402,
+        0.05988,
+        0.0,
+        -0.05988,
+        -0.05402,
+        0.0,
+        0.05402,
+        0.05988,
+        0.0,
+        -0.05988,
+        -0.05402,
+        0.0,
+        0.05402,
+        0.05988,
+        0.0,
+        -0.05988,
+        -0.05402,
+        0.0,
+        0.05402,
+        0.05988
+       ]
+      },
+      "40": {
+       "mean_motor_Nm": 1.5423,
+       "pp_motor_mNm": 118.68,
+       "pp_knee_Nm": 3.068,
+       "pp_pct_of_mean": 7.7,
+       "amplitude_mNm_by_order_per_turn": {
+        "28": 0.0,
+        "56": 0.0,
+        "84": 6.04,
+        "112": 0.0,
+        "168": 60.13,
+        "336": 4.13
+       },
+       "positions": 36,
+       "unknowns": 4788,
+       "motor_Nm": [
+        1.53105,
+        1.48891,
+        1.49225,
+        1.54029,
+        1.59565,
+        1.58793,
+        1.52643,
+        1.48871,
+        1.5016,
+        1.55527,
+        1.60739,
+        1.59166,
+        1.53105,
+        1.48891,
+        1.49225,
+        1.54029,
+        1.59565,
+        1.58793,
+        1.52643,
+        1.48871,
+        1.5016,
+        1.55527,
+        1.60739,
+        1.59166,
+        1.53105,
+        1.48891,
+        1.49225,
+        1.54029,
+        1.59565,
+        1.58793,
+        1.52643,
+        1.48871,
+        1.5016,
+        1.55527,
+        1.60739,
+        1.59166
+       ]
+      },
+      "140": {
+       "mean_motor_Nm": 5.5875,
+       "pp_motor_mNm": 186.63,
+       "pp_knee_Nm": 4.825,
+       "pp_pct_of_mean": 3.34,
+       "amplitude_mNm_by_order_per_turn": {
+        "28": 0.0,
+        "56": 0.0,
+        "84": 84.18,
+        "112": 0.0,
+        "168": 37.59,
+        "336": 3.32
+       },
+       "positions": 36,
+       "unknowns": 4788,
+       "motor_Nm": [
+        5.50353,
+        5.46292,
+        5.48845,
+        5.55699,
+        5.62345,
+        5.64955,
+        5.63845,
+        5.63797,
+        5.64522,
+        5.63931,
+        5.62621,
+        5.57804,
+        5.50353,
+        5.46292,
+        5.48845,
+        5.55699,
+        5.62345,
+        5.64955,
+        5.63845,
+        5.63797,
+        5.64522,
+        5.63931,
+        5.62621,
+        5.57804,
+        5.50353,
+        5.46292,
+        5.48845,
+        5.55699,
+        5.62345,
+        5.64955,
+        5.63845,
+        5.63797,
+        5.64522,
+        5.63931,
+        5.62621,
+        5.57804
+       ]
+      }
+     },
+     "no joints at all": {
+      "40": {
+       "mean_motor_Nm": 1.5616,
+       "pp_motor_mNm": 114.73,
+       "pp_knee_Nm": 2.966,
+       "pp_pct_of_mean": 7.35,
+       "amplitude_mNm_by_order_per_turn": {
+        "28": 0.0,
+        "56": 0.0,
+        "84": 7.46,
+        "112": 0.0,
+        "168": 57.93,
+        "336": 4.19
+       },
+       "positions": 36,
+       "unknowns": 4788,
+       "motor_Nm": [
+        1.55538,
+        1.51272,
+        1.51105,
+        1.55523,
+        1.61014,
+        1.60588,
+        1.54743,
+        1.51041,
+        1.52078,
+        1.57222,
+        1.62513,
+        1.61282,
+        1.55538,
+        1.51272,
+        1.51105,
+        1.55523,
+        1.61014,
+        1.60588,
+        1.54743,
+        1.51041,
+        1.52078,
+        1.57222,
+        1.62513,
+        1.61282,
+        1.55538,
+        1.51272,
+        1.51105,
+        1.55523,
+        1.61014,
+        1.60588,
+        1.54743,
+        1.51041,
+        1.52078,
+        1.57222,
+        1.62513,
+        1.61282
+       ]
+      },
+      "0": {
+       "mean_motor_Nm": 0.0,
+       "pp_motor_mNm": 112.43,
+       "pp_knee_Nm": 2.907,
+       "pp_pct_of_mean": null,
+       "amplitude_mNm_by_order_per_turn": {
+        "28": 0.0,
+        "56": 0.0,
+        "84": 0.0,
+        "112": 0.0,
+        "168": 61.32,
+        "336": 3.59
+       },
+       "positions": 36,
+       "unknowns": 4788,
+       "motor_Nm": [
+        0.0,
+        -0.05622,
+        -0.04999,
+        -0.0,
+        0.04999,
+        0.05622,
+        0.0,
+        -0.05622,
+        -0.04999,
+        -0.0,
+        0.04999,
+        0.05622,
+        0.0,
+        -0.05622,
+        -0.04999,
+        -0.0,
+        0.04999,
+        0.05622,
+        0.0,
+        -0.05622,
+        -0.04999,
+        -0.0,
+        0.04999,
+        0.05622,
+        0.0,
+        -0.05622,
+        -0.04999,
+        -0.0,
+        0.04999,
+        0.05622,
+        0.0,
+        -0.05622,
+        -0.04999,
+        -0.0,
+        0.04999,
+        0.05622
+       ]
+      }
+     }
+    }
+   }
+  }
+ }
+}

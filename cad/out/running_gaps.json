@@ -1,0 +1,915 @@
+{
+ "_about": "Two parts that turn about one axis touch somewhere in a turn exactly when their shadows in the (radius, height) half plane touch. So every part is cut by half planes through the axis,\none every 1.5 degrees, the cut lines are laid on one another, and the distance between the two sets of lines is the gap. A planet turns about its own pin as well: against its carrier the axis is the pin,\nagainst everything else the planet is first widened to the ring it sweeps. Meshed to 0.01 mm, so a gap is good to about 0.02 mm. Contacts that are meant (teeth, rollers, washers, bush, seal) are left out and named.",
+ "kind": "computed",
+ "limit_mm": 0.15,
+ "listed_up_to_mm": 1.5,
+ "pairs": 48,
+ "found_and_done": [
+  {
+   "parts": [
+    "rotor_bearing_front, outer race and shields",
+    "rotor_cup"
+   ],
+   "gap_mm": 0.1,
+   "done": "changed: the rotor shoulder that carries the front bearing now touches it only up to 11 mm across for 0.3 mm; before it was 12 mm and reached over the standing shield"
+  },
+  {
+   "parts": [
+    "rotor_cup",
+    "grease_shield"
+   ],
+   "gap_mm": 0.144,
+   "done": "kept: it is the gap of the return groove that holds the grease back, turning sleeve in a plastic bore"
+  },
+  {
+   "parts": [
+    "rotor_bearing_rear, inner race",
+    "rotor_bearing_rear, outer race and shields"
+   ],
+   "gap_mm": 0.078,
+   "done": "kept: inside a bought, shielded bearing; the gap is how the bearing is drawn here, not a maker's figure"
+  },
+  {
+   "parts": [
+    "rotor_bearing_front, inner race",
+    "rotor_bearing_front, outer race and shields"
+   ],
+   "gap_mm": 0.078,
+   "done": "kept: same as the rear bearing"
+  },
+  {
+   "parts": [
+    "rotor_bearing_rear, outer race and shields",
+    "shaft_circlip"
+   ],
+   "gap_mm": 0.02,
+   "done": "changed before that list: a washer 0.3 mm thick, 11 mm across, stands between inner race and circlip, and the groove moved 0.3 mm back"
+  }
+ ],
+ "under_limit": [
+  {
+   "parts": [
+    "rotor_bearing_rear, inner race",
+    "rotor_bearing_rear, outer race and shields"
+   ],
+   "turn": [
+    "motor",
+    "still"
+   ],
+   "gap_mm": 0.078,
+   "at_r_z_mm": [
+    5.71,
+    11.55
+   ]
+  },
+  {
+   "parts": [
+    "rotor_bearing_front, inner race",
+    "rotor_bearing_front, outer race and shields"
+   ],
+   "turn": [
+    "motor",
+    "still"
+   ],
+   "gap_mm": 0.078,
+   "at_r_z_mm": [
+    5.71,
+    20.69
+   ]
+  },
+  {
+   "parts": [
+    "rotor_cup",
+    "grease_shield"
+   ],
+   "turn": [
+    "motor",
+    "still"
+   ],
+   "gap_mm": 0.144,
+   "at_r_z_mm": [
+    6.07,
+    26.19
+   ]
+  }
+ ],
+ "smallest": [
+  {
+   "parts": [
+    "rotor_bearing_rear, inner race",
+    "rotor_bearing_rear, outer race and shields"
+   ],
+   "turn": [
+    "motor",
+    "still"
+   ],
+   "gap_mm": 0.078,
+   "at_r_z_mm": [
+    5.71,
+    11.55
+   ]
+  },
+  {
+   "parts": [
+    "rotor_bearing_front, inner race",
+    "rotor_bearing_front, outer race and shields"
+   ],
+   "turn": [
+    "motor",
+    "still"
+   ],
+   "gap_mm": 0.078,
+   "at_r_z_mm": [
+    5.71,
+    20.69
+   ]
+  },
+  {
+   "parts": [
+    "rotor_cup",
+    "grease_shield"
+   ],
+   "turn": [
+    "motor",
+    "still"
+   ],
+   "gap_mm": 0.144,
+   "at_r_z_mm": [
+    6.07,
+    26.19
+   ]
+  },
+  {
+   "parts": [
+    "rotor_bearing_front, outer race and shields",
+    "rotor_cup"
+   ],
+   "turn": [
+    "still",
+    "motor"
+   ],
+   "gap_mm": 0.2,
+   "at_r_z_mm": [
+    6.82,
+    24.69
+   ]
+  },
+  {
+   "parts": [
+    "tube_guide",
+    "encoder_target"
+   ],
+   "turn": [
+    "still",
+    "knee"
+   ],
+   "gap_mm": 0.235,
+   "at_r_z_mm": [
+    4.02,
+    5.98
+   ]
+  },
+  {
+   "parts": [
+    "rotor_bearing_front, inner race",
+    "preload_spring"
+   ],
+   "turn": [
+    "motor",
+    "still"
+   ],
+   "gap_mm": 0.25,
+   "at_r_z_mm": [
+    5.8,
+    20.57
+   ]
+  },
+  {
+   "parts": [
+    "sun1",
+    "sun2"
+   ],
+   "turn": [
+    "motor",
+    "middle"
+   ],
+   "gap_mm": 0.259,
+   "at_r_z_mm": [
+    5.54,
+    34.49
+   ]
+  },
+  {
+   "parts": [
+    "grease_shield",
+    "pin1"
+   ],
+   "turn": [
+    "still",
+    "middle"
+   ],
+   "gap_mm": 0.27,
+   "at_r_z_mm": [
+    10.78,
+    28.3
+   ]
+  },
+  {
+   "parts": [
+    "grease_shield",
+    "carrier1_front"
+   ],
+   "turn": [
+    "still",
+    "middle"
+   ],
+   "gap_mm": 0.27,
+   "at_r_z_mm": [
+    12.2,
+    28.3
+   ]
+  },
+  {
+   "parts": [
+    "grease_shield",
+    "carrier1_rear"
+   ],
+   "turn": [
+    "still",
+    "middle"
+   ],
+   "gap_mm": 0.27,
+   "at_r_z_mm": [
+    7.45,
+    28.3
+   ]
+  },
+  {
+   "parts": [
+    "rotor_bearing_rear, outer race and shields",
+    "circlip_washer"
+   ],
+   "turn": [
+    "still",
+    "motor"
+   ],
+   "gap_mm": 0.272,
+   "at_r_z_mm": [
+    5.63,
+    11.5
+   ]
+  },
+  {
+   "parts": [
+    "ring1_cup",
+    "planet1"
+   ],
+   "turn": [
+    "still",
+    "planet1"
+   ],
+   "gap_mm": 0.28,
+   "at_r_z_mm": [
+    20.68,
+    34.26
+   ]
+  },
+  {
+   "parts": [
+    "encoder_magnet_motor",
+    "tube_guide"
+   ],
+   "turn": [
+    "motor",
+    "still"
+   ],
+   "gap_mm": 0.295,
+   "at_r_z_mm": [
+    7.75,
+    7.15
+   ]
+  },
+  {
+   "parts": [
+    "sun1",
+    "wire_tube"
+   ],
+   "turn": [
+    "motor",
+    "knee"
+   ],
+   "gap_mm": 0.296,
+   "at_r_z_mm": [
+    3.15,
+    7.4
+   ]
+  },
+  {
+   "parts": [
+    "motor_housing",
+    "shaft_circlip"
+   ],
+   "turn": [
+    "still",
+    "motor"
+   ],
+   "gap_mm": 0.3,
+   "at_r_z_mm": [
+    7.49,
+    11.3
+   ]
+  },
+  {
+   "parts": [
+    "rotor_bearing_rear, outer race and shields",
+    "shaft_circlip"
+   ],
+   "turn": [
+    "still",
+    "motor"
+   ],
+   "gap_mm": 0.3,
+   "at_r_z_mm": [
+    6.82,
+    11.3
+   ]
+  },
+  {
+   "parts": [
+    "gear_housing",
+    "planet2"
+   ],
+   "turn": [
+    "still",
+    "planet2"
+   ],
+   "gap_mm": 0.3,
+   "at_r_z_mm": [
+    29.5,
+    48.44
+   ]
+  },
+  {
+   "parts": [
+    "output_bearing_inner",
+    "output_seal"
+   ],
+   "turn": [
+    "knee",
+    "still"
+   ],
+   "gap_mm": 0.342,
+   "at_r_z_mm": [
+    27.2,
+    56.77
+   ]
+  },
+  {
+   "parts": [
+    "rotor_cup",
+    "carrier1_rear"
+   ],
+   "turn": [
+    "motor",
+    "middle"
+   ],
+   "gap_mm": 0.344,
+   "at_r_z_mm": [
+    6.17,
+    29.64
+   ]
+  },
+  {
+   "parts": [
+    "bearing_keeper",
+    "output_flange"
+   ],
+   "turn": [
+    "still",
+    "knee"
+   ],
+   "gap_mm": 0.345,
+   "at_r_z_mm": [
+    27.17,
+    57.64
+   ]
+  },
+  {
+   "parts": [
+    "planet1",
+    "sun2"
+   ],
+   "turn": [
+    "planet1",
+    "middle"
+   ],
+   "gap_mm": 0.35,
+   "at_r_z_mm": [
+    5.25,
+    34.36
+   ]
+  },
+  {
+   "parts": [
+    "stator_core",
+    "magnet"
+   ],
+   "turn": [
+    "still",
+    "motor"
+   ],
+   "gap_mm": 0.395,
+   "at_r_z_mm": [
+    30.31,
+    14.19
+   ]
+  },
+  {
+   "parts": [
+    "rotor_cup",
+    "tube_guide"
+   ],
+   "turn": [
+    "motor",
+    "still"
+   ],
+   "gap_mm": 0.4,
+   "at_r_z_mm": [
+    4.32,
+    6.9
+   ]
+  },
+  {
+   "parts": [
+    "pin1",
+    "thrust_ring"
+   ],
+   "turn": [
+    "middle",
+    "knee"
+   ],
+   "gap_mm": 0.45,
+   "at_r_z_mm": [
+    9.95,
+    36.36
+   ]
+  },
+  {
+   "parts": [
+    "motor_housing",
+    "rotor_cup"
+   ],
+   "turn": [
+    "still",
+    "motor"
+   ],
+   "gap_mm": 0.5,
+   "at_r_z_mm": [
+    8.0,
+    24.54
+   ]
+  },
+  {
+   "parts": [
+    "rotor_cup",
+    "planet1"
+   ],
+   "turn": [
+    "motor",
+    "planet1"
+   ],
+   "gap_mm": 0.55,
+   "at_r_z_mm": [
+    4.45,
+    29.91
+   ]
+  },
+  {
+   "parts": [
+    "output_bearing_outer",
+    "output_flange"
+   ],
+   "turn": [
+    "still",
+    "knee"
+   ],
+   "gap_mm": 0.666,
+   "at_r_z_mm": [
+    27.3,
+    56.79
+   ]
+  },
+  {
+   "parts": [
+    "sun1",
+    "tube_guide"
+   ],
+   "turn": [
+    "motor",
+    "still"
+   ],
+   "gap_mm": 0.7,
+   "at_r_z_mm": [
+    3.3,
+    7.05
+   ]
+  },
+  {
+   "parts": [
+    "rotor_bearing_rear, outer race and shields",
+    "rotor_cup"
+   ],
+   "turn": [
+    "still",
+    "motor"
+   ],
+   "gap_mm": 0.753,
+   "at_r_z_mm": [
+    5.38,
+    11.55
+   ]
+  },
+  {
+   "parts": [
+    "pin2",
+    "carrier1_front"
+   ],
+   "turn": [
+    "knee",
+    "middle"
+   ],
+   "gap_mm": 0.8,
+   "at_r_z_mm": [
+    14.37,
+    36.94
+   ]
+  },
+  {
+   "parts": [
+    "carrier1_front",
+    "carrier2"
+   ],
+   "turn": [
+    "middle",
+    "knee"
+   ],
+   "gap_mm": 0.8,
+   "at_r_z_mm": [
+    12.21,
+    36.94
+   ]
+  },
+  {
+   "parts": [
+    "motor_housing",
+    "rotor_bearing_rear, inner race"
+   ],
+   "turn": [
+    "still",
+    "motor"
+   ],
+   "gap_mm": 0.819,
+   "at_r_z_mm": [
+    6.08,
+    15.45
+   ]
+  },
+  {
+   "parts": [
+    "output_bearing_inner",
+    "bearing_keeper"
+   ],
+   "turn": [
+    "knee",
+    "still"
+   ],
+   "gap_mm": 0.88,
+   "at_r_z_mm": [
+    27.41,
+    56.95
+   ]
+  },
+  {
+   "parts": [
+    "preload_spring",
+    "rotor_cup"
+   ],
+   "turn": [
+    "still",
+    "motor"
+   ],
+   "gap_mm": 0.901,
+   "at_r_z_mm": [
+    5.45,
+    19.31
+   ]
+  },
+  {
+   "parts": [
+    "sun1",
+    "carrier1_rear"
+   ],
+   "turn": [
+    "motor",
+    "middle"
+   ],
+   "gap_mm": 0.923,
+   "at_r_z_mm": [
+    5.88,
+    29.66
+   ]
+  },
+  {
+   "parts": [
+    "rotor_cup",
+    "wire_tube"
+   ],
+   "turn": [
+    "motor",
+    "knee"
+   ],
+   "gap_mm": 1.005,
+   "at_r_z_mm": [
+    3.5,
+    7.1
+   ]
+  },
+  {
+   "parts": [
+    "motor_housing",
+    "encoder_magnet_motor"
+   ],
+   "turn": [
+    "still",
+    "motor"
+   ],
+   "gap_mm": 1.195,
+   "at_r_z_mm": [
+    8.2,
+    9.55
+   ]
+  },
+  {
+   "parts": [
+    "encoder_magnet_motor",
+    "board"
+   ],
+   "turn": [
+    "motor",
+    "still"
+   ],
+   "gap_mm": 1.195,
+   "at_r_z_mm": [
+    8.2,
+    7.93
+   ]
+  },
+  {
+   "parts": [
+    "pin1",
+    "pin2"
+   ],
+   "turn": [
+    "middle",
+    "knee"
+   ],
+   "gap_mm": 1.2,
+   "at_r_z_mm": [
+    13.02,
+    36.74
+   ]
+  },
+  {
+   "parts": [
+    "pin1",
+    "carrier2"
+   ],
+   "turn": [
+    "middle",
+    "knee"
+   ],
+   "gap_mm": 1.2,
+   "at_r_z_mm": [
+    11.49,
+    36.74
+   ]
+  },
+  {
+   "parts": [
+    "rotor_cup",
+    "encoder_target"
+   ],
+   "turn": [
+    "motor",
+    "knee"
+   ],
+   "gap_mm": 1.235,
+   "at_r_z_mm": [
+    4.01,
+    6.48
+   ]
+  },
+  {
+   "parts": [
+    "shaft_circlip",
+    "tube_guide"
+   ],
+   "turn": [
+    "motor",
+    "still"
+   ],
+   "gap_mm": 1.265,
+   "at_r_z_mm": [
+    7.8,
+    9.53
+   ]
+  },
+  {
+   "parts": [
+    "encoder_magnet_motor",
+    "encoder_target"
+   ],
+   "turn": [
+    "motor",
+    "knee"
+   ],
+   "gap_mm": 1.285,
+   "at_r_z_mm": [
+    4.5,
+    6.51
+   ]
+  },
+  {
+   "parts": [
+    "encoder_target",
+    "board"
+   ],
+   "turn": [
+    "knee",
+    "still"
+   ],
+   "gap_mm": 1.3,
+   "at_r_z_mm": [
+    10.59,
+    6.55
+   ]
+  },
+  {
+   "parts": [
+    "carrier2",
+    "output_bearing_outer"
+   ],
+   "turn": [
+    "knee",
+    "still"
+   ],
+   "gap_mm": 1.344,
+   "at_r_z_mm": [
+    26.92,
+    51.64
+   ]
+  },
+  {
+   "parts": [
+    "gear_housing",
+    "output_bearing_inner"
+   ],
+   "turn": [
+    "still",
+    "knee"
+   ],
+   "gap_mm": 1.395,
+   "at_r_z_mm": [
+    27.8,
+    51.64
+   ]
+  },
+  {
+   "parts": [
+    "coil",
+    "magnet"
+   ],
+   "turn": [
+    "still",
+    "motor"
+   ],
+   "gap_mm": 1.41,
+   "at_r_z_mm": [
+    30.82,
+    13.74
+   ]
+  },
+  {
+   "parts": [
+    "planet1",
+    "wire_tube"
+   ],
+   "turn": [
+    "planet1",
+    "knee"
+   ],
+   "gap_mm": 1.439,
+   "at_r_z_mm": [
+    3.72,
+    34.19
+   ]
+  }
+ ],
+ "meant_contacts": [
+  {
+   "parts": [
+    "sun1",
+    "planet1"
+   ],
+   "why": "teeth"
+  },
+  {
+   "parts": [
+    "ring1",
+    "planet1"
+   ],
+   "why": "teeth"
+  },
+  {
+   "parts": [
+    "sun2",
+    "planet2"
+   ],
+   "why": "teeth"
+  },
+  {
+   "parts": [
+    "ring2",
+    "planet2"
+   ],
+   "why": "teeth"
+  },
+  {
+   "parts": [
+    "output_bearing_inner",
+    "output_bearing_outer"
+   ],
+   "why": "crossed rollers run between them"
+  },
+  {
+   "parts": [
+    "output_seal",
+    "output_flange"
+   ],
+   "why": "the lip runs on the rim"
+  },
+  {
+   "parts": [
+    "thrust_ring",
+    "carrier1_front"
+   ],
+   "why": "thrust face"
+  },
+  {
+   "parts": [
+    "thrust_ring",
+    "sun2"
+   ],
+   "why": "thrust ring centred on the sun's neck"
+  },
+  {
+   "parts": [
+    "wire_tube",
+    "tube_guide"
+   ],
+   "why": "bush"
+  },
+  {
+   "parts": [
+    "planet1",
+    "carrier1_front"
+   ],
+   "why": "thrust washer between them"
+  },
+  {
+   "parts": [
+    "planet1",
+    "carrier1_rear"
+   ],
+   "why": "thrust washer between them"
+  },
+  {
+   "parts": [
+    "planet2",
+    "carrier2"
+   ],
+   "why": "thrust washer between them"
+  }
+ ],
+ "left_out": {
+  "needles1": "rolls",
+  "needles2": "rolls",
+  "output_bearing_rollers": "rolls",
+  "washer1": "thrust washer",
+  "washer2": "thrust washer",
+  "wire_power_plus": "twists along its length",
+  "wire_power_minus": "twists along its length",
+  "wire_can_high": "twists along its length",
+  "wire_can_low": "twists along its length"
+ }
+}

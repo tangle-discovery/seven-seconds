@@ -1,0 +1,113 @@
+{
+ "_about": "Rotor insertion tool, analysis/assembly/tool.py from cad/layout.py. A drawing, not a made thing.",
+ "kind": "computed",
+ "design_version": 7,
+ "stroke_mm": 17.1,
+ "rod_mm": 6.5,
+ "rod_play_a_side_mm": 0.05,
+ "punch_mm": 17.5,
+ "plate_hole_mm": 17.56,
+ "push_home_mm": 14.0,
+ "span_mm": 69.0,
+ "strip_mm": 0.28,
+ "turn_deg": 19.7,
+ "web_hole_mm": 10.9,
+ "mass_g": {
+  "tool_rear_plate": 124.7,
+  "tool_punch": 20.8,
+  "tool_sleeve": 0.2,
+  "tool_fork": 18.6,
+  "tool_rod": 27.7,
+  "tool_bridge": 151.1,
+  "tool_puller": 109.7,
+  "tool_nut": 14.0,
+  "tool_strip_1": 0.1,
+  "tool_strip_2": 0.1,
+  "tool_strip_3": 0.1,
+  "tool_strip_4": 0.1
+ },
+ "tests": [
+  {
+   "test": "rotor with puller out over 17.1 mm, against bridge, rod, strips, stator, housing",
+   "free": true,
+   "wanted": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "test": "puller drawn off the rotor without turning: the feet must hold",
+   "free": false,
+   "wanted": false,
+   "worst_overlap_mm": 0.681,
+   "after_moving_mm": 2.4,
+   "part": "tool_puller",
+   "against": "rotor_cup"
+  },
+  {
+   "test": "puller turned back and drawn off: the feet must pass the web holes",
+   "free": true,
+   "wanted": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "test": "four strips drawn out to the front through the bridge's slots, rotor home",
+   "free": true,
+   "wanted": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "test": "bridge lifted off",
+   "free": true,
+   "wanted": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "test": "the rear bearing waits on the punch's nose and does not fall through",
+   "free": false,
+   "wanted": false,
+   "worst_overlap_mm": 0.424,
+   "after_moving_mm": 2.8,
+   "part": "tool_bearing_waiting",
+   "against": "tool_punch"
+  },
+  {
+   "test": "rear bearing driven home by the punch, 14 mm, over the shaft's end",
+   "free": true,
+   "wanted": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "test": "sleeve pushed back into the punch: room for the shaft's end",
+   "free": true,
+   "wanted": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  },
+  {
+   "test": "circlip, opened to 17 mm by its pliers, through the rear plate with the rod still in",
+   "free": true,
+   "wanted": true,
+   "worst_overlap_mm": 0.0,
+   "after_moving_mm": 0.0,
+   "part": "",
+   "against": ""
+  }
+ ],
+ "failed": []
+}

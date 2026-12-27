@@ -1,0 +1,373 @@
+{
+ "_about": "Joining the motor wires with the battery gone. analysis/assembly/brake.py. Sums on datasheets and the motor model; nothing was built.",
+ "kind": "computed",
+ "design_version": 7,
+ "inputs": {
+  "bus_V": {
+   "typical": 48,
+   "worst": 42.0,
+   "unit": "V",
+   "kind": "chosen",
+   "source": "design/spec.json; low battery 42 V as in the motor search"
+  },
+  "driver_VM_mA": {
+   "typical": 8.5,
+   "worst": 13.0,
+   "unit": "mA",
+   "kind": "published",
+   "source": "https://www.ti.com/lit/ds/symlink/drv8353.pdf IVM"
+  },
+  "driver_VDRAIN_mA": {
+   "typical": 1.9,
+   "worst": 4.0,
+   "unit": "mA",
+   "kind": "published",
+   "source": "https://www.ti.com/lit/ds/symlink/drv8353.pdf IVDRAIN"
+  },
+  "driver_stops_at_V": {
+   "typical": 8.3,
+   "worst": 8.6,
+   "unit": "V",
+   "kind": "published",
+   "source": "https://www.ti.com/lit/ds/symlink/drv8353.pdf VM undervoltage lockout, falling"
+  },
+  "gate_resistor_mA": {
+   "typical": 0.3,
+   "worst": 0.3,
+   "unit": "mA",
+   "kind": "computed",
+   "source": "three low gates at 14.5 V across the driver's own 150 kOhm hold-off resistors, https://www.ti.com/lit/ds/symlink/drv8353.pdf"
+  },
+  "buck_mA": {
+   "typical": 0.55,
+   "worst": 0.75,
+   "unit": "mA",
+   "kind": "published",
+   "source": "https://www.ti.com/lit/ds/symlink/drv8353.pdf IIN operating"
+  },
+  "micro_mA_at_3V3": {
+   "typical": 2.05,
+   "worst": 9.3,
+   "unit": "mA",
+   "kind": "published",
+   "source": "https://www.st.com/resource/en/datasheet/stm32g431cb.pdf table 21: 16 MHz, 25 C typical; 105 C maximum"
+  },
+  "encoders_mA_at_3V3": {
+   "typical": 24.7,
+   "worst": 30.8,
+   "unit": "mA",
+   "kind": "published",
+   "source": "https://www.monolithicpower.com/en/ma732.html data sheet: 11.7 typical, 13.8 most, no sleep mode; IPS2550 https://www.renesas.com/en/document/dst/ips2550-datasheet: 12 to 14 mA in use (page 11); worst 12 mA without coils (page 10) and 5 mA of coil current"
+  },
+  "can_mA": {
+   "typical": 0.01,
+   "worst": 0.016,
+   "unit": "mA",
+   "kind": "published",
+   "source": "https://www.ti.com/lit/ds/symlink/tcan3414.pdf standby"
+  },
+  "buck_efficiency": {
+   "typical": 0.8,
+   "worst": 0.7,
+   "unit": "-",
+   "kind": "assumed",
+   "source": "a 48 V buck at a few milliamps"
+  },
+  "cap_left_at_48V": {
+   "typical": 0.264,
+   "worst": 0.264,
+   "unit": "-",
+   "kind": "published",
+   "source": "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM32EC72A106KE05-01.pdf page 3, DC bias curve, read by pixels to 0.01; the whole curve is used, not this one point. It is a typical curve, no worst one is published"
+  },
+  "cap_tolerance": {
+   "typical": 1.0,
+   "worst": 0.9,
+   "unit": "-",
+   "kind": "published",
+   "source": "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM32EC72A106KE05-01.pdf"
+  },
+  "cap_temperature": {
+   "typical": 1.0,
+   "worst": 0.78,
+   "unit": "-",
+   "kind": "published",
+   "source": "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM32EC72A106KE05-01.pdf X7S, -22 % at the ends of the range"
+  },
+  "cap_age": {
+   "typical": 1.0,
+   "worst": 0.9,
+   "unit": "-",
+   "kind": "assumed",
+   "source": "about ten thousand hours"
+  },
+  "latch_supply_V": {
+   "typical": 13.8,
+   "worst": 12.3,
+   "unit": "V",
+   "kind": "published",
+   "source": "https://www.ti.com/lit/ds/symlink/drv8353.pdf VGLS 14.5 V, 13 V least, less one diode"
+  },
+  "latch_works_down_to_V": {
+   "typical": 6.0,
+   "worst": 6.0,
+   "unit": "V",
+   "kind": "published",
+   "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsz075n08ns5-datasheet-en.pdf: on-resistance is given at 6 V"
+  },
+  "latch_gate_leak_uA": {
+   "typical": 0.003,
+   "worst": 3.0,
+   "unit": "uA",
+   "kind": "published",
+   "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsz075n08ns5-datasheet-en.pdf: 1 nA typical, 100 nA most at 25 C and 20 V, three gates; worst times ten for heat is assumed"
+  },
+  "latch_pulldown_leak_uA": {
+   "typical": 0.05,
+   "worst": 5.0,
+   "unit": "uA",
+   "kind": "published",
+   "source": "https://www.onsemi.com/pdf/datasheet/bss138-d.pdf: 5 uA most at 125 C and 50 V; typical assumed"
+  },
+  "latch_diode_leak_uA": {
+   "typical": 3e-06,
+   "worst": 0.08,
+   "unit": "uA",
+   "kind": "published",
+   "source": "https://assets.nexperia.com/documents/data-sheet/BAS116.pdf: 80 nA most at 150 C"
+  },
+  "latch_cap_ohm_farad": {
+   "typical": 500.0,
+   "worst": 16.666666666666668,
+   "unit": "ohm F",
+   "kind": "published",
+   "source": "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM32EC72A106KE05-01.pdf: 50 ohm F at least at room temperature; ten times that as typical and a third of it when hot are assumed"
+  },
+  "latch_cap_left_at_12V": {
+   "typical": 0.86,
+   "worst": 0.88,
+   "unit": "-",
+   "kind": "published",
+   "source": "the same curve, mean from 6 V to the full gate voltage"
+  },
+  "latch_R_mOhm": {
+   "typical": 9.75,
+   "worst": 16.32,
+   "unit": "mOhm",
+   "kind": "published",
+   "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsz075n08ns5-datasheet-en.pdf: 7.5 most at 10 V, 10.2 most at 6 V; 1.3 and 1.6 for heat assumed"
+  }
+ },
+ "needed_s": 3.15,
+ "bus_capacitor_nominal_uF": 250,
+ "bus_capacitor_at_48V_uF": 66.0,
+ "bus_capacitor_curve": "Murata Product Search Data Sheet GRM32EC72A106KE05, page 3, DC bias characteristics, read by pixels to about 1 %",
+ "stored_mJ_at_48V": 132,
+ "trip_at_V": 38.0,
+ "trip_after_ms": 12,
+ "way1_on_the_bus_capacitor": {
+  "typical, encoders on": {
+   "seconds": 0.31,
+   "energy_used_mJ": 123.9,
+   "charge_mC": 5.1,
+   "mean_drain_mA": 16.6
+  },
+  "typical, encoders off": {
+   "seconds": 0.44,
+   "energy_used_mJ": 123.9,
+   "charge_mC": 5.1,
+   "mean_drain_mA": 11.7
+  },
+  "worst, encoders on": {
+   "seconds": 0.11,
+   "energy_used_mJ": 65.4,
+   "charge_mC": 2.9,
+   "mean_drain_mA": 27.6
+  },
+  "worst, encoders off": {
+   "seconds": 0.14,
+   "energy_used_mJ": 65.4,
+   "charge_mC": 2.9,
+   "mean_drain_mA": 20.4
+  }
+ },
+ "way1_grams_of_capacitor_to_last_worst": 52.5,
+ "way2_latch": {
+  "parts": [
+   {
+    "id": "BSZ075N08NS5",
+    "count": 3
+   },
+   {
+    "id": "GRM32",
+    "count": 3
+   },
+   {
+    "id": "BSS138",
+    "count": 1
+   },
+   {
+    "id": "BAS116",
+    "count": 1
+   }
+  ],
+  "mass_g": 0.46,
+  "price_USD_at_100": 4.69,
+  "holds_typical": {
+   "seconds": 325.8,
+   "capacitor_uF": 25.8,
+   "leak_at_start_uA": 0.88
+  },
+  "holds_worst": {
+   "seconds": 4.4,
+   "capacitor_uF": 16.7,
+   "leak_at_start_uA": 30.22
+  },
+  "first_conducts_ms": 1.4,
+  "fully_on_ms": 4.7,
+  "driver_is_off_after_ms": 1.0,
+  "extra_loss_while_switching_W": 0.08,
+  "sinking": {
+   "standing, two legs": {
+    "seconds": 2.48,
+    "body_speed_at_the_end_m_s": 0.33,
+    "top_knee_rad_s": 1.7,
+    "current_peak_A": 42,
+    "heat_in_each_switch_J": 3.73,
+    "heat_in_windings_J": 45
+   },
+   "standing, two legs, copper at 120 C, switches worst": {
+    "seconds": 1.76,
+    "body_speed_at_the_end_m_s": 0.46,
+    "top_knee_rad_s": 1.7,
+    "current_peak_A": 30,
+    "heat_in_each_switch_J": 4.29,
+    "heat_in_windings_J": 42
+   },
+   "same, latch lasts only its worst time": {
+    "seconds": 1.76,
+    "body_speed_at_the_end_m_s": 0.46,
+    "top_knee_rad_s": 1.7,
+    "current_peak_A": 30,
+    "heat_in_each_switch_J": 4.29,
+    "heat_in_windings_J": 42
+   },
+   "standing on one leg": {
+    "seconds": 1.24,
+    "body_speed_at_the_end_m_s": 0.69,
+    "top_knee_rad_s": 2.4,
+    "current_peak_A": 57,
+    "heat_in_each_switch_J": 6.96,
+    "heat_in_windings_J": 84
+   },
+   "already folding at 2 rad/s, knee at 60 deg": {
+    "seconds": 0.86,
+    "body_speed_at_the_end_m_s": 0.33,
+    "top_knee_rad_s": 2.78,
+    "current_peak_A": 63,
+    "heat_in_each_switch_J": 2.72,
+    "heat_in_windings_J": 33
+   },
+   "already folding at 4 rad/s, knee at 60 deg": {
+    "seconds": 0.75,
+    "body_speed_at_the_end_m_s": 0.33,
+    "top_knee_rad_s": 4.6,
+    "current_peak_A": 84,
+    "heat_in_each_switch_J": 2.98,
+    "heat_in_windings_J": 36
+   },
+   "already folding at 8 rad/s, knee at 60 deg": {
+    "seconds": 0.4,
+    "body_speed_at_the_end_m_s": 0.33,
+    "top_knee_rad_s": 8.02,
+    "current_peak_A": 98,
+    "heat_in_each_switch_J": 4.03,
+    "heat_in_windings_J": 49
+   }
+  },
+  "switch_warms_K": {
+   "standing, two legs": 11,
+   "standing, two legs, copper at 120 C, switches worst": 16,
+   "same, latch lasts only its worst time": 16,
+   "standing on one leg": 37,
+   "already folding at 2 rad/s, knee at 60 deg": 20,
+   "already folding at 4 rad/s, knee at 60 deg": 25,
+   "already folding at 8 rad/s, knee at 60 deg": 58,
+   "kind": "computed by hand: 1.8 K/W chip to case (sheet), board copper at 70 W/mK sideways and 15 W/mK through the vias, both assumed",
+   "pulse_limit_A": 292,
+   "pulse_limit_source": "https://www.infineon.com/part/BSZ075N08NS5"
+  }
+ },
+ "way3_self_fed": {
+  "board_W": 3.0,
+  "bus_held_at_V": 38.0,
+  "current_at_most_A": 127.0,
+  "torque_Nm": {
+   "1 rad/s": 54,
+   "2 rad/s": 113,
+   "3 rad/s": 140,
+   "4 rad/s": 140,
+   "6 rad/s": 140,
+   "8 rad/s": 135,
+   "12 rad/s": 90
+  },
+  "ms_until_the_bus_reaches_80_V_if_the_loop_misses": {
+   "4 rad/s": 0.23,
+   "6 rad/s": 0.15,
+   "8 rad/s": 0.12
+  },
+  "sinking_then_latch_below_1p5_rad_s": {
+   "already folding at 2 rad/s, knee at 60 deg": {
+    "seconds": 0.83,
+    "body_speed_at_the_end_m_s": 0.36,
+    "top_knee_rad_s": 2.1,
+    "current_peak_A": 127,
+    "heat_in_each_switch_J": 2.44,
+    "heat_in_windings_J": 33
+   },
+   "already folding at 4 rad/s, knee at 60 deg": {
+    "seconds": 0.79,
+    "body_speed_at_the_end_m_s": 0.36,
+    "top_knee_rad_s": 4.08,
+    "current_peak_A": 127,
+    "heat_in_each_switch_J": 2.67,
+    "heat_in_windings_J": 37
+   },
+   "already folding at 8 rad/s, knee at 60 deg": {
+    "seconds": 0.63,
+    "body_speed_at_the_end_m_s": 0.36,
+    "top_knee_rad_s": 8.0,
+    "current_peak_A": 127,
+    "heat_in_each_switch_J": 3.62,
+    "heat_in_windings_J": 50
+   }
+  },
+  "grams": 0,
+  "kind": "computed with one inductance for all currents, which flatters it; the voltage loop is not written and nothing was built"
+ },
+ "gravity_on_the_knee_Nm": {
+  "20 deg": 12.1,
+  "60 deg": 34.8,
+  "90 deg": 49.2,
+  "110 deg": 57.0
+ },
+ "joined_wires_drag": {
+  "strongest_Nm": 115,
+  "at_rad_s": 4.2,
+  "at_8_rad_s_Nm": 88,
+  "kind": "computed: analysis/history/flux_map.py, steady state, saturated iron"
+ },
+ "brake_loses_to_gravity_above_rad_s_at_60_deg": 23.4,
+ "other_parts_looked_at": [
+  {
+   "part": "two changeover relays, Omron G8PC",
+   "grams": 15.2,
+   "why_not": "7.6 g each, https://components.omron.com/us-en/system/files/datasheet_pdf/J275-E1.pdf, five times our limit; the closed contact's current is not on file"
+  },
+  {
+   "part": "IXTT16N10D2, a switch that is on without a gate voltage",
+   "grams": 19.5,
+   "why_not": "6.5 g each by a search summary of the distributor's page, three needed, 64 mOhm, out of production"
+  }
+ ]
+}

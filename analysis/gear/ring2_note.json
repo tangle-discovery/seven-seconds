@@ -1,0 +1,28 @@
+{
+ "stock_per_flank_mm": 0.035,
+ "stock_tol_mm": 0.007,
+ "case_as_hardened_mm": [
+  0.16,
+  0.2
+ ],
+ "flank_moves_at_the_gate_mm": 0.02256475082047238,
+ "removed_least_mm": 0.005435249179527625,
+ "removed_most_mm": 0.06456475082047239,
+ "case_left_on_flank_mm": 0.09543524917952761,
+ "roundness_gate_mm": 0.06,
+ "size_gate_mm": 0.015,
+ "undercut_mm": 0.075,
+ "undercut_raises_tooth_stress_pct": 7.568045713385607,
+ "undercut_raises_swing_pct": 1.6429340001116843,
+ "tip_land_finished_mm": 0.458053170931545,
+ "factor_140": 1.5988681770740107,
+ "factor_210": 1.1462349924567206,
+ "factor_without_undercut": [
+  1.6251365259721255,
+  1.1650668768689696
+ ],
+ "nitrided_factor_140": 0.8595515319949882,
+ "nitrided_torque_for_1_2_Nm": 83.0140984134232,
+ "nitrided_torque_for_1_0_Nm": 110.82747082969945,
+ "kind": "computed from the drawing; stock, case and gates are our choices, no shop has agreed to them"
+}

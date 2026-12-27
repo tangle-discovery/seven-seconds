@@ -1,0 +1,112 @@
+{
+ "group": "CubeMars",
+ "results": {
+  "kM": {
+   "predicted": 0.37963550089653514,
+   "low": 0.334339849504259,
+   "high": 0.4019973522442879,
+   "target": 0.22163567156279448,
+   "target_kind": "published",
+   "spent": false
+  },
+  "kT": {
+   "predicted": 0.11026235440983471,
+   "low": 0.11026235440983471,
+   "high": 0.11026235440983473,
+   "target": 0.11026235440983473,
+   "target_kind": "published",
+   "spent": true
+  },
+  "R_LL": {
+   "predicted": 0.11170306769982113,
+   "low": 0.09990569063343745,
+   "high": 0.14397743441982314,
+   "target": 0.33,
+   "target_kind": "published",
+   "spent": false
+  },
+  "L_LL": {
+   "predicted": 0.00038465114334725053,
+   "low": 0.00032085363601918633,
+   "high": 0.0005027892000197333,
+   "target": 0.00051,
+   "target_kind": "published",
+   "spent": false
+  },
+  "T_at_Ipk": {
+   "predicted": 3.0978208993832146,
+   "low": 2.911195434633901,
+   "high": 3.1978688839378107,
+   "target": 4.1,
+   "target_kind": "published",
+   "spent": false
+  },
+  "J_kgcm2": {
+   "predicted": 0.47324859231816696,
+   "low": 0.45922020837058336,
+   "high": 0.47725905871785407,
+   "target": 0.2125,
+   "target_kind": "published",
+   "spent": false
+  },
+  "mass_g": {
+   "predicted": 475.344993310634,
+   "low": 441.21989280099103,
+   "high": 511.84487380894166,
+   "target": 411,
+   "target_kind": "published",
+   "spent": false
+  },
+  "cogging_pp": {
+   "predicted": 0.004025531837333631,
+   "low": 0.0,
+   "high": 0.021335505868422755,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "sat_ratio": {
+   "predicted": 0.8815573960007236,
+   "low": 0.8284487547734058,
+   "high": 0.9100283901620163,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "turns_eff": {
+   "predicted": 13.988114618167002,
+   "low": 13.493566043514758,
+   "high": 14.704506129169982,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "B_tooth": {
+   "predicted": 1.5986023954868886,
+   "low": 1.4932798139038421,
+   "high": 1.6382686284106167,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "copper_g": {
+   "predicted": 174.0021519152338,
+   "low": 124.13204670358004,
+   "high": 206.6282912423889,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "magnet_g": {
+   "predicted": 33.703362430612025,
+   "low": 26.475978746412924,
+   "high": 41.612373064072976,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  }
+ },
+ "note": "kT from Kv; stator OD 85 is the seat, iron may be smaller",
+ "thermal_error": null,
+ "seconds": 87.6
+}

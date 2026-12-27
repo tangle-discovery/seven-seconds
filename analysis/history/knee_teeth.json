@@ -1,0 +1,38 @@
+{
+ "stage2": {
+  "sun": 26,
+  "planet": 38,
+  "ring": 103,
+  "planets": 3
+ },
+ "rows": [
+  {
+   "motion": "walking",
+   "knee_sweep_deg": 60.0,
+   "ring_teeth_ever_touched_percent": 55,
+   "planet_turn_deg": 163,
+   "sun_turns": 0.83
+  },
+  {
+   "motion": "squat to stand",
+   "knee_sweep_deg": 105.0,
+   "ring_teeth_ever_touched_percent": 92,
+   "planet_turn_deg": 285,
+   "sun_turns": 1.45
+  },
+  {
+   "motion": "whole joint range",
+   "knee_sweep_deg": 135.0,
+   "ring_teeth_ever_touched_percent": 100,
+   "planet_turn_deg": 366,
+   "sun_turns": 1.86
+  }
+ ],
+ "strides_in_life": 6550000.0,
+ "loaded_meetings_of_the_same_tooth_pair": 13090000.0,
+ "shared_factor_ring_planet": 1,
+ "fresh_teeth_by_turning_the_ring_deg": 60.0,
+ "stance_patch_ring_teeth_per_planet": 6.8,
+ "reading": "A common factor in the tooth counts changes nothing here: each planet tooth comes back to the same ring tooth on every stride whatever the numbers. Turning the ring gear by half a planet spacing at service puts the stance load on teeth that have hardly worked.",
+ "kind": "computed; sweeps, 1.1 s stride and 18 degrees of loaded stance flexion assumed"
+}

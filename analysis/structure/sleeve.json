@@ -1,0 +1,178 @@
+{
+ "_about": "The slotted sleeve on ring 2 that carries its torque and lets strain gauges read it. Pure twist, a 30 degree piece: from the middle of a lug to halfway to the next one.\n\nThe part repeats 6 times and is its own mirror image about both cut planes, while the load is a twist. So on both planes nothing moves along r or z and only the twist is free.\nTwo codes, two meshers: ngs() Netgen + NGSolve, curved 3rd order; ccx() Gmsh + CalculiX, 10-node tetrahedra. Same drawing sizes from cad/layout.py.\nLoad: ring 2's torque spread evenly on the tooth root circle over the planet's width. Held: the lug's flank against sliding round. The three planets' lumpiness is a separate study.\npython analysis/structure/sleeve.py [more]     writes sleeve.json",
+ "torque_out_Nm": 140,
+ "sizes_asked_for": {
+  "rf": 31.751399999999997,
+  "ro": 33.85,
+  "so": 33.7,
+  "si": 32.85,
+  "wall": 0.85,
+  "z0": 34.93875108838927,
+  "zn0": 37.13875108838927,
+  "zn1": 40.13875108838927,
+  "z1": 48.588751088389266,
+  "zp0": 40.28875108838927,
+  "zp1": 48.28875108838927,
+  "rl": 36.1,
+  "lug_w": 4.98,
+  "win_w": 8.861909277001208,
+  "win_l": 2.5,
+  "corner": 0.4,
+  "web_deg": 0.0,
+  "lug_deg": 0.0,
+  "T_ring": 111.78294573643412,
+  "T_out": 140,
+  "rear_ri": 31.751399999999997
+ },
+ "rows": [
+  {
+   "case": "asked for, slot only pushes",
+   "code": "NGSolve",
+   "webs": {
+    "0 deg from the lug": {
+     "patch_ue": 519.8481594964757,
+     "min_ue": 386.22124002253975,
+     "max_ue": 652.9258245980819
+    },
+    "30 deg from the lug": {
+     "patch_ue": 166.85236382365372,
+     "min_ue": 134.64039127896382,
+     "max_ue": 184.26123800986903
+    }
+   },
+   "peak_vm_MPa": 409.5094050703815,
+   "peak_at": [
+    7.34,
+    1.05,
+    32.854
+   ],
+   "lug_foot_MPa": 235.9247649355251,
+   "dof": 29766,
+   "h": 0.8,
+   "order": 2
+  },
+  {
+   "case": "asked for, slot only pushes",
+   "code": "CalculiX",
+   "webs": {
+    "0 deg from the lug": {
+     "patch_ue": 529.0305677226316,
+     "nodes": 48
+    },
+    "30 deg from the lug": {
+     "patch_ue": 168.65723376848396,
+     "nodes": 46
+    }
+   },
+   "peak_vm_MPa": 413.35098466211497,
+   "peak_at": [
+    7.38,
+    1.067,
+    32.917
+   ],
+   "nodes": 48837,
+   "h": 0.7,
+   "h_corner": 0.08
+  },
+  {
+   "case": "asked for, slot only pushes",
+   "code": "NGSolve",
+   "webs": {
+    "0 deg from the lug": {
+     "patch_ue": 527.6113124163553,
+     "min_ue": 384.4566691759986,
+     "max_ue": 642.8626393196798
+    },
+    "30 deg from the lug": {
+     "patch_ue": 167.3600284518639,
+     "min_ue": 144.5765120310082,
+     "max_ue": 183.56620719846347
+    }
+   },
+   "peak_vm_MPa": 411.3237800460718,
+   "peak_at": [
+    7.34,
+    1.05,
+    32.854
+   ],
+   "lug_foot_MPa": 229.72381527928593,
+   "dof": 186033,
+   "h": 0.6,
+   "order": 3
+  },
+  {
+   "case": "asked for, slot only pushes",
+   "code": "CalculiX",
+   "webs": {
+    "0 deg from the lug": {
+     "patch_ue": 523.3742636528688,
+     "nodes": 27
+    },
+    "30 deg from the lug": {
+     "patch_ue": 167.6012568775186,
+     "nodes": 27
+    }
+   },
+   "peak_vm_MPa": 402.34466715690417,
+   "peak_at": [
+    7.43,
+    1.108,
+    32.918
+   ],
+   "nodes": 18544,
+   "h": 0.9,
+   "h_corner": 0.15
+  },
+  {
+   "case": "windows turned, slot only pushes",
+   "code": "NGSolve",
+   "webs": {
+    "0 deg from the lug": {
+     "patch_ue": 1039.3035752728379,
+     "min_ue": 748.2681364933186,
+     "max_ue": 1183.1030875580332
+    },
+    "30 deg from the lug": {
+     "patch_ue": 270.8278355160655,
+     "min_ue": 195.57100745607346,
+     "max_ue": 300.80207475969326
+    }
+   },
+   "peak_vm_MPa": 656.7279815085311,
+   "peak_at": [
+    7.31,
+    1.019,
+    32.854
+   ],
+   "lug_foot_MPa": 604.4548075774889,
+   "dof": 27186,
+   "h": 0.8,
+   "order": 2
+  },
+  {
+   "case": "windows turned, slot only pushes",
+   "code": "CalculiX",
+   "webs": {
+    "0 deg from the lug": {
+     "patch_ue": 1081.915872071207,
+     "nodes": 48
+    },
+    "30 deg from the lug": {
+     "patch_ue": 278.32657223929897,
+     "nodes": 46
+    }
+   },
+   "peak_vm_MPa": 740.0234608058043,
+   "peak_at": [
+    4.3,
+    -1.5,
+    33.7
+   ],
+   "nodes": 45595,
+   "h": 0.7,
+   "h_corner": 0.08
+  }
+ ],
+ "yield_assumed_MPa": 800.0,
+ "kind": "computed"
+}

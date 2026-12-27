@@ -1,0 +1,5416 @@
+{
+ "motors": {
+  "Kollmorgen TBM2G-08513-A": {
+   "maker": "Kollmorgen",
+   "type": "in-runner, frameless",
+   "performance": {
+    "kt_cold": {
+     "value": 0.33,
+     "unit": "Nm/Arms (line current, sinusoidal)",
+     "kind": "published",
+     "err": "+/-10%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Cold Torque Constant ... Nm/Arms\", notes: \"Measured at 25°C (without leads)\", \"With housing and heat sink\", all data sinusoidal commutation; winding A"
+    },
+    "kt_hot": {
+     "value": 0.294,
+     "unit": "Nm/Arms",
+     "kind": "published",
+     "err": "+/-10%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Hot Torque Constant\": winding at temp. rise 130 K, 25°C ambient; winding A"
+    },
+    "ke_cold": {
+     "value": 19.9,
+     "unit": "Vrms/krpm (line-line)",
+     "kind": "published",
+     "err": "+/-10%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Cold Back EMF Constant\"; winding A"
+    },
+    "ke_hot": {
+     "value": 17.8,
+     "unit": "Vrms/krpm (line-line)",
+     "kind": "published",
+     "err": "+/-10%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Hot Back EMF Constant\"; winding A"
+    },
+    "km": {
+     "value": 0.271,
+     "unit": "Nm/sqrt(W)",
+     "kind": "published",
+     "err": "nominal",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Motor Constant\", nominal, note 5 \"Measured at 25°C (without leads)\". Check: Kt_cold/sqrt(1.5*R_ll) = 0.272"
+    },
+    "R_line_line": {
+     "value": 0.984,
+     "unit": "ohm at 25°C",
+     "kind": "published",
+     "err": "+/-10%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Resistance (line-line)\", without leads; winding A"
+    },
+    "Lq_line_line": {
+     "value": 1.52,
+     "unit": "mH",
+     "kind": "published",
+     "err": "+/-20%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Inductance Q-Axis (line-line)\"; winding A"
+    },
+    "cont_torque_dT130": {
+     "value": 1.65,
+     "unit": "Nm",
+     "kind": "published",
+     "err": "nominal",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Max Cont. Torque for ΔT wdg. = 130°C\", 25°C ambient (winding 155°C), with housing and heat sink: 7.5\" x 7\" x 0.375\" aluminium plate, aluminium housing 1.54\" x 0.25\" [L x T]. The guide does not print a speed for this line; I read it as stall because rated-speed points are listed separately"
+    },
+    "cont_current_dT130": {
+     "value": 5.71,
+     "unit": "Arms",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Max Cont. Current for ΔT wdg. = 130°C\"; winding A"
+    },
+    "cont_torque_dT60": {
+     "value": 1.33,
+     "unit": "Nm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Max Cont. Torque for ΔT wdg. = 60°C\" (winding 85°C), same heat sink"
+    },
+    "cont_current_dT60": {
+     "value": 4.23,
+     "unit": "Arms",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "as above; winding A"
+    },
+    "peak_torque": {
+     "value": 4.44,
+     "unit": "Nm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Peak Torque\" at listed peak current; how the limit was chosen (saturation, demagnetisation or time) is not stated"
+    },
+    "peak_current": {
+     "value": 17.1,
+     "unit": "Arms",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Peak Current\"; winding A"
+    },
+    "Rth_winding_ambient": {
+     "value": 1.8,
+     "unit": "K/W",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Thermal Resistance Rthw-a\" on the heat sink above"
+    },
+    "rotor_inertia": {
+     "value": 0.763,
+     "unit": "kg cm2",
+     "kind": "published",
+     "err": "estimated by maker",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Inertia\", note 7 \"Estimated value\""
+    },
+    "mass_total": {
+     "value": 0.403,
+     "unit": "kg",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Weight\", note 7 \"Estimated value\"; stator/rotor split not on file"
+    },
+    "pole_pairs": {
+     "value": 10,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Pole Pairs 10\""
+    },
+    "cogging": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: guide only says \"Low cogging design\""
+    },
+    "loss_constants": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: guide gives rated torque vs speed only"
+    },
+    "thermal_time_constant": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "winding_connection": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: three-lead motor; star or delta not stated"
+    },
+    "max_speed": {
+     "value": 8000,
+     "unit": "rpm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Max mechanical speed\""
+    }
+   },
+   "geometry": {
+    "type": {
+     "value": "in-runner",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "drawing"
+    },
+    "slots": {
+     "value": 18,
+     "unit": "-",
+     "kind": "measured from photo",
+     "err": 0,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Counted: tooth-tip marks in the front view repeat every 20.0 deg (centres at 0, 20, 40, 60 deg). Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "poles": {
+     "value": 20,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "2 x 10 pole pairs"
+    },
+    "stator_OD": {
+     "value": 85.0,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.04",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "\"Ø 84.96 - 85.04\""
+    },
+    "stator_ID": {
+     "value": 54.93,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.15",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Tooth-tip arcs lie at R = 27.46 mm. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "rotor_OD": {
+     "value": 54.45,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.15",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Magnet ring outer line at R = 27.21 to 27.24 mm. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "rotor_ID": {
+     "value": 42.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.05",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "\"Ø42.48 - 42.52\" is the mounting shaft requirement; line work gives R = 21.25"
+    },
+    "air_gap": {
+     "value": 0.24,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+0.3/-0.1",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "27.46 - 27.23 mm. Small difference of two drawn radii; any epoxy coat or band on the ring is not drawn. LOW TRUST. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "magnet_thickness": {
+     "value": 3.0,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.1",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Hatched ring between R = 24.24 and 27.24 mm. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "rotor_back_iron": {
+     "value": 2.9,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.1",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Hatched ring between R = 21.25 and 24.14 mm. Material: \"Yoke: 400 Series Stainless Steel\" (p.6). Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "magnet_shape": {
+     "value": "ring magnet, NdFeB, epoxy coated",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.6",
+     "how": "\"Ring Magnet • Material: NdFeB (Neodymium) • Coating: Epoxy\""
+    },
+    "pole_arc_fraction": {
+     "value": 1.0,
+     "unit": "-",
+     "kind": "assumed",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.6",
+     "how": "Follows from \"Ring Magnet\" (one multi-pole ring). Width of the neutral zones and the magnetising pattern (radial, sinusoidal, polar) are not on file"
+    },
+    "magnet_grade": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: Br has to be fitted or assumed"
+    },
+    "tooth_tip_span": {
+     "value": 14.8,
+     "unit": "deg",
+     "kind": "measured from photo",
+     "err": "+/-0.1",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Tip marks run from -7.40 to +7.40 deg at R = 27.46. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "slot_opening": {
+     "value": 2.49,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.3",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "20.0 - 14.8 = 5.20 deg at R = 27.46. The marks may be the end-insulator lip and not the steel. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "tooth_face_notch": {
+     "value": [
+      2.37,
+      0.38
+     ],
+     "unit": "mm (width at bore, depth)",
+     "kind": "measured from photo",
+     "err": "+/-0.2",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "A V-shaped mark centred on every tooth, half width 2.47 deg, bottom at R = 27.84. Read by me as an auxiliary (cogging) notch in the tooth face; could be an insulator feature. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "coil_window_radii": {
+     "value": [
+      30.05,
+      38.7
+     ],
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.2",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Coil end section in the section view lies between these radii, so tip height + insulation <= 2.6 mm and yoke + insulation <= 3.8 mm. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "tooth_width": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: not visible in any published view"
+    },
+    "tooth_tip_height": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: upper bound 2.6 mm from coil_window_radii"
+    },
+    "stator_yoke": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: upper bound 3.8 mm from coil_window_radii"
+    },
+    "stack_length": {
+     "value": 12.7,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.35",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "dimension \"B\" REF; core stack"
+    },
+    "magnet_length": {
+     "value": 19.26,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.08",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "dimension \"C\" is the yoke length; the magnet ring is drawn about 0.7 mm shorter at the lead side"
+    },
+    "turns": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "wire": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   }
+  },
+  "Kollmorgen TBM2G-08508-A": {
+   "maker": "Kollmorgen",
+   "type": "in-runner, frameless",
+   "performance": {
+    "kt_cold": {
+     "value": 0.23,
+     "unit": "Nm/Arms (line current, sinusoidal)",
+     "kind": "published",
+     "err": "+/-10%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Cold Torque Constant ... Nm/Arms\", notes: \"Measured at 25°C (without leads)\", \"With housing and heat sink\", all data sinusoidal commutation; winding A"
+    },
+    "kt_hot": {
+     "value": 0.206,
+     "unit": "Nm/Arms",
+     "kind": "published",
+     "err": "+/-10%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Hot Torque Constant\": winding at temp. rise 130 K, 25°C ambient; winding A"
+    },
+    "ke_cold": {
+     "value": 13.9,
+     "unit": "Vrms/krpm (line-line)",
+     "kind": "published",
+     "err": "+/-10%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Cold Back EMF Constant\"; winding A"
+    },
+    "ke_hot": {
+     "value": 12.4,
+     "unit": "Vrms/krpm (line-line)",
+     "kind": "published",
+     "err": "+/-10%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Hot Back EMF Constant\"; winding A"
+    },
+    "km": {
+     "value": 0.203,
+     "unit": "Nm/sqrt(W)",
+     "kind": "published",
+     "err": "nominal",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Motor Constant\", nominal, note 5 \"Measured at 25°C (without leads)\". Check: Kt_cold/sqrt(1.5*R_ll) = 0.203"
+    },
+    "R_line_line": {
+     "value": 0.86,
+     "unit": "ohm at 25°C",
+     "kind": "published",
+     "err": "+/-10%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Resistance (line-line)\", without leads; winding A"
+    },
+    "Lq_line_line": {
+     "value": 1.13,
+     "unit": "mH",
+     "kind": "published",
+     "err": "+/-20%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Inductance Q-Axis (line-line)\"; winding A"
+    },
+    "cont_torque_dT130": {
+     "value": 1.21,
+     "unit": "Nm",
+     "kind": "published",
+     "err": "nominal",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Max Cont. Torque for ΔT wdg. = 130°C\", 25°C ambient (winding 155°C), with housing and heat sink: 7.5\" x 7\" x 0.375\" aluminium plate, aluminium housing 1.36\" x 0.25\" [L x T]. The guide does not print a speed for this line; I read it as stall because rated-speed points are listed separately"
+    },
+    "cont_current_dT130": {
+     "value": 5.9,
+     "unit": "Arms",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Max Cont. Current for ΔT wdg. = 130°C\"; winding A"
+    },
+    "cont_torque_dT60": {
+     "value": 0.96,
+     "unit": "Nm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Max Cont. Torque for ΔT wdg. = 60°C\" (winding 85°C), same heat sink"
+    },
+    "cont_current_dT60": {
+     "value": 4.37,
+     "unit": "Arms",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "as above; winding A"
+    },
+    "peak_torque": {
+     "value": 3.17,
+     "unit": "Nm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Peak Torque\" at listed peak current; how the limit was chosen (saturation, demagnetisation or time) is not stated"
+    },
+    "peak_current": {
+     "value": 17.6,
+     "unit": "Arms",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Peak Current\"; winding A"
+    },
+    "Rth_winding_ambient": {
+     "value": 1.93,
+     "unit": "K/W",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Thermal Resistance Rthw-a\" on the heat sink above"
+    },
+    "rotor_inertia": {
+     "value": 0.593,
+     "unit": "kg cm2",
+     "kind": "published",
+     "err": "estimated by maker",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Inertia\", note 7 \"Estimated value\""
+    },
+    "mass_total": {
+     "value": 0.295,
+     "unit": "kg",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Weight\", note 7 \"Estimated value\"; stator/rotor split not on file"
+    },
+    "pole_pairs": {
+     "value": 10,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Pole Pairs 10\""
+    },
+    "cogging": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: guide only says \"Low cogging design\""
+    },
+    "loss_constants": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: guide gives rated torque vs speed only"
+    },
+    "thermal_time_constant": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "winding_connection": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: three-lead motor; star or delta not stated"
+    },
+    "max_speed": {
+     "value": 8000,
+     "unit": "rpm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Max mechanical speed\""
+    }
+   },
+   "geometry": {
+    "type": {
+     "value": "in-runner",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "drawing"
+    },
+    "slots": {
+     "value": 18,
+     "unit": "-",
+     "kind": "measured from photo",
+     "err": 0,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Counted: tooth-tip marks in the front view repeat every 20.0 deg (centres at 0, 20, 40, 60 deg). Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "poles": {
+     "value": 20,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "2 x 10 pole pairs"
+    },
+    "stator_OD": {
+     "value": 85.0,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.04",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "\"Ø 84.96 - 85.04\""
+    },
+    "stator_ID": {
+     "value": 54.93,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.15",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Tooth-tip arcs lie at R = 27.46 mm. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "rotor_OD": {
+     "value": 54.45,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.15",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Magnet ring outer line at R = 27.21 to 27.24 mm. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "rotor_ID": {
+     "value": 42.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.05",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "\"Ø42.48 - 42.52\" is the mounting shaft requirement; line work gives R = 21.25"
+    },
+    "air_gap": {
+     "value": 0.24,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+0.3/-0.1",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "27.46 - 27.23 mm. Small difference of two drawn radii; any epoxy coat or band on the ring is not drawn. LOW TRUST. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "magnet_thickness": {
+     "value": 3.0,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.1",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Hatched ring between R = 24.24 and 27.24 mm. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "rotor_back_iron": {
+     "value": 2.9,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.1",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Hatched ring between R = 21.25 and 24.14 mm. Material: \"Yoke: 400 Series Stainless Steel\" (p.6). Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "magnet_shape": {
+     "value": "ring magnet, NdFeB, epoxy coated",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.6",
+     "how": "\"Ring Magnet • Material: NdFeB (Neodymium) • Coating: Epoxy\""
+    },
+    "pole_arc_fraction": {
+     "value": 1.0,
+     "unit": "-",
+     "kind": "assumed",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.6",
+     "how": "Follows from \"Ring Magnet\" (one multi-pole ring). Width of the neutral zones and the magnetising pattern (radial, sinusoidal, polar) are not on file"
+    },
+    "magnet_grade": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: Br has to be fitted or assumed"
+    },
+    "tooth_tip_span": {
+     "value": 14.8,
+     "unit": "deg",
+     "kind": "measured from photo",
+     "err": "+/-0.1",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Tip marks run from -7.40 to +7.40 deg at R = 27.46. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "slot_opening": {
+     "value": 2.49,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.3",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "20.0 - 14.8 = 5.20 deg at R = 27.46. The marks may be the end-insulator lip and not the steel. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "tooth_face_notch": {
+     "value": [
+      2.37,
+      0.38
+     ],
+     "unit": "mm (width at bore, depth)",
+     "kind": "measured from photo",
+     "err": "+/-0.2",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "A V-shaped mark centred on every tooth, half width 2.47 deg, bottom at R = 27.84. Read by me as an auxiliary (cogging) notch in the tooth face; could be an insulator feature. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "coil_window_radii": {
+     "value": [
+      30.05,
+      38.7
+     ],
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.2",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Coil end section in the section view lies between these radii, so tip height + insulation <= 2.6 mm and yoke + insulation <= 3.8 mm. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "tooth_width": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: not visible in any published view"
+    },
+    "tooth_tip_height": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: upper bound 2.6 mm from coil_window_radii"
+    },
+    "stator_yoke": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: upper bound 3.8 mm from coil_window_radii"
+    },
+    "stack_length": {
+     "value": 8.2,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.35",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "dimension \"B\" REF; core stack"
+    },
+    "magnet_length": {
+     "value": 14.76,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.08",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "dimension \"C\" is the yoke length; the magnet ring is drawn about 0.7 mm shorter at the lead side"
+    },
+    "turns": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "wire": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   }
+  },
+  "Kollmorgen TBM2G-08526-A": {
+   "maker": "Kollmorgen",
+   "type": "in-runner, frameless",
+   "performance": {
+    "kt_cold": {
+     "value": 0.644,
+     "unit": "Nm/Arms (line current, sinusoidal)",
+     "kind": "published",
+     "err": "+/-10%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Cold Torque Constant ... Nm/Arms\", notes: \"Measured at 25°C (without leads)\", \"With housing and heat sink\", all data sinusoidal commutation; winding A"
+    },
+    "kt_hot": {
+     "value": 0.575,
+     "unit": "Nm/Arms",
+     "kind": "published",
+     "err": "+/-10%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Hot Torque Constant\": winding at temp. rise 130 K, 25°C ambient; winding A"
+    },
+    "ke_cold": {
+     "value": 39.0,
+     "unit": "Vrms/krpm (line-line)",
+     "kind": "published",
+     "err": "+/-10%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Cold Back EMF Constant\"; winding A"
+    },
+    "ke_hot": {
+     "value": 34.8,
+     "unit": "Vrms/krpm (line-line)",
+     "kind": "published",
+     "err": "+/-10%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Hot Back EMF Constant\"; winding A"
+    },
+    "km": {
+     "value": 0.419,
+     "unit": "Nm/sqrt(W)",
+     "kind": "published",
+     "err": "nominal",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Motor Constant\", nominal, note 5 \"Measured at 25°C (without leads)\". Check: Kt_cold/sqrt(1.5*R_ll) = 0.418"
+    },
+    "R_line_line": {
+     "value": 1.58,
+     "unit": "ohm at 25°C",
+     "kind": "published",
+     "err": "+/-10%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Resistance (line-line)\", without leads; winding A"
+    },
+    "Lq_line_line": {
+     "value": 2.68,
+     "unit": "mH",
+     "kind": "published",
+     "err": "+/-20%",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Inductance Q-Axis (line-line)\"; winding A"
+    },
+    "cont_torque_dT130": {
+     "value": 2.69,
+     "unit": "Nm",
+     "kind": "published",
+     "err": "nominal",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Max Cont. Torque for ΔT wdg. = 130°C\", 25°C ambient (winding 155°C), with housing and heat sink: 7.5\" x 7\" x 0.375\" aluminium plate, aluminium housing 2.06\" x 0.25\" [L x T]. The guide does not print a speed for this line; I read it as stall because rated-speed points are listed separately"
+    },
+    "cont_current_dT130": {
+     "value": 4.68,
+     "unit": "Arms",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Max Cont. Current for ΔT wdg. = 130°C\"; winding A"
+    },
+    "cont_torque_dT60": {
+     "value": 2.14,
+     "unit": "Nm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Max Cont. Torque for ΔT wdg. = 60°C\" (winding 85°C), same heat sink"
+    },
+    "cont_current_dT60": {
+     "value": 3.49,
+     "unit": "Arms",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "as above; winding A"
+    },
+    "peak_torque": {
+     "value": 7.01,
+     "unit": "Nm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Peak Torque\" at listed peak current; how the limit was chosen (saturation, demagnetisation or time) is not stated"
+    },
+    "peak_current": {
+     "value": 14.0,
+     "unit": "Arms",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Peak Current\"; winding A"
+    },
+    "Rth_winding_ambient": {
+     "value": 1.67,
+     "unit": "K/W",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Thermal Resistance Rthw-a\" on the heat sink above"
+    },
+    "rotor_inertia": {
+     "value": 1.27,
+     "unit": "kg cm2",
+     "kind": "published",
+     "err": "estimated by maker",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Inertia\", note 7 \"Estimated value\""
+    },
+    "mass_total": {
+     "value": 0.723,
+     "unit": "kg",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Weight\", note 7 \"Estimated value\"; stator/rotor split not on file"
+    },
+    "pole_pairs": {
+     "value": 10,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "\"Pole Pairs 10\""
+    },
+    "cogging": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: guide only says \"Low cogging design\""
+    },
+    "loss_constants": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: guide gives rated torque vs speed only"
+    },
+    "thermal_time_constant": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "winding_connection": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: three-lead motor; star or delta not stated"
+    },
+    "max_speed": {
+     "value": 8000,
+     "unit": "rpm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.34",
+     "how": "\"Max mechanical speed\""
+    }
+   },
+   "geometry": {
+    "type": {
+     "value": "in-runner",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "drawing"
+    },
+    "slots": {
+     "value": 18,
+     "unit": "-",
+     "kind": "measured from photo",
+     "err": 0,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Counted: tooth-tip marks in the front view repeat every 20.0 deg (centres at 0, 20, 40, 60 deg). Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "poles": {
+     "value": 20,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.35",
+     "how": "2 x 10 pole pairs"
+    },
+    "stator_OD": {
+     "value": 85.0,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.04",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "\"Ø 84.96 - 85.04\""
+    },
+    "stator_ID": {
+     "value": 54.93,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.15",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Tooth-tip arcs lie at R = 27.46 mm. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "rotor_OD": {
+     "value": 54.45,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.15",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Magnet ring outer line at R = 27.21 to 27.24 mm. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "rotor_ID": {
+     "value": 42.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.05",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "\"Ø42.48 - 42.52\" is the mounting shaft requirement; line work gives R = 21.25"
+    },
+    "air_gap": {
+     "value": 0.24,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+0.3/-0.1",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "27.46 - 27.23 mm. Small difference of two drawn radii; any epoxy coat or band on the ring is not drawn. LOW TRUST. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "magnet_thickness": {
+     "value": 3.0,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.1",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Hatched ring between R = 24.24 and 27.24 mm. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "rotor_back_iron": {
+     "value": 2.9,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.1",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Hatched ring between R = 21.25 and 24.14 mm. Material: \"Yoke: 400 Series Stainless Steel\" (p.6). Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "magnet_shape": {
+     "value": "ring magnet, NdFeB, epoxy coated",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.6",
+     "how": "\"Ring Magnet • Material: NdFeB (Neodymium) • Coating: Epoxy\""
+    },
+    "pole_arc_fraction": {
+     "value": 1.0,
+     "unit": "-",
+     "kind": "assumed",
+     "err": null,
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.6",
+     "how": "Follows from \"Ring Magnet\" (one multi-pole ring). Width of the neutral zones and the magnetising pattern (radial, sinusoidal, polar) are not on file"
+    },
+    "magnet_grade": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: Br has to be fitted or assumed"
+    },
+    "tooth_tip_span": {
+     "value": 14.8,
+     "unit": "deg",
+     "kind": "measured from photo",
+     "err": "+/-0.1",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Tip marks run from -7.40 to +7.40 deg at R = 27.46. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "slot_opening": {
+     "value": 2.49,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.3",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "20.0 - 14.8 = 5.20 deg at R = 27.46. The marks may be the end-insulator lip and not the steel. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "tooth_face_notch": {
+     "value": [
+      2.37,
+      0.38
+     ],
+     "unit": "mm (width at bore, depth)",
+     "kind": "measured from photo",
+     "err": "+/-0.2",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "A V-shaped mark centred on every tooth, half width 2.47 deg, bottom at R = 27.84. Read by me as an auxiliary (cogging) notch in the tooth face; could be an insulator feature. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "coil_window_radii": {
+     "value": [
+      30.05,
+      38.7
+     ],
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.2",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "Coil end section in the section view lies between these radii, so tip height + insulation <= 2.6 mm and yoke + insulation <= 3.8 mm. Read from the vector line work of the PDF section/front view (not pixels), scaled so that the stator OD circle = 85.00 mm; drawing carries the note \"for reference only\"."
+    },
+    "tooth_width": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: not visible in any published view"
+    },
+    "tooth_tip_height": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: upper bound 2.6 mm from coil_window_radii"
+    },
+    "stator_yoke": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: upper bound 3.8 mm from coil_window_radii"
+    },
+    "stack_length": {
+     "value": 26.3,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.35",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "dimension \"B\" REF; core stack"
+    },
+    "magnet_length": {
+     "value": 32.86,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.08",
+     "source": "https://www.kollmorgen.com/sites/default/files/2024-02/TBM2G-KM_SG_00396_RevA_EN.pdf p.38",
+     "how": "dimension \"C\" is the yoke length; the magnet ring is drawn about 0.7 mm shorter at the lead side"
+    },
+    "turns": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "wire": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   }
+  },
+  "CubeMars (T-Motor) RI50 KV100": {
+   "maker": "CubeMars / T-Motor",
+   "type": "in-runner, frameless",
+   "performance": {
+    "kv": {
+     "value": 100,
+     "unit": "rpm/V (line-line)",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI50-KV100.pdf",
+     "how": "\"Kv (rpm/V)\""
+    },
+    "kt": {
+     "value": 0.12,
+     "unit": "Nm/A (DC current)",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI50-KV100.pdf",
+     "how": "\"Kt (Nm/A)\". Maker convention: Km = Kt/sqrt(R_ll) reproduces the sheet, so Kt is per DC-equivalent ampere (ADC, two-phase-on), not per sinusoidal amplitude. Kt/sqrt(R_ll) = 0.1007 vs sheet Km 0.1007"
+    },
+    "ke": {
+     "value": 11.41,
+     "unit": "V/krpm",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI50-KV100.pdf",
+     "how": "\"Ke (V/krpm)\"; peak or rms and line or phase not stated. 1000/Kv = 10.00"
+    },
+    "km": {
+     "value": 0.1007,
+     "unit": "Nm/sqrt(W)",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI50-KV100.pdf",
+     "how": "\"Km (Nm/√W)\""
+    },
+    "R_line_line": {
+     "value": 1.42,
+     "unit": "ohm",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI50-KV100.pdf",
+     "how": "\"Phase to Phase resistance\"; temperature not stated"
+    },
+    "L_line_line": {
+     "value": 1.5,
+     "unit": "mH",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI50-KV100.pdf",
+     "how": "\"Phase to Phase inductance\"; frequency not stated"
+    },
+    "rated_torque": {
+     "value": 0.58,
+     "unit": "Nm",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI50-KV100.pdf",
+     "how": "\"Rated torque\"; mounting, winding temperature and ambient NOT stated"
+    },
+    "rated_current": {
+     "value": 4.8,
+     "unit": "A DC",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI50-KV100.pdf",
+     "how": "\"Rated current (ADC)\""
+    },
+    "peak_torque": {
+     "value": 1.67,
+     "unit": "Nm",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI50-KV100.pdf",
+     "how": "\"Peak torque\"; duration not stated"
+    },
+    "peak_current": {
+     "value": 14.8,
+     "unit": "A DC",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI50-KV100.pdf",
+     "how": "\"Peak current (ADC)\""
+    },
+    "rotor_inertia": {
+     "value": 22.8,
+     "unit": "g cm2",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI50-KV100.pdf",
+     "how": "\"Inertia\""
+    },
+    "mass_total": {
+     "value": 180.8,
+     "unit": "g",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI50-KV100.pdf",
+     "how": "\"Weight\""
+    },
+    "pole_pairs": {
+     "value": 7,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI50-KV100.pdf",
+     "how": "\"Pole pairs\""
+    },
+    "winding_connection": {
+     "value": "star",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI50-KV100.pdf",
+     "how": "\"Winding type\""
+    },
+    "mech_time_constant": {
+     "value": 0.22,
+     "unit": "ms",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI50-KV100.pdf",
+     "how": "sheet"
+    },
+    "elec_time_constant": {
+     "value": 1.06,
+     "unit": "ms",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI50-KV100.pdf",
+     "how": "sheet"
+    },
+    "cogging": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "thermal_resistance": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "loss_constants": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "kt_measured": {
+     "value": 0.105,
+     "unit": "Nm/A (q-axis current of a moteus FOC drive, stalled, -8..8 A)",
+     "kind": "published",
+     "err": "+/-0.002",
+     "source": "https://arxiv.org/pdf/2202.12365 sec. 5.2, Table 1",
+     "how": "\"KT = 0.105 ± 0.002 Nm/A\""
+    },
+    "ke_measured": {
+     "value": 0.094,
+     "unit": "V s/rad (q-axis)",
+     "kind": "published",
+     "err": "+/-0.002",
+     "source": "https://arxiv.org/pdf/2202.12365 sec. 5.2",
+     "how": "\"BEMF constant of KB = 0.094 ± 0.002 Vs/rad\". Equals 1.5*Ke_ll/sqrt(3) with the sheet Ke of 11.41 V/krpm as line-line peak (0.0944), i.e. Nm per ampere of phase amplitude"
+    },
+    "R_phase_measured": {
+     "value": 0.705,
+     "unit": "ohm",
+     "kind": "published",
+     "err": "+/-0.003",
+     "source": "https://arxiv.org/pdf/2202.12365 sec. 5.1",
+     "how": "\"Rφ = 705 ± 3 mΩ\" star phase, = half of the sheet line-line value; temperature not stated"
+    },
+    "L_eff_measured": {
+     "value": 2.559,
+     "unit": "mH",
+     "kind": "published",
+     "err": null,
+     "source": "https://arxiv.org/pdf/2202.12365 sec. 5.1",
+     "how": "\"Le = 2559 ± 2 µH\" \"effective inductance\"; disagrees with sheet 1.5 mH line-line (0.75 mH per phase); LOW TRUST"
+    },
+    "km_measured": {
+     "value": 0.118,
+     "unit": "Nm/sqrt(W) by sqrt(KT*KB/Rphase)",
+     "kind": "published",
+     "err": "+/-0.003",
+     "source": "https://arxiv.org/pdf/2202.12365 sec. 5.2",
+     "how": "\"0.118±0.003\". Amplitude-convention value is this divided by sqrt(1.5) = 0.096"
+    },
+    "rotor_inertia_measured": {
+     "value": 90.1,
+     "unit": "g cm2",
+     "kind": "published",
+     "err": "+/-18",
+     "source": "https://arxiv.org/pdf/2202.12365 Table 1",
+     "how": "random-input test, includes bearing races; their thin-ring estimate is 54 +/- 5 g cm2. Both far above the sheet 22.8 g cm2. LOW TRUST"
+    },
+    "mass_measured": {
+     "value": 193,
+     "unit": "g",
+     "kind": "published",
+     "err": null,
+     "source": "https://arxiv.org/pdf/2202.12365 Table 1",
+     "how": "weighed; rotor alone \"34±0.5 g\""
+    },
+    "rotor_mass": {
+     "value": 34,
+     "unit": "g",
+     "kind": "published",
+     "err": "+/-0.5",
+     "source": "https://arxiv.org/pdf/2202.12365 sec. 5.3",
+     "how": "\"mass of 34±0.5 g\""
+    }
+   },
+   "geometry": {
+    "slots": {
+     "value": 12,
+     "unit": "-",
+     "kind": "measured from photo",
+     "err": 0,
+     "source": "https://www.cubemars.com/images/202104/1617266201440035560.jpg",
+     "how": "counted; also thermal image in arXiv 2202.12365 Fig. 3 (8 hot of 12 coils)"
+    },
+    "poles": {
+     "value": 14,
+     "unit": "-",
+     "kind": "measured from photo",
+     "err": 0,
+     "source": "https://www.cubemars.com/images/202104/1617266201440035560.jpg",
+     "how": "counted 14 magnets; sheet says 7 pole pairs"
+    },
+    "stator_OD": {
+     "value": 54,
+     "unit": "mm",
+     "kind": "published",
+     "err": "0/-0.08",
+     "source": "https://www.cubemars.com/data/cms/202602/ri50-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "\"Ø54 0/-0.08\""
+    },
+    "stator_ID": {
+     "value": 29.6,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.cubemars.com/data/cms/202602/ri50-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "\"Ø29.6\""
+    },
+    "rotor_OD": {
+     "value": 28.6,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.cubemars.com/data/cms/202602/ri50-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "\"Ø28.6\""
+    },
+    "rotor_ID": {
+     "value": 22,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.03",
+     "source": "https://www.cubemars.com/data/cms/202602/ri50-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "\"Ø22±0.03\""
+    },
+    "air_gap": {
+     "value": 0.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.05",
+     "source": "https://www.cubemars.com/data/cms/202602/ri50-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "(29.6 - 28.6)/2, magnet face to tooth face; no sleeve visible in the photo"
+    },
+    "magnet_thickness": {
+     "value": 2.0,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+0.2/-0.4",
+     "source": "https://www.cubemars.com/images/202104/1617266201440035560.jpg",
+     "how": "Face-on maker photo with rotor in place. Ellipse fit of the outer rim (axes 359.4 x 359.0 px, rms 0.3 px) set to 54 mm gives 0.0752 mm/px. Yoke outer edge at R = 12.2 mm, magnet crown at R = 14.3 mm. Same photo method on the RI100 against its STEP: opening 2.0 vs 2.10 mm, pole arc 0.75 vs 0.74-0.79, magnet thickness 2.2 vs 1.8 mm (thickness reads up to 0.4 mm high)."
+    },
+    "rotor_back_iron": {
+     "value": 1.25,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+0.4/-0.2",
+     "source": "https://www.cubemars.com/images/202104/1617266201440035560.jpg",
+     "how": "Face-on maker photo with rotor in place. Ellipse fit of the outer rim (axes 359.4 x 359.0 px, rms 0.3 px) set to 54 mm gives 0.0752 mm/px. Grey yoke ring outer edge R = 162.4 px = 12.2 mm, minus bore radius 11.0 mm"
+    },
+    "pole_arc_fraction": {
+     "value": 0.82,
+     "unit": "-",
+     "kind": "measured from photo",
+     "err": "+/-0.03",
+     "source": "https://www.cubemars.com/images/202104/1617266201440035560.jpg",
+     "how": "Face-on maker photo with rotor in place. Ellipse fit of the outer rim (axes 359.4 x 359.0 px, rms 0.3 px) set to 54 mm gives 0.0752 mm/px. Magnet width 148 to 150 of 180 samples per pole at mid height; outer corners are strongly rounded"
+    },
+    "magnet_shape": {
+     "value": "bread-loaf / arc segments with rounded outer corners, bare nickel plate",
+     "unit": "-",
+     "kind": "measured from photo",
+     "err": null,
+     "source": "https://www.cubemars.com/images/202104/1617266201440035560.jpg",
+     "how": "seen"
+    },
+    "magnet_grade": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "tooth_tip_width": {
+     "value": 4.95,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.25",
+     "source": "https://www.cubemars.com/images/202104/1617266201440035560.jpg",
+     "how": "Face-on maker photo with rotor in place. Ellipse fit of the outer rim (axes 359.4 x 359.0 px, rms 0.3 px) set to 54 mm gives 0.0752 mm/px. Green coated tooth-tip faces span 19.3 deg median (12 tips) at R = 15.2 mm"
+    },
+    "slot_opening": {
+     "value": 2.7,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.3",
+     "source": "https://www.cubemars.com/images/202104/1617266201440035560.jpg",
+     "how": "Face-on maker photo with rotor in place. Ellipse fit of the outer rim (axes 359.4 x 359.0 px, rms 0.3 px) set to 54 mm gives 0.0752 mm/px. 30 deg pitch minus 19.3 deg tip, chord at R = 14.8 Same photo method on the RI100 against its STEP: opening 2.0 vs 2.10 mm, pole arc 0.75 vs 0.74-0.79, magnet thickness 2.2 vs 1.8 mm (thickness reads up to 0.4 mm high)."
+    },
+    "tooth_width": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: body hidden under the coil in every maker photo; the exposed tooth face shows no visible side overhang, so the body may be nearly as wide as the 4.95 mm tip, not measured"
+    },
+    "tooth_tip_height": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: tip face visible for 1.1 mm before the coil starts"
+    },
+    "stator_yoke": {
+     "value": 4.0,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.4",
+     "source": "https://www.cubemars.com/images/202104/1617266201440035560.jpg",
+     "how": "Face-on maker photo with rotor in place. Ellipse fit of the outer rim (axes 359.4 x 359.0 px, rms 0.3 px) set to 54 mm gives 0.0752 mm/px. Inner edge of the green yoke ring at about 306 px = 23.0 mm"
+    },
+    "stack_length": {
+     "value": 16,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.cubemars.com/data/cms/202602/ri50-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "drawing; also Urs Table 1 \"Length l 16.0\""
+    },
+    "magnet_length": {
+     "value": 19,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+0.1/0",
+     "source": "https://www.cubemars.com/data/cms/202602/ri50-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "rotor length \"19 +0.1/0\"; magnets look full length"
+    },
+    "turns_per_coil": {
+     "value": 36,
+     "unit": "-",
+     "kind": "published",
+     "err": "about +/-3",
+     "source": "https://arxiv.org/pdf/2202.12365 sec. 6.1",
+     "how": "\"for the RI50, nt ≈ 36 by visual inspection\""
+    },
+    "wire": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   }
+  },
+  "CubeMars RI80 V2.0 KV75": {
+   "maker": "CubeMars / T-Motor",
+   "type": "in-runner, frameless",
+   "performance": {
+    "kv": {
+     "value": 75,
+     "unit": "rpm/V (line-line)",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI80-KV75.pdf",
+     "how": "\"Kv (rpm/V)\""
+    },
+    "kt": {
+     "value": 0.155,
+     "unit": "Nm/A (DC current)",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI80-KV75.pdf",
+     "how": "\"Kt (Nm/A)\". Maker convention: Km = Kt/sqrt(R_ll) reproduces the sheet, so Kt is per DC-equivalent ampere (ADC, two-phase-on), not per sinusoidal amplitude. Kt/sqrt(R_ll) = 0.2698 vs sheet Km 0.2698"
+    },
+    "ke": {
+     "value": 15.5,
+     "unit": "V/krpm",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI80-KV75.pdf",
+     "how": "\"Ke (V/krpm)\"; peak or rms and line or phase not stated. 1000/Kv = 13.33"
+    },
+    "km": {
+     "value": 0.2698,
+     "unit": "Nm/sqrt(W)",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI80-KV75.pdf",
+     "how": "\"Km (Nm/√W)\""
+    },
+    "R_line_line": {
+     "value": 0.33,
+     "unit": "ohm",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI80-KV75.pdf",
+     "how": "\"Phase to Phase resistance\"; temperature not stated"
+    },
+    "L_line_line": {
+     "value": 0.51,
+     "unit": "mH",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI80-KV75.pdf",
+     "how": "\"Phase to Phase inductance\"; frequency not stated"
+    },
+    "rated_torque": {
+     "value": 1.45,
+     "unit": "Nm",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI80-KV75.pdf",
+     "how": "\"Rated torque\"; mounting, winding temperature and ambient NOT stated"
+    },
+    "rated_current": {
+     "value": 9.4,
+     "unit": "A DC",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI80-KV75.pdf",
+     "how": "\"Rated current (ADC)\""
+    },
+    "peak_torque": {
+     "value": 4.1,
+     "unit": "Nm",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI80-KV75.pdf",
+     "how": "\"Peak torque\"; duration not stated"
+    },
+    "peak_current": {
+     "value": 27.6,
+     "unit": "A DC",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI80-KV75.pdf",
+     "how": "\"Peak current (ADC)\""
+    },
+    "rotor_inertia": {
+     "value": 212.49,
+     "unit": "g cm2",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI80-KV75.pdf",
+     "how": "\"Inertia\""
+    },
+    "mass_total": {
+     "value": 411,
+     "unit": "g",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI80-KV75.pdf",
+     "how": "\"Weight\""
+    },
+    "pole_pairs": {
+     "value": 8,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI80-KV75.pdf",
+     "how": "\"Pole pairs\""
+    },
+    "winding_connection": {
+     "value": "delta",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI80-KV75.pdf",
+     "how": "\"Winding type\""
+    },
+    "mech_time_constant": {
+     "value": 0.29,
+     "unit": "ms",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI80-KV75.pdf",
+     "how": "sheet"
+    },
+    "elec_time_constant": {
+     "value": 1.55,
+     "unit": "ms",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI80-KV75.pdf",
+     "how": "sheet"
+    },
+    "cogging": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "thermal_resistance": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "loss_constants": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   },
+   "geometry": {
+    "slots": {
+     "value": 18,
+     "unit": "-",
+     "kind": "measured from photo",
+     "err": 0,
+     "source": "https://www.cubemars.com/images/202412/1733971295136514925.jpg",
+     "how": "counted"
+    },
+    "poles": {
+     "value": 16,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI80-KV75.pdf",
+     "how": "8 pole pairs"
+    },
+    "stator_OD": {
+     "value": 85,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.07",
+     "source": "https://www.cubemars.com/data/cms/202602/ri80-v2-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "\"Ø85±0.07\""
+    },
+    "stator_ID": {
+     "value": 51,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.cubemars.com/data/cms/202602/ri80-v2-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "\"Ø51\"; STEP cylinder R 25.5"
+    },
+    "rotor_OD": {
+     "value": 50,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.cubemars.com/data/cms/202602/ri80-v2-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "\"Ø50\"; STEP cylinder R 25.0"
+    },
+    "rotor_ID": {
+     "value": 40.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.03",
+     "source": "https://www.cubemars.com/data/cms/202602/ri80-v2-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "\"Ø40.5±0.03\""
+    },
+    "air_gap": {
+     "value": 0.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.05",
+     "source": "https://www.cubemars.com/data/cms/202602/ri80-v2-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "(51 - 50)/2"
+    },
+    "stack_length": {
+     "value": 16,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+0.4/-0.2",
+     "source": "https://www.cubemars.com/data/cms/202602/ri80-v2-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "\"16 +0.4/-0.2\""
+    },
+    "magnet_length": {
+     "value": 19,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.cubemars.com/data/cms/202602/ri80-v2-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "rotor length 19"
+    },
+    "slot_opening": {
+     "value": 1.8,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.3",
+     "source": "https://www.cubemars.com/images/202412/1733971295136514925.jpg",
+     "how": "Stator photo, ellipse-fit scale 85 mm = 548.8 px (0.155 mm/px). Tips span 15.8 deg of 20 at the bore; the two slots seen square-on read 3.9 deg = 1.75 mm"
+    },
+    "tooth_tip_width": {
+     "value": 7.0,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.3",
+     "source": "https://www.cubemars.com/images/202412/1733971295136514925.jpg",
+     "how": "15.8 deg at R = 25.5"
+    },
+    "magnet_plus_yoke": {
+     "value": 4.75,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.cubemars.com/data/cms/202602/ri80-v2-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "(50 - 40.5)/2; the split between magnet and yoke is not on file"
+    },
+    "magnet_thickness": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: STEP rotor is one plain ring (https://www.cubemars.com/data/cms/202602/ri80-v2-frameless-torque-motor-without-hall-sensor-3d-drawing.zip)"
+    },
+    "rotor_back_iron": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "pole_arc_fraction": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "magnet_grade": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "tooth_width": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "tooth_tip_height": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "stator_yoke": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "turns": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   }
+  },
+  "CubeMars RI100 KV105": {
+   "maker": "CubeMars / T-Motor",
+   "type": "in-runner, frameless",
+   "performance": {
+    "kv": {
+     "value": 105,
+     "unit": "rpm/V (line-line)",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI100-KV105.pdf",
+     "how": "\"Kv (rpm/V)\""
+    },
+    "kt": {
+     "value": 0.129,
+     "unit": "Nm/A (DC current)",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI100-KV105.pdf",
+     "how": "\"Kt (Nm/A)\". Maker convention: Km = Kt/sqrt(R_ll) reproduces the sheet, so Kt is per DC-equivalent ampere (ADC, two-phase-on), not per sinusoidal amplitude. Kt/sqrt(R_ll) = 0.3634 vs sheet Km 0.3634"
+    },
+    "ke": {
+     "value": 10.47,
+     "unit": "V/krpm",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI100-KV105.pdf",
+     "how": "\"Ke (V/krpm)\"; peak or rms and line or phase not stated. 1000/Kv = 9.52"
+    },
+    "km": {
+     "value": 0.3634,
+     "unit": "Nm/sqrt(W)",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI100-KV105.pdf",
+     "how": "\"Km (Nm/√W)\""
+    },
+    "R_line_line": {
+     "value": 0.126,
+     "unit": "ohm",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI100-KV105.pdf",
+     "how": "\"Phase to Phase resistance\"; temperature not stated"
+    },
+    "L_line_line": {
+     "value": 0.36669999999999997,
+     "unit": "mH",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI100-KV105.pdf",
+     "how": "\"Phase to Phase inductance\"; frequency not stated"
+    },
+    "rated_torque": {
+     "value": 1.76,
+     "unit": "Nm",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI100-KV105.pdf",
+     "how": "\"Rated torque\"; mounting, winding temperature and ambient NOT stated"
+    },
+    "rated_current": {
+     "value": 13.6,
+     "unit": "A DC",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI100-KV105.pdf",
+     "how": "\"Rated current (ADC)\""
+    },
+    "peak_torque": {
+     "value": 4.95,
+     "unit": "Nm",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI100-KV105.pdf",
+     "how": "\"Peak torque\"; duration not stated"
+    },
+    "peak_current": {
+     "value": 38.6,
+     "unit": "A DC",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI100-KV105.pdf",
+     "how": "\"Peak current (ADC)\""
+    },
+    "rotor_inertia": {
+     "value": 215.5,
+     "unit": "g cm2",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI100-KV105.pdf",
+     "how": "\"Inertia\""
+    },
+    "mass_total": {
+     "value": 500,
+     "unit": "g",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI100-KV105.pdf",
+     "how": "\"Weight\""
+    },
+    "pole_pairs": {
+     "value": 14,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI100-KV105.pdf",
+     "how": "\"Pole pairs\""
+    },
+    "winding_connection": {
+     "value": "delta",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI100-KV105.pdf",
+     "how": "\"Winding type\""
+    },
+    "mech_time_constant": {
+     "value": 0.16,
+     "unit": "ms",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI100-KV105.pdf",
+     "how": "sheet"
+    },
+    "elec_time_constant": {
+     "value": 2.91,
+     "unit": "ms",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/RI100-KV105.pdf",
+     "how": "sheet"
+    },
+    "cogging": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "thermal_resistance": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "loss_constants": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   },
+   "geometry": {
+    "slots": {
+     "value": 24,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.cubemars.com/data/cms/202602/ri100-frameless-torque-motor-without-hall-sensor-3d-drawing.zip",
+     "how": "Vertices of RI100-210120.stp (maker STEP, 696 vertices) in polar form: 24 tooth-tip groups at 15 deg; also counted in photo https://www.cubemars.com/images/202104/1617265994153957732.jpg"
+    },
+    "poles": {
+     "value": 28,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.cubemars.com/data/cms/202602/ri100-frameless-torque-motor-without-hall-sensor-3d-drawing.zip",
+     "how": "Vertices of RI100-210120.stp (maker STEP, 696 vertices) in polar form: 28 separate magnet faces at 12.857 deg; sheet 14 pole pairs"
+    },
+    "stator_OD": {
+     "value": 104,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+0.1/0",
+     "source": "https://www.cubemars.com/data/cms/202602/ri100-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "\"Ø104 +0.1/0\""
+    },
+    "stator_ID": {
+     "value": 57,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.cubemars.com/data/cms/202602/ri100-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "\"Ø57\"; STEP R 28.5"
+    },
+    "rotor_OD": {
+     "value": 55.6,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.cubemars.com/data/cms/202602/ri100-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "\"Ø55.6\"; STEP R 27.8"
+    },
+    "rotor_ID": {
+     "value": 45,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.03",
+     "source": "https://www.cubemars.com/data/cms/202602/ri100-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "\"Ø45±0.03\""
+    },
+    "air_gap": {
+     "value": 0.7,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.05",
+     "source": "https://www.cubemars.com/data/cms/202602/ri100-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "(57 - 55.6)/2; STEP 28.5 - 27.8"
+    },
+    "magnet_thickness": {
+     "value": 1.8,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.1",
+     "source": "https://www.cubemars.com/data/cms/202602/ri100-frameless-torque-motor-without-hall-sensor-3d-drawing.zip",
+     "how": "Vertices of RI100-210120.stp (maker STEP, 696 vertices) in polar form: magnet inner R 26.0, outer R 27.8. Photo reading 2.2 +/- 0.4"
+    },
+    "rotor_back_iron": {
+     "value": 3.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.05",
+     "source": "https://www.cubemars.com/data/cms/202602/ri100-frameless-torque-motor-without-hall-sensor-3d-drawing.zip",
+     "how": "Vertices of RI100-210120.stp (maker STEP, 696 vertices) in polar form: 26.0 - 22.5"
+    },
+    "pole_arc_fraction": {
+     "value": [
+      0.79,
+      0.739
+     ],
+     "unit": "- (at magnet base, at magnet face)",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.cubemars.com/data/cms/202602/ri100-frameless-torque-motor-without-hall-sensor-3d-drawing.zip",
+     "how": "Vertices of RI100-210120.stp (maker STEP, 696 vertices) in polar form: base edges at +/-5.08 deg (R 26.0), face edges at +/-4.75 deg (R 27.8), pitch 12.857 deg"
+    },
+    "magnet_shape": {
+     "value": "arc segments, parallel sides, concentric outer face R 27.8",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.cubemars.com/data/cms/202602/ri100-frameless-torque-motor-without-hall-sensor-3d-drawing.zip",
+     "how": "Vertices of RI100-210120.stp (maker STEP, 696 vertices) in polar form:"
+    },
+    "magnet_grade": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "tooth_tip_span": {
+     "value": 10.78,
+     "unit": "deg",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.cubemars.com/data/cms/202602/ri100-frameless-torque-motor-without-hall-sensor-3d-drawing.zip",
+     "how": "Vertices of RI100-210120.stp (maker STEP, 696 vertices) in polar form: +/-5.39 deg at R 28.5"
+    },
+    "slot_opening": {
+     "value": 2.1,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.05",
+     "source": "https://www.cubemars.com/data/cms/202602/ri100-frameless-torque-motor-without-hall-sensor-3d-drawing.zip",
+     "how": "Vertices of RI100-210120.stp (maker STEP, 696 vertices) in polar form: 4.22 deg at R 28.5. Photo reading 2.0 +/- 0.3"
+    },
+    "tooth_tip_height": {
+     "value": [
+      0.8,
+      1.48
+     ],
+     "unit": "mm (straight edge, to end of taper)",
+     "kind": "published",
+     "err": "+/-0.05",
+     "source": "https://www.cubemars.com/data/cms/202602/ri100-frameless-torque-motor-without-hall-sensor-3d-drawing.zip",
+     "how": "Vertices of RI100-210120.stp (maker STEP, 696 vertices) in polar form: R 28.5 to 29.299 straight, taper ends at R 29.984"
+    },
+    "tooth_width": {
+     "value": 3.0,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.05",
+     "source": "https://www.cubemars.com/data/cms/202602/ri100-frameless-torque-motor-without-hall-sensor-3d-drawing.zip",
+     "how": "Vertices of RI100-210120.stp (maker STEP, 696 vertices) in polar form: tooth side at +/-2.87 deg, R 29.984 and +/-2.84 deg, R 30.3 = +/-1.50 mm (parallel tooth)"
+    },
+    "stator_yoke": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: slot bottom is not modelled; winding body in the STEP ends at R 49.5-50.5 which would leave only 1.5-2.5 mm and is an envelope, not steel"
+    },
+    "stack_length": {
+     "value": 13,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+0.4/-0.2",
+     "source": "https://www.cubemars.com/data/cms/202602/ri100-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "\"13 +0.4/-0.2\"; STEP z -6.5 to 6.5"
+    },
+    "magnet_length": {
+     "value": 15,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.cubemars.com/data/cms/202602/ri100-frameless-torque-motor-without-hall-sensor-2d-drawing.pdf",
+     "how": "rotor length 15; STEP z -6.5 to 8.5"
+    },
+    "turns": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   }
+  },
+  "T-Motor / CubeMars GL80 KV30": {
+   "maker": "T-Motor / CubeMars",
+   "type": "out-runner (housed gimbal motor)",
+   "performance": {
+    "kv": {
+     "value": 30,
+     "unit": "rpm/V (line-line)",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/GL80-KV30.pdf",
+     "how": "\"Kv (rpm/V)\""
+    },
+    "kt": {
+     "value": 0.356,
+     "unit": "Nm/A (DC current)",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/GL80-KV30.pdf",
+     "how": "\"Kt (Nm/A)\". Maker convention: Km = Kt/sqrt(R_ll) reproduces the sheet, so Kt is per DC-equivalent ampere (ADC, two-phase-on), not per sinusoidal amplitude. Kt/sqrt(R_ll) = 0.2653 vs sheet Km 0.2653"
+    },
+    "ke": {
+     "value": 35.27,
+     "unit": "V/krpm",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/GL80-KV30.pdf",
+     "how": "\"Ke (V/krpm)\"; peak or rms and line or phase not stated. 1000/Kv = 33.33"
+    },
+    "km": {
+     "value": 0.2653,
+     "unit": "Nm/sqrt(W)",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/GL80-KV30.pdf",
+     "how": "\"Km (Nm/√W)\""
+    },
+    "R_line_line": {
+     "value": 1.8,
+     "unit": "ohm",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/GL80-KV30.pdf",
+     "how": "\"Phase to Phase resistance\"; temperature not stated"
+    },
+    "L_line_line": {
+     "value": 1.1,
+     "unit": "mH",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/GL80-KV30.pdf",
+     "how": "\"Phase to Phase inductance\"; frequency not stated"
+    },
+    "rated_torque": {
+     "value": 1.0,
+     "unit": "Nm",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/GL80-KV30.pdf",
+     "how": "\"Rated torque\"; mounting, winding temperature and ambient NOT stated"
+    },
+    "rated_current": {
+     "value": 2.8,
+     "unit": "A DC",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/GL80-KV30.pdf",
+     "how": "\"Rated current (ADC)\""
+    },
+    "peak_torque": {
+     "value": 2.9,
+     "unit": "Nm",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/GL80-KV30.pdf",
+     "how": "\"Peak torque\"; duration not stated"
+    },
+    "peak_current": {
+     "value": 8.2,
+     "unit": "A DC",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/GL80-KV30.pdf",
+     "how": "\"Peak current (ADC)\""
+    },
+    "rotor_inertia": {
+     "value": 650,
+     "unit": "g cm2",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/GL80-KV30.pdf",
+     "how": "\"Inertia\""
+    },
+    "mass_total": {
+     "value": 315,
+     "unit": "g",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/GL80-KV30.pdf",
+     "how": "\"Weight\""
+    },
+    "pole_pairs": {
+     "value": 21,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/GL80-KV30.pdf",
+     "how": "\"Pole pairs\""
+    },
+    "winding_connection": {
+     "value": "star",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/GL80-KV30.pdf",
+     "how": "\"Winding type\""
+    },
+    "mech_time_constant": {
+     "value": 0.92,
+     "unit": "ms",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/GL80-KV30.pdf",
+     "how": "sheet"
+    },
+    "elec_time_constant": {
+     "value": 0.61,
+     "unit": "ms",
+     "kind": "published",
+     "err": null,
+     "source": "https://img.cubemars.com/products/cubemars-product-parameter/GL80-KV30.pdf",
+     "how": "sheet"
+    },
+    "cogging": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "thermal_resistance": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "loss_constants": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "FE_backemf_fundamental": {
+     "value": 7.959,
+     "unit": "V phase peak at 450 rpm",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/actualMotors/PMSM/GL80/results.html Table 26",
+     "how": "fundamental of phase EMF. This is FE by the IEEJ committee on its teardown geometry, NOT a bench value. Gives line-line peak 30.6 V/krpm against 33.3 (1000/Kv) and 35.27 on the sheet, so the teardown model is 8 to 13 % low"
+    },
+    "FE_cogging_pp": {
+     "value": 0.0157,
+     "unit": "Nm peak-to-peak",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/actualMotors/PMSM/GL80/results.html Table 27",
+     "how": "\"peak-to-peak (Nm) 0.0157\", 252 periods per turn. This is FE by the IEEJ committee on its teardown geometry, NOT a bench value."
+    },
+    "FE_torque_current": {
+     "value": [
+      [
+       2,
+       0.7174
+      ],
+      [
+       4,
+       1.4334
+      ],
+      [
+       6,
+       2.1427
+      ],
+      [
+       8,
+       2.8324
+      ],
+      [
+       10,
+       3.4851
+      ],
+      [
+       12,
+       4.0889
+      ],
+      [
+       14,
+       4.6368
+      ]
+     ],
+     "unit": "[Arms, Nm]",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/actualMotors/PMSM/GL80/results.html GL80_T-I.csv",
+     "how": "phase Arms, average torque. This is FE by the IEEJ committee on its teardown geometry, NOT a bench value."
+    },
+    "measured_backemf": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: source paper: 2024 IEEJ Industry Applications Society conference C3-74, not obtained; it may hold bench data"
+    }
+   },
+   "geometry": {
+    "slots": {
+     "value": 36,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/actualMotors/PMSM/GL80/detail.html Table 24",
+     "how": "\"スロット数 36\""
+    },
+    "poles": {
+     "value": 42,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/actualMotors/PMSM/GL80/detail.html Table 24",
+     "how": "\"極数 42\""
+    },
+    "stator_OD": {
+     "value": 80.6,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/actualMotors/PMSM/GL80/detail.html Table 24",
+     "how": "teardown by the committee; seller agreed to publication"
+    },
+    "stator_ID": {
+     "value": 58,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/actualMotors/PMSM/GL80/detail.html Table 24",
+     "how": "table"
+    },
+    "rotor_OD": {
+     "value": 87,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/actualMotors/PMSM/GL80/detail.html Table 24",
+     "how": "table"
+    },
+    "rotor_ID": {
+     "value": 82,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/actualMotors/PMSM/GL80/detail.html Table 24",
+     "how": "magnet face diameter"
+    },
+    "air_gap": {
+     "value": 0.7,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/actualMotors/PMSM/GL80/detail.html Table 24",
+     "how": "(82 - 80.6)/2; DXF R 40.3 and 41.0"
+    },
+    "magnet_thickness": {
+     "value": 1.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/_downloads/31fc16a0e6992b4bd94b2f27ce2c54a6/GL80_CAD.dxf",
+     "how": "Computed from the DXF polylines (metres): R 41.0 to 42.5"
+    },
+    "rotor_back_iron": {
+     "value": 1.0,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/_downloads/31fc16a0e6992b4bd94b2f27ce2c54a6/GL80_CAD.dxf",
+     "how": "Computed from the DXF polylines (metres): R 42.5 to 43.5; material SUS430"
+    },
+    "pole_arc_fraction": {
+     "value": 0.8167,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/_downloads/31fc16a0e6992b4bd94b2f27ce2c54a6/GL80_CAD.dxf",
+     "how": "Computed from the DXF polylines (metres): magnet spans 7.000 of 8.571 deg, radial sides"
+    },
+    "magnet_shape": {
+     "value": "arc segments with radial sides",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/_downloads/31fc16a0e6992b4bd94b2f27ce2c54a6/GL80_CAD.dxf",
+     "how": "DXF"
+    },
+    "magnet_grade": {
+     "value": "N44AS-R, Br 1.3 T, mu_r 1.05",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/actualMotors/PMSM/GL80/detail.html Table 25",
+     "how": "committee values, \"revised in part\"; temperature not stated"
+    },
+    "tooth_width": {
+     "value": 2.2,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/_downloads/31fc16a0e6992b4bd94b2f27ce2c54a6/GL80_CAD.dxf",
+     "how": "Computed from the DXF polylines (metres): half chord 1.100 mm at R 31.5, 35.7 and 39.8 (parallel tooth)"
+    },
+    "slot_opening": {
+     "value": 2.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/_downloads/31fc16a0e6992b4bd94b2f27ce2c54a6/GL80_CAD.dxf",
+     "how": "Computed from the DXF polylines (metres): half chord 1.250 at R 39.8 (parallel edges to R 40.3)"
+    },
+    "tooth_tip_height": {
+     "value": 0.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/_downloads/31fc16a0e6992b4bd94b2f27ce2c54a6/GL80_CAD.dxf",
+     "how": "Computed from the DXF polylines (metres): R 39.8 to 40.3, no taper"
+    },
+    "stator_yoke": {
+     "value": 2.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/_downloads/31fc16a0e6992b4bd94b2f27ce2c54a6/GL80_CAD.dxf",
+     "how": "Computed from the DXF polylines (metres): slot bottom R 31.504 minus bore R 29.0"
+    },
+    "slot_bottom_radius": {
+     "value": 31.504,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/_downloads/31fc16a0e6992b4bd94b2f27ce2c54a6/GL80_CAD.dxf",
+     "how": "DXF"
+    },
+    "stack_length": {
+     "value": 10,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/actualMotors/PMSM/GL80/detail.html Table 24",
+     "how": "\"積厚 10 mm\""
+    },
+    "magnet_length": {
+     "value": 10,
+     "unit": "mm",
+     "kind": "assumed",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/actualMotors/PMSM/GL80/detail.html",
+     "how": "only one stack length given; magnet length not stated separately"
+    },
+    "turns": {
+     "value": 25,
+     "unit": "turns per slot as printed; use as turns per COIL (see how)",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/actualMotors/PMSM/GL80/detail.html Table 24",
+     "how": "\"25ターン/スロット\" (25 turns per slot). My hand check of the page's own EMF: 7.959 V at 989.6 rad/s = 8.04 mWb peak per phase; 25 turns per coil gives about 9 to 11 mWb before saturation, 12.5 turns gives 4 to 5.6 mWb, and 1.8 ohm line-line also fits 25 per coil better. The page also prints a flux of 1.546 mWb which does not match its own EMF. LOW TRUST"
+    },
+    "steel": {
+     "value": "stator 20HX1200, rotor SUS430",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "http://www2.iee.or.jp/~drm/PublicUseMotors/actualMotors/PMSM/GL80/detail.html Table 24",
+     "how": "table"
+    }
+   }
+  },
+  "T-Motor U8 KV100": {
+   "maker": "T-Motor",
+   "type": "out-runner (housed; also Dephy thin version)",
+   "performance": {
+    "kt": {
+     "value": 0.141,
+     "unit": "Nm/A (q-axis)",
+     "kind": "published",
+     "err": "+/-0.001",
+     "source": "https://par.nsf.gov/servlets/purl/10297861 sec. III-A, Table I",
+     "how": "\"0.141 Nm/A with 95% confidence interval (C.I.) of [0.140, 0.142]\"; Table I: \"Quadrature quantities\". U8 is delta. Kv 100 gives 0.0827 Nm per ampere of line amplitude; 0.141 is sqrt(3)*0.0814, i.e. per ampere of delta-winding amplitude. Do not compare 0.141 with a line-current kt."
+    },
+    "ke": {
+     "value": 0.137,
+     "unit": "V s/rad (q-axis)",
+     "kind": "published",
+     "err": "+/-0.0015",
+     "source": "https://par.nsf.gov/servlets/purl/10297861 sec. III-A",
+     "how": "\"0.137 V/rad/s (95% C.I. [0.135, 0.138])\""
+    },
+    "R_terminal": {
+     "value": 0.186,
+     "unit": "ohm (line-line)",
+     "kind": "published",
+     "err": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861 Table I",
+     "how": "\"Terminal Resistance (mΩ) 186\"; temperature not stated"
+    },
+    "R_phase": {
+     "value": 0.279,
+     "unit": "ohm (delta winding)",
+     "kind": "published",
+     "err": null,
+     "source": "https://arxiv.org/pdf/2202.12365 Table 1",
+     "how": "= 1.5 x 0.186"
+    },
+    "L_terminal": {
+     "value": 0.138,
+     "unit": "mH",
+     "kind": "published",
+     "err": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861 Table I",
+     "how": "\"values reported by Dephy Inc.\", not measured by the authors"
+    },
+    "km": {
+     "value": 0.23,
+     "unit": "Nm/sqrt(W)",
+     "kind": "published",
+     "err": null,
+     "source": "https://arxiv.org/pdf/2202.12365 Table 1",
+     "how": "0.141/sqrt(1.5*0.279) = 0.218 by my arithmetic"
+    },
+    "cont_current": {
+     "value": 7.6,
+     "unit": "A (q-axis)",
+     "kind": "published",
+     "err": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861 Table I",
+     "how": "\"Max Continuous Current\" in free air, no heat sink stated; about 1.07 Nm"
+    },
+    "peak_current_20s": {
+     "value": 23.8,
+     "unit": "A (q-axis)",
+     "kind": "published",
+     "err": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861 Table I",
+     "how": "\"Peak Current - 20 s\", thermal definition; about 3.4 Nm"
+    },
+    "Rth_winding_housing": {
+     "value": 0.5,
+     "unit": "K/W",
+     "kind": "published",
+     "err": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861 Table I",
+     "how": "fit to thermal camera"
+    },
+    "Rth_housing_ambient": {
+     "value": 4.2,
+     "unit": "K/W",
+     "kind": "published",
+     "err": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861 Table I",
+     "how": "bare motor"
+    },
+    "tau_winding": {
+     "value": 12.9,
+     "unit": "s",
+     "kind": "published",
+     "err": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861 Table I",
+     "how": "table"
+    },
+    "tau_motor": {
+     "value": 548.5,
+     "unit": "s",
+     "kind": "published",
+     "err": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861 Table I",
+     "how": "table"
+    },
+    "rotor_inertia": {
+     "value": 0.12,
+     "unit": "g m2",
+     "kind": "published",
+     "err": "+/-0.002",
+     "source": "https://par.nsf.gov/servlets/purl/10297861 Table I",
+     "how": "1.21e-4 kg m2"
+    },
+    "viscous": {
+     "value": 0.16,
+     "unit": "mNm/(rad/s)",
+     "kind": "published",
+     "err": "95% CI 0.06-0.26",
+     "source": "https://par.nsf.gov/servlets/purl/10297861 sec. III-A2, Table I",
+     "how": "slope of no-load torque; a second fit gave 2.6 +/- 0.35"
+    },
+    "coulomb": {
+     "value": 9.1,
+     "unit": "mNm",
+     "kind": "published",
+     "err": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861 sec. III-A2",
+     "how": "no-load torque offset at zero speed (bearings + hysteresis)"
+    },
+    "mass_total": {
+     "value": 240,
+     "unit": "g",
+     "kind": "published",
+     "err": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861 Table I",
+     "how": "complete housed motor"
+    },
+    "pole_pairs": {
+     "value": 21,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861 Table I",
+     "how": "table"
+    },
+    "winding_connection": {
+     "value": "delta",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861 Table I",
+     "how": "\"Sinusoidal, Delta\""
+    },
+    "cogging": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: see mini cheetah motor, near copy"
+    }
+   },
+   "geometry": {
+    "slots": {
+     "value": 36,
+     "unit": "-",
+     "kind": "measured from photo",
+     "err": 0,
+     "source": "https://arxiv.org/pdf/2202.12365 Fig. 1B",
+     "how": "coil pitch 10 deg in the half view"
+    },
+    "poles": {
+     "value": 42,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861",
+     "how": "21 pole pairs"
+    },
+    "rotor_OD": {
+     "value": 87,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861 sec. II-A",
+     "how": "\"diameter of 87 mm\" (outside of housing)"
+    },
+    "gap_radius": {
+     "value": 40.8,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://arxiv.org/pdf/2202.12365 Table 1",
+     "how": "\"Gap Radius rg 40.8\""
+    },
+    "stack_length": {
+     "value": 8.0,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://arxiv.org/pdf/2202.12365 Table 1",
+     "how": "\"Length l 8.0\""
+    },
+    "turns_per_coil": {
+     "value": 16,
+     "unit": "-",
+     "kind": "published",
+     "err": "about +/-2",
+     "source": "https://arxiv.org/pdf/2202.12365 sec. 6.1",
+     "how": "\"In the case of the U8 motor, nt ≈16\" by eye"
+    },
+    "air_gap": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "magnet_thickness": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "tooth_width": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: nearest measured relative: GL80 stator, 80.6 x 58 mm, tooth 2.2 mm"
+    },
+    "slot_opening": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "tooth_tip_height": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "stator_yoke": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "rotor_back_iron": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "pole_arc_fraction": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "magnet_grade": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   }
+  },
+  "MIT Mini Cheetah motor (U8 near copy, Katz 2018)": {
+   "maker": "unnamed Chinese drone-motor maker (measured by B. Katz, MIT)",
+   "type": "out-runner, rotor and stator taken from a drone motor",
+   "performance": {
+    "kt": {
+     "value": [
+      0.0815,
+      0.0687
+     ],
+     "unit": "Nm/A phase amplitude (low current, 40 A)",
+     "kind": "published",
+     "err": "+/-0.002",
+     "source": "https://web.archive.org/web/20251210220822id_/https://dspace.mit.edu/bitstream/handle/1721.1/118671/1057343368-MIT.pdf p.27 Fig. 2-3",
+     "how": "Read from the plotted curve: about 0.0815 at low current and 0.0687 at 40 A, a 16 % drop. The text says \"torque constant dropping by 12% at maximum torque\", so plot and text disagree"
+    },
+    "peak_torque": {
+     "value": 2.74,
+     "unit": "Nm at the rotor at 40 A",
+     "kind": "published",
+     "err": "+/-0.1",
+     "source": "https://web.archive.org/web/20251210220822id_/https://dspace.mit.edu/bitstream/handle/1721.1/118671/1057343368-MIT.pdf p.27 Fig. 2-3",
+     "how": "read from the curve; 17 Nm / 6 = 2.83 from the output figure in Table 2.2"
+    },
+    "cont_torque": {
+     "value": 1.15,
+     "unit": "Nm at the rotor",
+     "kind": "published",
+     "err": null,
+     "source": "https://web.archive.org/web/20251210220822id_/https://dspace.mit.edu/bitstream/handle/1721.1/118671/1057343368-MIT.pdf p.53-54",
+     "how": "6.9 Nm / 6; 60 W, winding 100°C, ambient 25°C, \"15.4 peak phase amps\", in the actuator housing, no fan"
+    },
+    "R_phase": {
+     "value": 0.13,
+     "unit": "ohm at 25°C",
+     "kind": "assumed",
+     "err": "+/-0.01",
+     "source": "https://web.archive.org/web/20251210220822id_/https://dspace.mit.edu/bitstream/handle/1721.1/118671/1057343368-MIT.pdf p.53",
+     "how": "Back-solved: 60 W = 1.5*I^2*R*1.3 with I = 15.4 A peak gives 0.130; thesis does not print R"
+    },
+    "L_phase": {
+     "value": 0.03,
+     "unit": "mH",
+     "kind": "published",
+     "err": "about",
+     "source": "https://web.archive.org/web/20251210220822id_/https://dspace.mit.edu/bitstream/handle/1721.1/118671/1057343368-MIT.pdf sec. 2.3",
+     "how": "\"very low inductance, around 30 𝜇H\""
+    },
+    "Rth_winding_ambient": {
+     "value": 1.23,
+     "unit": "K/W",
+     "kind": "published",
+     "err": null,
+     "source": "https://web.archive.org/web/20251210220822id_/https://dspace.mit.edu/bitstream/handle/1721.1/118671/1057343368-MIT.pdf p.53",
+     "how": "\"thermal resistance for the windings of 1.23 K/W, and a thermal mass of 32 J/K\"; with small fan 0.34 K/W"
+    },
+    "thermal_mass_winding": {
+     "value": 32,
+     "unit": "J/K",
+     "kind": "published",
+     "err": null,
+     "source": "https://web.archive.org/web/20251210220822id_/https://dspace.mit.edu/bitstream/handle/1721.1/118671/1057343368-MIT.pdf p.53",
+     "how": "same"
+    },
+    "cogging_peak": {
+     "value": 0.045,
+     "unit": "Nm peak",
+     "kind": "published",
+     "err": null,
+     "source": "https://web.archive.org/web/20251210220822id_/https://dspace.mit.edu/bitstream/handle/1721.1/118671/1057343368-MIT.pdf p.52",
+     "how": "\"0.045 N m peak, 0.0228 N m RMS cogging torque at the rotor\"; harmonics 1 and 12 per electrical turn, so it is dominated by tolerance orders, not by LCM 252"
+    },
+    "rotor_inertia": {
+     "value": 6.4e-05,
+     "unit": "kg m2",
+     "kind": "published",
+     "err": null,
+     "source": "https://web.archive.org/web/20251210220822id_/https://dspace.mit.edu/bitstream/handle/1721.1/118671/1057343368-MIT.pdf Table 2.2",
+     "how": "output inertia 0.0023 / 36, includes sun gear; p.36 design example uses 0.000072"
+    },
+    "pole_pairs": {
+     "value": 21,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://web.archive.org/web/20251210220822id_/https://dspace.mit.edu/bitstream/handle/1721.1/118671/1057343368-MIT.pdf p.27",
+     "how": "\"a large number of pole-pairs (21)\""
+    },
+    "winding_connection": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   },
+   "geometry": {
+    "slots": {
+     "value": 36,
+     "unit": "-",
+     "kind": "measured from photo",
+     "err": 0,
+     "source": "https://web.archive.org/web/20251210220822id_/https://dspace.mit.edu/bitstream/handle/1721.1/118671/1057343368-MIT.pdf p.28 Fig. 2-4",
+     "how": "counted on the stator photo"
+    },
+    "poles": {
+     "value": 42,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://web.archive.org/web/20251210220822id_/https://dspace.mit.edu/bitstream/handle/1721.1/118671/1057343368-MIT.pdf p.27",
+     "how": "21 pole pairs"
+    },
+    "gap_diameter": {
+     "value": 81,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://web.archive.org/web/20251210220822id_/https://dspace.mit.edu/bitstream/handle/1721.1/118671/1057343368-MIT.pdf p.27",
+     "how": "\"large airgap diameter of (81 mm)\""
+    },
+    "stack_length": {
+     "value": 8.2,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://web.archive.org/web/20251210220822id_/https://dspace.mit.edu/bitstream/handle/1721.1/118671/1057343368-MIT.pdf p.27",
+     "how": "\"a stack length of 8.2 mm\""
+    },
+    "magnet_shape": {
+     "value": "flat rectangular blocks, 42",
+     "unit": "-",
+     "kind": "measured from photo",
+     "err": null,
+     "source": "https://web.archive.org/web/20251210220822id_/https://dspace.mit.edu/bitstream/handle/1721.1/118671/1057343368-MIT.pdf p.28 Fig. 2-4",
+     "how": "seen"
+    },
+    "magnet_thickness": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "air_gap": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "tooth_width": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "slot_opening": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "tooth_tip_height": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "stator_yoke": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "turns": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   }
+  },
+  "ODrive N5065 270KV (pre-production)": {
+   "maker": "ODrive Robotics",
+   "type": "out-runner",
+   "performance": {
+    "kv": {
+     "value": 259,
+     "unit": "rpm/V (line-line peak)",
+     "kind": "published",
+     "err": null,
+     "source": "https://things-in-motion.blogspot.com/2018/12/how-to-estimate-torque-of-bldc-pmsm.html table",
+     "how": "\"Measured kV 259\" (rated 270), scope at about 500 rpm"
+    },
+    "kt": {
+     "value": 0.03,
+     "unit": "Nm/A (q-axis amplitude, ODrive FOC)",
+     "kind": "published",
+     "err": "about +/-3%",
+     "source": "https://things-in-motion.blogspot.com/2018/12/how-to-estimate-torque-of-bldc-pmsm.html table",
+     "how": "string on rotor and lab balance, stalled; blog label \"Odrive D5065\", second post says it is the N5065 unit"
+    },
+    "torque_at_40A": {
+     "value": 1.2,
+     "unit": "Nm",
+     "kind": "published",
+     "err": null,
+     "source": "https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html",
+     "how": "\"the real motor measured 1.2 N.m\"; author's FEMM model gave 1.37 (15 % high, N40 magnets, solid geometry)"
+    },
+    "R_phase": {
+     "value": 0.039,
+     "unit": "ohm (star equivalent, ODrive measurement)",
+     "kind": "published",
+     "err": null,
+     "source": "https://things-in-motion.blogspot.com/2018/12/how-to-estimate-torque-of-bldc-pmsm.html table",
+     "how": "\"Phase Resistance 0.039\"; temperature not stated"
+    },
+    "L_phase": {
+     "value": 0.0202,
+     "unit": "mH",
+     "kind": "published",
+     "err": null,
+     "source": "https://things-in-motion.blogspot.com/2018/12/how-to-estimate-torque-of-bldc-pmsm.html table",
+     "how": "\"2.02E-05 H\""
+    },
+    "km": {
+     "value": 0.15,
+     "unit": "Nm/sqrt(W) by kt/sqrt(R)",
+     "kind": "published",
+     "err": null,
+     "source": "https://things-in-motion.blogspot.com/2018/12/how-to-estimate-torque-of-bldc-pmsm.html table",
+     "how": "amplitude convention is this / sqrt(1.5) = 0.124"
+    },
+    "mass_total": {
+     "value": 0.411,
+     "unit": "kg",
+     "kind": "published",
+     "err": null,
+     "source": "https://things-in-motion.blogspot.com/2018/12/how-to-estimate-torque-of-bldc-pmsm.html table",
+     "how": "weighed"
+    },
+    "pole_pairs": {
+     "value": 7,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html",
+     "how": "12N14P"
+    },
+    "winding_connection": {
+     "value": "delta",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html",
+     "how": "inferred by the author from 16 strands per lead"
+    },
+    "cogging": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: only simulated"
+    },
+    "rotor_inertia": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "thermal_resistance": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "cont_torque": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   },
+   "geometry": {
+    "slots": {
+     "value": 12,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html",
+     "how": "\"12 slots and 14 poles\""
+    },
+    "poles": {
+     "value": 14,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html",
+     "how": "same"
+    },
+    "rotor_OD": {
+     "value": 50.0,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html rotor sketch",
+     "how": "\"Ø50.00\""
+    },
+    "rotor_ID": {
+     "value": 47.4,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.05",
+     "source": "https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html rotor sketch",
+     "how": "\"Ø47.40\" back-iron bore"
+    },
+    "rotor_back_iron": {
+     "value": 1.3,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html rotor sketch",
+     "how": "(50 - 47.4)/2"
+    },
+    "magnet_thickness": {
+     "value": 2.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.05",
+     "source": "https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html rotor sketch",
+     "how": "\"2.50\" x \"7.00\" flat block, caliper"
+    },
+    "magnet_width": {
+     "value": 7.0,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html rotor sketch",
+     "how": "flat block"
+    },
+    "magnet_shape": {
+     "value": "flat blocks, 14",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html",
+     "how": "photo and sketch"
+    },
+    "pole_arc_fraction": {
+     "value": 0.74,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://drive.google.com/file/d/1eCYq_vhKbbCJV-51xsXzcc8LZN-U8kwt (N5065 Motor.FEM, linked from https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html)",
+     "how": "Points of the author's FEMM file: inner corners at +/-9.49 deg of 25.714"
+    },
+    "magnet_grade": {
+     "value": "N42 (maker)",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html",
+     "how": "\"The magnet grade specified by the motor manufactures is N42\"; his model used N40"
+    },
+    "stator_OD": {
+     "value": 40.6,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://drive.google.com/file/d/1eCYq_vhKbbCJV-51xsXzcc8LZN-U8kwt (N5065 Motor.FEM, linked from https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html)",
+     "how": "Points of the author's FEMM file: R 20.30"
+    },
+    "stator_ID": {
+     "value": 11.4,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://drive.google.com/file/d/1eCYq_vhKbbCJV-51xsXzcc8LZN-U8kwt (N5065 Motor.FEM, linked from https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html)",
+     "how": "Points of the author's FEMM file: R 5.70; steel bore as drawn"
+    },
+    "air_gap": {
+     "value": [
+      0.64,
+      0.93
+     ],
+     "unit": "mm (pole centre, magnet corner)",
+     "kind": "published",
+     "err": null,
+     "source": "https://drive.google.com/file/d/1eCYq_vhKbbCJV-51xsXzcc8LZN-U8kwt (N5065 Motor.FEM, linked from https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html)",
+     "how": "Points of the author's FEMM file: flat face at 20.94 mm from centre, corner R 21.229, stator R 20.30"
+    },
+    "tooth_width": {
+     "value": 3.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://drive.google.com/file/d/1eCYq_vhKbbCJV-51xsXzcc8LZN-U8kwt (N5065 Motor.FEM, linked from https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html)",
+     "how": "Points of the author's FEMM file: half width 1.75 (also printed in the sketch), parallel"
+    },
+    "slot_opening": {
+     "value": 1.95,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://drive.google.com/file/d/1eCYq_vhKbbCJV-51xsXzcc8LZN-U8kwt (N5065 Motor.FEM, linked from https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html)",
+     "how": "Points of the author's FEMM file: 5.65 deg at R 19.79; 0.5 mm corner radii widen it to 3.0 at the face"
+    },
+    "tooth_tip_height": {
+     "value": 1.35,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://drive.google.com/file/d/1eCYq_vhKbbCJV-51xsXzcc8LZN-U8kwt (N5065 Motor.FEM, linked from https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html)",
+     "how": "Points of the author's FEMM file: R 18.95 to 20.30"
+    },
+    "slot_bottom_radius": {
+     "value": 9.6,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://drive.google.com/file/d/1eCYq_vhKbbCJV-51xsXzcc8LZN-U8kwt (N5065 Motor.FEM, linked from https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html)",
+     "how": "Points of the author's FEMM file: R 9.60"
+    },
+    "stator_yoke": {
+     "value": 3.9,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://drive.google.com/file/d/1eCYq_vhKbbCJV-51xsXzcc8LZN-U8kwt (N5065 Motor.FEM, linked from https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html)",
+     "how": "9.6 - 5.7"
+    },
+    "stack_length": {
+     "value": 30,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-1",
+     "source": "https://drive.google.com/file/d/1eCYq_vhKbbCJV-51xsXzcc8LZN-U8kwt (N5065 Motor.FEM, linked from https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html)",
+     "how": "[Depth] = 30; \"In this case, my rotor was 30 mm long\""
+    },
+    "turns_per_coil": {
+     "value": 10,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html",
+     "how": "written on the stator"
+    },
+    "strands": {
+     "value": [
+      8,
+      0.34
+     ],
+     "unit": "count, mm",
+     "kind": "published",
+     "err": "+/-0.02 mm",
+     "source": "https://things-in-motion.blogspot.com/2019/02/how-to-model-bldc-pmsm-motors-kv.html",
+     "how": "\"total of 8 strands\", 0.34 mm bare"
+    }
+   }
+  },
+  "Drone out-runner Model A, 36s40p (Energies 2026)": {
+   "maker": "not named: two manufactured drone out-runners tested in Energies 2026, 19, 3845",
+   "type": "out-runner",
+   "performance": {
+    "R": {
+     "value": 73.7,
+     "unit": "mohm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Tables 4-5",
+     "how": "\"Resistance ... Experimental\"; line or phase and temperature not stated"
+    },
+    "L_fem": {
+     "value": 0.0839,
+     "unit": "mH",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Tables 4-5",
+     "how": "FEM; no experimental value"
+    },
+    "backemf": {
+     "value": [
+      [
+       1000,
+       10.395
+      ],
+      [
+       2000,
+       20.66
+      ],
+      [
+       3000,
+       31.033
+      ]
+     ],
+     "unit": "[rpm, V]",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Tables 4-5",
+     "how": "experimental, delta motor, measured with differential probes; peak or rms not stated in the table. Close to peak: the table value is 0.92 x (omega x fundamental flux linkage of the FEM) for both models, reason not known. The 2-D FEM is 3 to 4 % high for A"
+    },
+    "torque_current": {
+     "value": [
+      [
+       0.16,
+       0.057
+      ],
+      [
+       0.82,
+       0.214
+      ],
+      [
+       2.1,
+       0.429
+      ],
+      [
+       4.1,
+       0.714
+      ],
+      [
+       8.0,
+       1.28
+      ],
+      [
+       13.3,
+       2.09
+      ],
+      [
+       20.3,
+       3.1
+      ],
+      [
+       27.8,
+       4.18
+      ],
+      [
+       37.5,
+       5.26
+      ],
+      [
+       50.7,
+       6.5
+      ]
+     ],
+     "unit": "[A, Nm]",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Tables 6-7",
+     "how": "\"Load Current\", experimental. Convention is not printed; derived by me: the amps are the AMPLITUDE IN THE DELTA WINDING, because 1.5*20*flux linkage = 0.1665 (A) and 0.138 (B) Nm/A against FEM 0.1675 and 0.135. Line amplitude = sqrt(3) x this. FEM is 15 % high at 50 A"
+    },
+    "pole_pairs": {
+     "value": 20,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "40 poles"
+    },
+    "winding_connection": {
+     "value": "delta",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 text above Fig. 8",
+     "how": "\"the manufactured OR-PMSMs employ a delta-connection topology\""
+    },
+    "cogging": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "mass": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "inertia": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "thermal": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   },
+   "geometry": {
+    "slots": {
+     "value": 36,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "table"
+    },
+    "poles": {
+     "value": 40,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "table"
+    },
+    "rotor_OD": {
+     "value": 88.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "2 x r_o"
+    },
+    "rotor_ID": {
+     "value": 81.8,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "2 x r_2, magnet face"
+    },
+    "stator_OD": {
+     "value": 81.0,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "2 x r_3"
+    },
+    "stator_ID": {
+     "value": 58,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "2 x r_i"
+    },
+    "air_gap": {
+     "value": 0.4,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "r_2 - r_3"
+    },
+    "magnet_thickness": {
+     "value": 2.0,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "r_1 - r_2"
+    },
+    "rotor_back_iron": {
+     "value": 1.35,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "r_o - r_1"
+    },
+    "tooth_tip_height": {
+     "value": 1.3,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "r_3 - r_4"
+    },
+    "slot_bottom_radius": {
+     "value": 31.45,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "r_5"
+    },
+    "stator_yoke": {
+     "value": 2.45,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "r_5 - r_i"
+    },
+    "Br": {
+     "value": 1.1,
+     "unit": "T",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "\"Remanent Br\""
+    },
+    "turns_per_coil": {
+     "value": 6,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "\"Turn per coil\""
+    },
+    "stack_length": {
+     "value": 20,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "table"
+    },
+    "magnet_shape": {
+     "value": "arc segments, radial sides",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Fig. 2",
+     "how": "drawing"
+    },
+    "magnet_grade": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: Br only"
+    },
+    "tooth_width": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: Fig. 2 shows Model B only"
+    },
+    "slot_opening": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: same"
+    },
+    "pole_arc_fraction": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: same"
+    }
+   }
+  },
+  "Drone out-runner Model B, 36s40p (Energies 2026)": {
+   "maker": "not named: two manufactured drone out-runners tested in Energies 2026, 19, 3845",
+   "type": "out-runner",
+   "performance": {
+    "R": {
+     "value": 61.97,
+     "unit": "mohm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Tables 4-5",
+     "how": "\"Resistance ... Experimental\"; line or phase and temperature not stated"
+    },
+    "L_fem": {
+     "value": 0.0658,
+     "unit": "mH",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Tables 4-5",
+     "how": "FEM; no experimental value"
+    },
+    "backemf": {
+     "value": [
+      [
+       1000,
+       8.8647
+      ],
+      [
+       2000,
+       17.287
+      ],
+      [
+       3000,
+       25.906
+      ]
+     ],
+     "unit": "[rpm, V]",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Tables 4-5",
+     "how": "experimental, delta motor, measured with differential probes; peak or rms not stated in the table. Close to peak: the table value is 0.92 x (omega x fundamental flux linkage of the FEM) for both models, reason not known. The 2-D FEM is 3 to 4 % high for A"
+    },
+    "torque_current": {
+     "value": [
+      [
+       0.47,
+       0.056
+      ],
+      [
+       1.35,
+       0.222
+      ],
+      [
+       3.09,
+       0.471
+      ],
+      [
+       6.1,
+       0.867
+      ],
+      [
+       11.6,
+       1.56
+      ],
+      [
+       19.4,
+       2.5
+      ],
+      [
+       27.6,
+       3.45
+      ],
+      [
+       38.1,
+       4.61
+      ],
+      [
+       50.4,
+       5.77
+      ]
+     ],
+     "unit": "[A, Nm]",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Tables 6-7",
+     "how": "\"Load Current\", experimental. Convention is not printed; derived by me: the amps are the AMPLITUDE IN THE DELTA WINDING, because 1.5*20*flux linkage = 0.1665 (A) and 0.138 (B) Nm/A against FEM 0.1675 and 0.135. Line amplitude = sqrt(3) x this. FEM is 15 % high at 50 A"
+    },
+    "pole_pairs": {
+     "value": 20,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "40 poles"
+    },
+    "winding_connection": {
+     "value": "delta",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 text above Fig. 8",
+     "how": "\"the manufactured OR-PMSMs employ a delta-connection topology\""
+    },
+    "cogging": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "mass": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "inertia": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "thermal": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   },
+   "geometry": {
+    "slots": {
+     "value": 36,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "table"
+    },
+    "poles": {
+     "value": 40,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "table"
+    },
+    "rotor_OD": {
+     "value": 92,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "2 x r_o"
+    },
+    "rotor_ID": {
+     "value": 84,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "2 x r_2, magnet face"
+    },
+    "stator_OD": {
+     "value": 83.2,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "2 x r_3"
+    },
+    "stator_ID": {
+     "value": 54,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "2 x r_i"
+    },
+    "air_gap": {
+     "value": 0.4,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "r_2 - r_3"
+    },
+    "magnet_thickness": {
+     "value": 2.2,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "r_1 - r_2"
+    },
+    "rotor_back_iron": {
+     "value": 1.8,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "r_o - r_1"
+    },
+    "tooth_tip_height": {
+     "value": 1.4,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "r_3 - r_4"
+    },
+    "slot_bottom_radius": {
+     "value": 30,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "r_5"
+    },
+    "stator_yoke": {
+     "value": 3,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "r_5 - r_i"
+    },
+    "Br": {
+     "value": 1.23,
+     "unit": "T",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "\"Remanent Br\""
+    },
+    "turns_per_coil": {
+     "value": 5,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "\"Turn per coil\""
+    },
+    "stack_length": {
+     "value": 17,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Table 1",
+     "how": "table"
+    },
+    "magnet_shape": {
+     "value": "arc segments, radial sides",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://doi.org/10.3390/en19163845 Fig. 2",
+     "how": "drawing"
+    },
+    "magnet_grade": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: Br only"
+    },
+    "tooth_width": {
+     "value": 2.7,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.1",
+     "source": "https://doi.org/10.3390/en19163845 Fig. 2",
+     "how": "FE model drawing; its radii match Model B in Table 1 to 0.1 % (centre and r_o = 46 mm fix the scale, 0.0428 mm/px). 2.65-2.69 mm of fill at R 31, 34, 38 plus outline; parallel tooth"
+    },
+    "slot_opening": {
+     "value": 1.7,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.1",
+     "source": "https://doi.org/10.3390/en19163845 Fig. 2",
+     "how": "FE model drawing; its radii match Model B in Table 1 to 0.1 % (centre and r_o = 46 mm fix the scale, 0.0428 mm/px). 2.36 deg at R 41.3"
+    },
+    "pole_arc_fraction": {
+     "value": 0.77,
+     "unit": "-",
+     "kind": "measured from photo",
+     "err": "+/-0.01",
+     "source": "https://doi.org/10.3390/en19163845 Fig. 2",
+     "how": "FE model drawing; its radii match Model B in Table 1 to 0.1 % (centre and r_o = 46 mm fix the scale, 0.0428 mm/px). 6.95 of 9.00 deg"
+    }
+   }
+  },
+  "Exoskeleton joint motor 36s40p (Electronics 2023, 12, 397)": {
+   "maker": "university prototype",
+   "type": "out-runner",
+   "performance": {
+    "R_line_line": {
+     "value": [
+      0.537,
+      0.531,
+      0.541
+     ],
+     "unit": "ohm (AB, AC, BC)",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 4",
+     "how": "\"AB: 0.537 Ω AC: 0.531 Ω BC: 0.541 Ω\" measured; temperature not stated; 3-D FE 0.48-0.50"
+    },
+    "L_line_line": {
+     "value": [
+      0.16,
+      0.25
+     ],
+     "unit": "mH (min, max over position)",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 4",
+     "how": "measured"
+    },
+    "backemf_line_peak": {
+     "value": 7.3,
+     "unit": "V peak at 600 rpm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 4",
+     "how": "\"Peak of line voltage@600 r/min 7.3 V\"; 3-D FE 7.27"
+    },
+    "torque": {
+     "value": 0.21,
+     "unit": "Nm at 1.27 Arms, 600 rpm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 4",
+     "how": "measured; 3-D FE 0.2. INCONSISTENT with the measured EMF: 7.3 V line peak at 600 rpm gives 0.142 Nm/Arms = 0.181 Nm at 1.27 Arms, 16 % less. Prefer the EMF as target"
+    },
+    "max_efficiency": {
+     "value": 93,
+     "unit": "%",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 4",
+     "how": "\">93%\""
+    },
+    "winding_temp": {
+     "value": 90,
+     "unit": "°C after 40 min",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 4",
+     "how": "\"~90 °C\" at 30 °C room, in the joint"
+    },
+    "pole_pairs": {
+     "value": 20,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "40 poles"
+    },
+    "winding_connection": {
+     "value": "star",
+     "unit": "-",
+     "kind": "assumed",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397",
+     "how": "only \"AB phase series resistance\" is printed"
+    },
+    "cogging": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "inertia": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "mass_magnets": {
+     "value": 21.2,
+     "unit": "g",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "magnets only"
+    },
+    "mass_copper": {
+     "value": [
+      27.4,
+      28.7
+     ],
+     "unit": "g",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "winding"
+    }
+   },
+   "geometry": {
+    "slots": {
+     "value": 36,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "table"
+    },
+    "poles": {
+     "value": 40,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "table"
+    },
+    "stator_OD": {
+     "value": 76.4,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "table"
+    },
+    "stator_ID": {
+     "value": 58.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "table"
+    },
+    "rotor_OD": {
+     "value": 84,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "table"
+    },
+    "rotor_ID": {
+     "value": 77.4,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "table; magnet face"
+    },
+    "air_gap": {
+     "value": 0.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "(77.4 - 76.4)/2"
+    },
+    "magnet_thickness": {
+     "value": 1.8,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "table"
+    },
+    "rotor_back_iron": {
+     "value": 1.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "\"Core thickness\", 20WTG1500 steel"
+    },
+    "pole_arc_fraction": {
+     "value": 0.88,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "table"
+    },
+    "magnet_grade": {
+     "value": "N38SH",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "table"
+    },
+    "magnet_area": {
+     "value": 9.96,
+     "unit": "mm2",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "table"
+    },
+    "tooth_width": {
+     "value": 2.0,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "table"
+    },
+    "stator_yoke": {
+     "value": 1.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "table"
+    },
+    "slot_opening": {
+     "value": 1.6,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.1",
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Fig. 2",
+     "how": "FE model drawing scaled by rotor OD 84 mm (0.0464 mm/px); stator OD reads 76.3 against 76.4 printed. 2.44 deg at R 37.7"
+    },
+    "tooth_tip_height": {
+     "value": 0.9,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.15",
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Fig. 2",
+     "how": "FE model drawing scaled by rotor OD 84 mm (0.0464 mm/px); stator OD reads 76.3 against 76.4 printed. R 37.2 to 38.15 near the opening, small taper behind"
+    },
+    "stack_length": {
+     "value": 7,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "stator"
+    },
+    "rotor_core_length": {
+     "value": 10,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "rotor back iron"
+    },
+    "magnet_length": {
+     "value": 7,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "table"
+    },
+    "turns_per_coil": {
+     "value": 13,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "12 series coils per phase"
+    },
+    "wire": {
+     "value": 0.64,
+     "unit": "mm incl. enamel",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "single strand"
+    },
+    "slot_fill": {
+     "value": 40,
+     "unit": "%",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "table"
+    },
+    "slot_area": {
+     "value": 26.7,
+     "unit": "mm2",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/2/397 Table 1",
+     "how": "table"
+    }
+   }
+  },
+  "Quadruped joint motor 36s32p (Electronics 2023, 12, 702)": {
+   "maker": "university prototype",
+   "type": "in-runner",
+   "performance": {
+    "backemf_amplitude": {
+     "value": 22.71,
+     "unit": "V at 2300 rpm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 sec. 5.1",
+     "how": "\"measured no-load back-emf amplitude\". Text calls it line, but compares it with a simulated PHASE amplitude of 23.43 V; torque check below says phase"
+    },
+    "torque_current": {
+     "value": [
+      [
+       15,
+       2.85
+      ],
+      [
+       30,
+       5.25
+      ],
+      [
+       45,
+       7.71
+      ],
+      [
+       60,
+       9.97
+      ],
+      [
+       76,
+       11.91
+      ],
+      [
+       90,
+       13.59
+      ],
+      [
+       107,
+       15.05
+      ],
+      [
+       121,
+       16.17
+      ],
+      [
+       134,
+       17.01
+      ]
+     ],
+     "unit": "[Arms phase, Nm]",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Table 6",
+     "how": "measured. 2.85/15 = 0.190 Nm/Arms; from 22.71 V phase peak at 240.9 rad/s: 1.5*0.0943*sqrt(2) = 0.200, so the EMF is per phase"
+    },
+    "rated": {
+     "value": [
+      2.32,
+      12.4,
+      2300
+     ],
+     "unit": "Nm, Arms, rpm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 sec. 4.2",
+     "how": "FE"
+    },
+    "FE_cogging_pp": {
+     "value": 0.0084,
+     "unit": "Nm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 sec. 4.1",
+     "how": "FE, not measured"
+    },
+    "mass": {
+     "value": 367.1,
+     "unit": "g",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Table 4",
+     "how": "active parts"
+    },
+    "pole_pairs": {
+     "value": 16,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Table 4",
+     "how": "32 poles"
+    },
+    "R": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: not printed"
+    },
+    "L": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "winding_connection": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "inertia": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   },
+   "geometry": {
+    "slots": {
+     "value": 36,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Table 4",
+     "how": "table"
+    },
+    "poles": {
+     "value": 32,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Table 4",
+     "how": "table"
+    },
+    "stator_OD": {
+     "value": 94,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Table 4",
+     "how": "table"
+    },
+    "stator_ID": {
+     "value": 74.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Table 4",
+     "how": "table"
+    },
+    "air_gap": {
+     "value": 0.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Table 4",
+     "how": "at magnet crown"
+    },
+    "rotor_OD": {
+     "value": 73.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Table 4",
+     "how": "74.5 - 2 x 0.5"
+    },
+    "magnet_thickness": {
+     "value": 3,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Table 4",
+     "how": "at crown"
+    },
+    "pole_arc_fraction": {
+     "value": 0.91,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Table 4",
+     "how": "table; drawing reads 0.88"
+    },
+    "magnet_shape": {
+     "value": "bread-loaf, flat base, outer face with its own smaller radius (gap grows toward the edges)",
+     "unit": "-",
+     "kind": "measured from photo",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Figs. 2 and 5",
+     "how": "drawing"
+    },
+    "tooth_width": {
+     "value": 2.9,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Table 4",
+     "how": "table"
+    },
+    "slot_opening": {
+     "value": 2.0,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Table 4",
+     "how": "table"
+    },
+    "tooth_tip_height": {
+     "value": [
+      0.4,
+      1.2
+     ],
+     "unit": "mm (straight edge, to end of taper)",
+     "kind": "measured from photo",
+     "err": "+/-0.15",
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Fig. 5",
+     "how": "FE model drawing scaled by stator OD 94 mm (0.0593 mm/px); bore reads 74.4 against 74.5 printed. "
+    },
+    "stator_yoke": {
+     "value": 2.15,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.1",
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Fig. 5",
+     "how": "FE model drawing scaled by stator OD 94 mm (0.0593 mm/px); bore reads 74.4 against 74.5 printed. slot bottom R 44.85"
+    },
+    "rotor_back_iron": {
+     "value": 2.2,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.1",
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Fig. 5",
+     "how": "FE model drawing scaled by stator OD 94 mm (0.0593 mm/px); bore reads 74.4 against 74.5 printed. R 31.5 to 33.7"
+    },
+    "rotor_ID": {
+     "value": 63.0,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.2",
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Fig. 5",
+     "how": "FE model drawing scaled by stator OD 94 mm (0.0593 mm/px); bore reads 74.4 against 74.5 printed. "
+    },
+    "stack_length": {
+     "value": 18,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2079-9292/12/3/702 Table 4",
+     "how": "\"Axial length 18 mm\""
+    },
+    "magnet_grade": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "turns": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   }
+  },
+  "maxon EC frameless DT 85 M (740953)": {
+   "maker": "maxon",
+   "type": "in-runner, frameless (stator potted in a steel flange)",
+   "performance": {
+    "kt": {
+     "value": 0.134,
+     "unit": "Nm/A (maxon catalogue convention, block commutation)",
+     "kind": "published",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "\"12 Torque constant mNm/A 134\"; Kt x Kv = 1.00 so it is a DC-equivalent number, not per sinusoidal amplitude"
+    },
+    "kv": {
+     "value": 71.4,
+     "unit": "rpm/V",
+     "kind": "published",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "\"13 Speed constant\""
+    },
+    "R_line_line": {
+     "value": 0.16,
+     "unit": "ohm",
+     "kind": "published",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "\"10 Terminal resistance phase to phase\", catalogue values are nominal, winding at 25°C is not repeated on the page"
+    },
+    "L_line_line": {
+     "value": 0.367,
+     "unit": "mH",
+     "kind": "published",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "\"11 Terminal inductance phase to phase\"; frequency not stated"
+    },
+    "km_foc": {
+     "value": 0.353,
+     "unit": "Nm/sqrt(W)",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf Table 2-4, p. 2-10",
+     "how": "\"Motor constant [d]\" 353 mNm/sqrt(W), values refer to field-oriented control. My check: if 0.134 is the 6-step mean of a sine, line-line EMF peak is 0.1403 V s/rad, kt_amp 0.1215 Nm/A, kM = kt_amp/sqrt(1.5*0.08) = 0.351, pass"
+    },
+    "cont_torque_plastic_plate": {
+     "value": [
+      1.71,
+      11.4
+     ],
+     "unit": "Nm, A",
+     "kind": "published",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "\"5 Nominal torque\", \"6 Nominal current\". Manual p. 3-15: \"refer to the motor mounted to a plastic plate with limited heat dissipation capability and free convection\"; winding 155°C, ambient 25°C by maxon convention (my knowledge, not printed here). The page does not say what kind of ampere. My heat balance says rms line amperes: 130 K/(2.35+0.3) = 49 W against 1.5*11.4^2*0.16*1.51 (hot) = 47 W. Then 0.150 Nm/Arms against 0.172 cold, 13 % less, which fits hot magnets. The manual amperes (15.3 A for 1.80 Nm) fit amplitudes"
+    },
+    "cont_torque_heat_sink": {
+     "value": 2.106,
+     "unit": "Nm",
+     "kind": "published",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "\"Continuous torque with heat sink\", plot legend \"reduced thermal resistance Rth2 50%\"; manual Table 2-4 gives 2110"
+    },
+    "cont_torque_manual": {
+     "value": [
+      1.8,
+      15.3
+     ],
+     "unit": "Nm, A",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf Table 2-4, p. 2-10",
+     "how": "\"Nominal torque [c]\", \"Nominal current\" at 2680 rpm, field-oriented control"
+    },
+    "cont_torque_2026": {
+     "value": [
+      2.19,
+      14.3
+     ],
+     "unit": "Nm, A",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.maxongroup.com/medias/sys_master/root/9569224228894/Catalog-Page-EC-Frameless-DT-85-M-2026-EN.pdf",
+     "how": "2026 catalogue: nominal with Rth2 1.1 K/W, motor in a Ø93 mm aluminium housing on a 210 x 210 x 10 mm aluminium plate; 2.4 K/W with the flange. Read from a cached text copy, the site returned 403"
+    },
+    "peak_torque_70lin": {
+     "value": [
+      5.37,
+      57.4
+     ],
+     "unit": "Nm, A",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf Table 2-4, p. 2-10",
+     "how": "\"Peak torque 70% lin dev\": torque where linearity has dropped to 70 %"
+    },
+    "peak_torque_1s": {
+     "value": [
+      9.58,
+      180
+     ],
+     "unit": "Nm, A",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf Table 2-4, p. 2-10",
+     "how": "\"Peak torque 1s\", \"Peak current 1s\""
+    },
+    "Rth_winding_housing": {
+     "value": 0.3,
+     "unit": "K/W",
+     "kind": "published",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "item 18"
+    },
+    "Rth_housing_ambient": {
+     "value": 2.35,
+     "unit": "K/W",
+     "kind": "published",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "item 17, plastic plate"
+    },
+    "tau_winding": {
+     "value": 21,
+     "unit": "s",
+     "kind": "published",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "item 19"
+    },
+    "tau_motor": {
+     "value": 810,
+     "unit": "s",
+     "kind": "published",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "item 20"
+    },
+    "T_max": {
+     "value": 155,
+     "unit": "°C",
+     "kind": "published",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "item 22"
+    },
+    "rotor_inertia": {
+     "value": 650,
+     "unit": "g cm2",
+     "kind": "published",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "item 16"
+    },
+    "mass_total": {
+     "value": 741,
+     "unit": "g",
+     "kind": "published",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "with steel flange; 517 g \"without mounting flange\""
+    },
+    "rotor_mass": {
+     "value": 98,
+     "unit": "g",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf Table 2-4, p. 2-10",
+     "how": "\"Rotor 98\"; flange 215, cables 9, other 421"
+    },
+    "no_load_current": {
+     "value": 0.283,
+     "unit": "A at 3410 rpm, 48 V",
+     "kind": "published",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "item 3: 0.283 A x 48 V = 13.6 W total no-load loss; not split into iron, magnet and friction"
+    },
+    "max_speed": {
+     "value": 4000,
+     "unit": "rpm",
+     "kind": "published",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "item 23"
+    },
+    "pole_pairs": {
+     "value": 10,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "item 29"
+    },
+    "cogging": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "winding_connection": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "loss_constants": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: no-load current only"
+    }
+   },
+   "geometry": {
+    "slots": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: stator is potted; no count found"
+    },
+    "poles": {
+     "value": 20,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "10 pole pairs; 20 magnets also counted in the drawing"
+    },
+    "stator_OD": {
+     "value": 85,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf Table 2-4, p. 2-10",
+     "how": "\"Ø stator lamination 85\" (ring outside is Ø90)"
+    },
+    "stator_ID": {
+     "value": 57.4,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.3",
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "Bore line of the section at R = 28.71 mm. Read from the vector line work of the catalogue drawing, printed scale \"M 1:4\" (1 pt = 1.4111 mm). Scale check: hub seat R 25.45 = \"Ø50.9 f7\", ring R 45.0 = \"Ø90\", length 33.0 = \"33\"."
+    },
+    "rotor_OD": {
+     "value": 56.7,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.2",
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "Circle fit to the magnet crowns, R = 28.35 mm (91 points). Read from the vector line work of the catalogue drawing, printed scale \"M 1:4\" (1 pt = 1.4111 mm). Scale check: hub seat R 25.45 = \"Ø50.9 f7\", ring R 45.0 = \"Ø90\", length 33.0 = \"33\"."
+    },
+    "rotor_ID": {
+     "value": 47,
+     "unit": "mm",
+     "kind": "published",
+     "err": "+/-0.025",
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "\"Ø47 +/-0.025\""
+    },
+    "air_gap": {
+     "value": 0.37,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.15",
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "28.71 - 28.34 mm, small difference of two drawn lines; a potting film in the bore is not drawn. LOW TRUST. Read from the vector line work of the catalogue drawing, printed scale \"M 1:4\" (1 pt = 1.4111 mm). Scale check: hub seat R 25.45 = \"Ø50.9 f7\", ring R 45.0 = \"Ø90\", length 33.0 = \"33\"."
+    },
+    "magnet_thickness": {
+     "value": [
+      2.27,
+      2.0
+     ],
+     "unit": "mm (centre, edge)",
+     "kind": "measured from photo",
+     "err": "+/-0.1",
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "Flat base at 26.08 mm from the axis, crown at 28.35, corner at 28.08. Read from the vector line work of the catalogue drawing, printed scale \"M 1:4\" (1 pt = 1.4111 mm). Scale check: hub seat R 25.45 = \"Ø50.9 f7\", ring R 45.0 = \"Ø90\", length 33.0 = \"33\"."
+    },
+    "magnet_width": {
+     "value": 7.8,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.1",
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "corners at +/-3.89 mm. Read from the vector line work of the catalogue drawing, printed scale \"M 1:4\" (1 pt = 1.4111 mm). Scale check: hub seat R 25.45 = \"Ø50.9 f7\", ring R 45.0 = \"Ø90\", length 33.0 = \"33\"."
+    },
+    "pole_arc_fraction": {
+     "value": 0.88,
+     "unit": "-",
+     "kind": "measured from photo",
+     "err": "+/-0.02",
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "15.8 of 18 deg at R 28.35. Read from the vector line work of the catalogue drawing, printed scale \"M 1:4\" (1 pt = 1.4111 mm). Scale check: hub seat R 25.45 = \"Ø50.9 f7\", ring R 45.0 = \"Ø90\", length 33.0 = \"33\"."
+    },
+    "magnet_shape": {
+     "value": "bread-loaf: flat base, parallel sides, outer arc concentric with the rotor",
+     "unit": "-",
+     "kind": "measured from photo",
+     "err": null,
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "front view of the catalogue drawing"
+    },
+    "magnet_grade": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "rotor_back_iron": {
+     "value": 2.6,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.15",
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "26.08 - 23.50 mm at the magnet centre, a little more at the corners. Read from the vector line work of the catalogue drawing, printed scale \"M 1:4\" (1 pt = 1.4111 mm). Scale check: hub seat R 25.45 = \"Ø50.9 f7\", ring R 45.0 = \"Ø90\", length 33.0 = \"33\"."
+    },
+    "stack_length": {
+     "value": 11.7,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-1",
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "The section is hatched as one body. 11.7 mm is the length of the outer-ring step at R 42.5 (= lamination Ø85), read by me as the lamination seat. LOW TRUST. Read from the vector line work of the catalogue drawing, printed scale \"M 1:4\" (1 pt = 1.4111 mm). Scale check: hub seat R 25.45 = \"Ø50.9 f7\", ring R 45.0 = \"Ø90\", length 33.0 = \"33\"."
+    },
+    "magnet_length": {
+     "value": 14.0,
+     "unit": "mm",
+     "kind": "measured from photo",
+     "err": "+/-0.2",
+     "source": "https://ensatek.com.tr/image/urun/ecframelessdt/ECframelessDT85M.pdf (reseller copy of the maxon May 2025 catalogue page 347)",
+     "how": "section view. Read from the vector line work of the catalogue drawing, printed scale \"M 1:4\" (1 pt = 1.4111 mm). Scale check: hub seat R 25.45 = \"Ø50.9 f7\", ring R 45.0 = \"Ø90\", length 33.0 = \"33\"."
+    },
+    "rotor_length": {
+     "value": 22.6,
+     "unit": "mm",
+     "kind": "published",
+     "err": "0/-0.1",
+     "source": "https://www.maxongroup.com/medias/sys_master/root/9569224228894/Catalog-Page-EC-Frameless-DT-85-M-2026-EN.pdf",
+     "how": "\"22.6 0/-0.1\""
+    },
+    "tooth_width": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "slot_opening": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "tooth_tip_height": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "stator_yoke": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "turns": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   }
+  },
+  "T-Motor U12 II KV120": {
+   "maker": "T-Motor",
+   "type": "out-runner (housed drone motor)",
+   "performance": {
+    "kv": {
+     "value": 120,
+     "unit": "rpm/V",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 Table 5",
+     "how": "maker value"
+    },
+    "R_internal": {
+     "value": 0.022,
+     "unit": "ohm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 Table 5",
+     "how": "\"Internal resistance 22 mOhm\", maker value, terminals and temperature not stated"
+    },
+    "R_phase_sim": {
+     "value": 0.03615,
+     "unit": "ohm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 JMAG circuit table",
+     "how": "\"Phase resistance 0.03615\", simulation input"
+    },
+    "L_phase_sim": {
+     "value": 0.02205,
+     "unit": "mH",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 JMAG circuit table",
+     "how": "\"Phase inductance 2.205 x 10-5 H\", simulation input"
+    },
+    "torque": {
+     "value": 2.28,
+     "unit": "Nm at 24.2 A rms phase, 2735 rpm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 Table 13",
+     "how": "\"Experimental\" column, 12.5 A bus, 653 W, trapezoidal six-step drive; simulation 2.36 Nm at 24.96 A. Six-step current, so do not compare with a sinusoidal kt"
+    },
+    "idle_current": {
+     "value": 1.5,
+     "unit": "A",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 Table 5",
+     "how": "maker value"
+    },
+    "mass_total": {
+     "value": 778,
+     "unit": "g",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 Table 5",
+     "how": "complete motor"
+    },
+    "pole_pairs": {
+     "value": 21,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 Table 7",
+     "how": "42 poles"
+    },
+    "winding_connection": {
+     "value": "delta",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 Table 7",
+     "how": "\"Termination Delta\""
+    },
+    "cogging": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: simulated only, Fig. 11"
+    },
+    "rotor_inertia": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "thermal": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   },
+   "geometry": {
+    "slots": {
+     "value": 36,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 Table 7",
+     "how": "table"
+    },
+    "poles": {
+     "value": 42,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 Table 7",
+     "how": "table"
+    },
+    "housing_OD": {
+     "value": 106.8,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 Table 5",
+     "how": "outside of the motor, 47.6 mm long; not the back-iron diameter"
+    },
+    "magnet_thickness": {
+     "value": 1.5,
+     "unit": "mm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 text at Table 6",
+     "how": "\"1.5 mm width or 7.5 times the air gap length\"; written as a design rule, may be an assumption of the authors"
+    },
+    "air_gap": {
+     "value": 0.2,
+     "unit": "mm",
+     "kind": "assumed",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 text at Table 6",
+     "how": "1.5 / 7.5, follows from the sentence above; not a measurement. LOW TRUST"
+    },
+    "magnet_grade": {
+     "value": "N42UH, Br 1.3 T",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 Table 6",
+     "how": "authors say \"some assumptions were needed\""
+    },
+    "magnet_shape": {
+     "value": "arc, radial magnetisation",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 text at Table 6",
+     "how": "text"
+    },
+    "turns_per_coil": {
+     "value": 4,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 Table 7",
+     "how": "\"Slot conductor turns 4\""
+    },
+    "strands": {
+     "value": [
+      6,
+      "23 AWG"
+     ],
+     "unit": "count, gauge",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 Table 7",
+     "how": "\"Conductor threads 6\""
+    },
+    "slot_fill": {
+     "value": 33,
+     "unit": "%",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.mdpi.com/2571-5577/8/3/81 Table 7",
+     "how": "table"
+    },
+    "stator_OD": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "stator_ID": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "rotor_OD": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: back-iron diameter not printed"
+    },
+    "stack_length": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "tooth_width": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "slot_opening": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "tooth_tip_height": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "stator_yoke": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "rotor_back_iron": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "pole_arc_fraction": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   }
+  },
+  "Unitree Go2 / GO-M8010-6 joint motor": {
+   "maker": "Unitree (teardown by Simplexity)",
+   "type": "out-runner inside a geared joint",
+   "performance": {
+    "R_line_line": {
+     "value": 0.44,
+     "unit": "ohm",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.simplexitypd.com/blog/unitree-go2-motor-teardown/",
+     "how": "\"R_line ~= 440 mOhms\", measured; temperature not stated"
+    },
+    "L_line_line": {
+     "value": 0.165,
+     "unit": "mH",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.simplexitypd.com/blog/unitree-go2-motor-teardown/",
+     "how": "\"L_line ~= 165 uH\", measured"
+    },
+    "backemf": {
+     "value": 2.15,
+     "unit": "V line-line at 33.3 Hz electrical (9.96 rad/s)",
+     "kind": "published",
+     "err": "factor 2",
+     "source": "https://www.simplexitypd.com/blog/unitree-go2-motor-teardown/",
+     "how": "\"V_line of 2.15V\"; the text speaks of comparing against \"the peak-peak voltage values\". Unclear if 2.15 V is peak or peak-to-peak. If peak-to-peak: kt = 0.093 Nm per ampere of line amplitude, x 6.33 = 0.59 Nm/A at the output, near the Unitree value. If peak: twice that. LOW TRUST"
+    },
+    "kt_teardown": {
+     "value": 0.26,
+     "unit": "Nm/A (q-axis, power-invariant)",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.simplexitypd.com/blog/unitree-go2-motor-teardown/",
+     "how": "\"Kt_q = Ke_q ~= 0.26 N*m/A\"; about 2.6 times the maker value, see backemf"
+    },
+    "kt_maker_output": {
+     "value": 0.639,
+     "unit": "Nm/A at the gearbox output (6.33:1)",
+     "kind": "published",
+     "err": null,
+     "source": "https://actuators.gdsa.eu/go-m8010-6/01-motor/",
+     "how": "maker value quoted there; 0.101 at the motor; current convention not stated"
+    },
+    "pole_pairs": {
+     "value": 21,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.simplexitypd.com/blog/unitree-go2-motor-teardown/",
+     "how": "42 magnets counted"
+    },
+    "winding_connection": {
+     "value": "delta",
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.simplexitypd.com/blog/unitree-go2-motor-teardown/",
+     "how": "thermal image, 2 of 6 coils hot"
+    },
+    "cogging": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "rotor_inertia": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "thermal": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "cont_torque": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   },
+   "geometry": {
+    "slots": {
+     "value": 36,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.simplexitypd.com/blog/unitree-go2-motor-teardown/",
+     "how": "counted"
+    },
+    "poles": {
+     "value": 42,
+     "unit": "-",
+     "kind": "published",
+     "err": null,
+     "source": "https://www.simplexitypd.com/blog/unitree-go2-motor-teardown/",
+     "how": "counted"
+    },
+    "stator_OD": {
+     "value": 81,
+     "unit": "mm",
+     "kind": "assumed",
+     "err": null,
+     "source": "https://actuators.gdsa.eu/go-m8010-6/01-motor/",
+     "how": "\"catalogue values for this motor class, not measured on a Unitree part\""
+    },
+    "stator_ID": {
+     "value": 58.5,
+     "unit": "mm",
+     "kind": "assumed",
+     "err": null,
+     "source": "https://actuators.gdsa.eu/go-m8010-6/01-motor/",
+     "how": "same"
+    },
+    "air_gap": {
+     "value": 0.5,
+     "unit": "mm",
+     "kind": "assumed",
+     "err": null,
+     "source": "https://actuators.gdsa.eu/go-m8010-6/01-motor/",
+     "how": "\"taken from an open-source build on the same stator\"; \"has not been measured by anyone\""
+    },
+    "magnet_thickness": {
+     "value": 3,
+     "unit": "mm",
+     "kind": "assumed",
+     "err": null,
+     "source": "https://actuators.gdsa.eu/go-m8010-6/01-motor/",
+     "how": "5 x 3 x 12 mm magnets, same open-source build; which side is radial is my reading"
+    },
+    "magnet_length": {
+     "value": 12,
+     "unit": "mm",
+     "kind": "assumed",
+     "err": null,
+     "source": "https://actuators.gdsa.eu/go-m8010-6/01-motor/",
+     "how": "same"
+    },
+    "magnet_grade": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "pole_arc_fraction": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "rotor_OD": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "stack_length": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file: source says no one gives it"
+    },
+    "tooth_width": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "slot_opening": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "tooth_tip_height": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "stator_yoke": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "rotor_back_iron": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    },
+    "turns": {
+     "value": null,
+     "unit": null,
+     "kind": "assumed",
+     "err": null,
+     "source": null,
+     "how": "not on file"
+    }
+   }
+  }
+ },
+ "notes": [
+  "Written 2026-12-24. TQ motors are left out on purpose. Every \"measured from photo\" value on Kollmorgen comes from vector line work, not from pixels.",
+  "kind follows the three allowed words. Radii and widths read from maker STEP/DXF/FEMM files are marked \"published\"; the how field says so.",
+  "CubeMars Kt is a DC-equivalent number: Km_sheet = Kt/sqrt(R_ll). For a sinusoidal comparison use kt_amp = 1.5*Ke_ll_peak/sqrt(3) with Ke from Kv (9.549/Kv V s/rad) and kM = kt_amp/sqrt(1.5*R_phase), R_phase(star equivalent) = R_ll/2.",
+  "CubeMars Ke does not equal 1000/Kv on RI50 (11.41 vs 10.0) and GL80 (35.27 vs 33.3). Kv probably comes from no-load speed. That is a 6 to 14 % spread in the target itself.",
+  "kM must be compared in one convention. Kollmorgen: Kt_rms/sqrt(1.5*R_ll). maxon: FOC, equals kt_amp/sqrt(1.5*R_phase). CubeMars: Kt_dc/sqrt(R_ll). Papers with q-axis kt and no 1.5: divide by sqrt(1.5).",
+  "IEEJ GL80 EMF, torque and cogging are FE results, the only bench-type numbers for GL80 are on the maker sheet. No motor here has a trustworthy measured cogging torque except the MIT one, whose geometry is not on file.",
+  "Not used: Unitree G1 knee teardown (18s16p in-runner, calipers: rotor 50.6, bore 51.8, gap 0.6, magnet 2 mm, stack 22 mm) has geometry but no electrical data. https://docs.google.com/document/d/1L9zMe33qvhEtbRhAXO8OAPDpGdojM8aTmtsegJugkdE",
+  "Kollmorgen, maxon and MIT pages were read from archive, reseller or cached copies because the live sites returned 403.",
+  "Best sets for a blind FE test (geometry complete or one item missing): GL80, N5065, Drone Model B, Exo 36s40p, Quadruped 36s32p, RI100 (yoke missing)."
+ ]
+}

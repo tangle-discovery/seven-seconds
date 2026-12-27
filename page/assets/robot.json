@@ -1,0 +1,422 @@
+{
+ "what": "joint table of page/assets/robot.glb",
+ "made_by": "cad/robot/build_robot.py",
+ "units": "metres, radians",
+ "frame": "y up, faces +z, robot's left is +x, floor at y = 0, zero pose stands straight with knees at zero",
+ "height_m": 1.45,
+ "mass_kg": 45,
+ "lengths_m": {
+  "thigh": 0.35,
+  "shank": 0.35,
+  "hip_width": 0.2,
+  "ankle_height": 0.07,
+  "upper_arm": 0.215,
+  "forearm": 0.205,
+  "foot_heel_behind_ankle": 0.065,
+  "foot_toe_ahead_of_ankle": 0.145,
+  "foot_width": 0.085
+ },
+ "joints": {
+  "waist": {
+   "parent": "pelvis",
+   "child": "torso",
+   "position_m": [
+    0,
+    0.86,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "positive": "lean forward",
+   "rotation_x": "angle",
+   "limits_rad": [
+    -0.262,
+    0.785
+   ]
+  },
+  "neck": {
+   "parent": "torso",
+   "child": "head",
+   "position_m": [
+    0,
+    1.235,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "positive": "look down",
+   "rotation_x": "angle",
+   "limits_rad": [
+    -0.698,
+    0.611
+   ]
+  },
+  "hip_l": {
+   "parent": "pelvis",
+   "child": "thigh_l",
+   "position_m": [
+    0.1,
+    0.77,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "positive": "thigh swings forward",
+   "rotation_x": "-angle",
+   "limits_rad": [
+    -0.611,
+    1.92
+   ]
+  },
+  "knee_l": {
+   "parent": "thigh_l",
+   "child": "shank_l",
+   "position_m": [
+    0.1,
+    0.42,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "positive": "heel goes back towards the seat",
+   "rotation_x": "angle",
+   "limits_rad": [
+    0.0,
+    2.182
+   ]
+  },
+  "ankle_l": {
+   "parent": "shank_l",
+   "child": "foot_l",
+   "position_m": [
+    0.1,
+    0.07,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "positive": "toes up",
+   "rotation_x": "-angle",
+   "limits_rad": [
+    -0.698,
+    0.559
+   ]
+  },
+  "shoulder_l": {
+   "parent": "torso",
+   "child": "upper_arm_l",
+   "position_m": [
+    0.185,
+    1.175,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "positive": "arm swings forward",
+   "rotation_x": "-angle",
+   "limits_rad": [
+    -1.047,
+    2.967
+   ]
+  },
+  "elbow_l": {
+   "parent": "upper_arm_l",
+   "child": "forearm_l",
+   "position_m": [
+    0.191,
+    0.96,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "positive": "hand comes up",
+   "rotation_x": "-angle",
+   "limits_rad": [
+    0.0,
+    2.094
+   ]
+  },
+  "wrist_l": {
+   "parent": "forearm_l",
+   "child": "hand_l",
+   "position_m": [
+    0.2,
+    0.755,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "positive": "hand comes up",
+   "rotation_x": "-angle",
+   "limits_rad": [
+    -0.698,
+    0.698
+   ]
+  },
+  "hip_r": {
+   "parent": "pelvis",
+   "child": "thigh_r",
+   "position_m": [
+    -0.1,
+    0.77,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "positive": "thigh swings forward",
+   "rotation_x": "-angle",
+   "limits_rad": [
+    -0.611,
+    1.92
+   ]
+  },
+  "knee_r": {
+   "parent": "thigh_r",
+   "child": "shank_r",
+   "position_m": [
+    -0.1,
+    0.42,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "positive": "heel goes back towards the seat",
+   "rotation_x": "angle",
+   "limits_rad": [
+    0.0,
+    2.182
+   ]
+  },
+  "ankle_r": {
+   "parent": "shank_r",
+   "child": "foot_r",
+   "position_m": [
+    -0.1,
+    0.07,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "positive": "toes up",
+   "rotation_x": "-angle",
+   "limits_rad": [
+    -0.698,
+    0.559
+   ]
+  },
+  "shoulder_r": {
+   "parent": "torso",
+   "child": "upper_arm_r",
+   "position_m": [
+    -0.185,
+    1.175,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "positive": "arm swings forward",
+   "rotation_x": "-angle",
+   "limits_rad": [
+    -1.047,
+    2.967
+   ]
+  },
+  "elbow_r": {
+   "parent": "upper_arm_r",
+   "child": "forearm_r",
+   "position_m": [
+    -0.191,
+    0.96,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "positive": "hand comes up",
+   "rotation_x": "-angle",
+   "limits_rad": [
+    0.0,
+    2.094
+   ]
+  },
+  "wrist_r": {
+   "parent": "forearm_r",
+   "child": "hand_r",
+   "position_m": [
+    -0.2,
+    0.755,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "positive": "hand comes up",
+   "rotation_x": "-angle",
+   "limits_rad": [
+    -0.698,
+    0.698
+   ]
+  }
+ },
+ "how_to_pose": "nodes are nested like the joints: set node.rotation.x of the child link to the signed angle in rotation_x. Limits are the shell clearances checked by cad/robot/pose_test.py, not a control range.",
+ "foot_offset_mm": {
+  "value": 9.9,
+  "unit": "mm",
+  "kind": "computed",
+  "what": "sideways distance from the mid plane of the knee's output bearing (inboard) to the centre line of the foot's sole, measured on the exported meshes",
+  "source": "cad/robot/build_robot.py from cad/out/layout.json"
+ },
+ "knee_unit": {
+  "what": "knee_unit_l and knee_unit_r are the outside of our actuator, fixed to the thigh, output flange inboard, rear cover outboard. Hide them to show the full knee.glb in their place.",
+  "real_knee": {
+   "rule": "child of thigh_l: knee.glb lands exactly on knee_unit_l with this position and rotation, its x axis forward, its y axis up, plugs down, cut open forwards; for the right leg put it under a group with scale.x = -1",
+   "position_m": [
+    0.04414,
+    -0.35,
+    0
+   ],
+   "quaternion_xyzw": [
+    0,
+    -0.70710678,
+    0,
+    0.70710678
+   ]
+  },
+  "output_face_x_m": -0.0149,
+  "rear_face_x_m": 0.04414
+ },
+ "socket": {
+  "what": "the empty place for the motor, on thigh_l and mirrored on thigh_r. The motor travels along the thigh's x axis from outboard, output flange first; 0 = landed, in the pose of knee_unit.real_knee.",
+  "kind": "computed",
+  "source": "cad/robot/parts.py from cad/out/layout.json and design/knee.json",
+  "travel_axis": [
+   1,
+   0,
+   0
+  ],
+  "mm_left_when": {
+   "output_flange_passes_the_mouth": 24.0,
+   "gear_housing_enters_the_bore": 18.6,
+   "barrel_enters_the_rim": 5.4,
+   "landed": 0
+  },
+  "bore_radius_mm": 35.6,
+  "rim_radius_mm": 40.3,
+  "screws": {
+   "count": 8,
+   "size": "M2.5",
+   "circle_radius_mm": 37.55,
+   "degrees_up_from_ahead": [
+    45.0,
+    75.0,
+    135.0,
+    165.0,
+    225.0,
+    255.0,
+    315.0,
+    345.0
+   ]
+  },
+  "dowels_deg": [
+   15.0,
+   105.0,
+   195.0,
+   285.0
+  ],
+  "hub_screws": {
+   "count": 6,
+   "size": "M4",
+   "circle_radius_mm": 20.7
+  },
+  "cut_wedge_deg_up_from_ahead": [
+   -67.5,
+   37.5
+  ],
+  "show": {
+   "empty": [
+    "socket",
+    "socket_cut",
+    "hub",
+    "lead_free"
+   ],
+   "seated": [
+    "socket",
+    "socket_cut",
+    "hub",
+    "lead_in",
+    "seat_screws",
+    "hub_screws"
+   ],
+   "seated_and_open": "as seated, without socket_cut",
+   "glow": "glow and glow_cut, only while a motor is seated; glow_cut goes with socket_cut; COLOR_0 is its brightness from 0 to 1"
+  }
+ },
+ "rods": {
+  "what": "ankle push rods rod_a_*, rod_b_* are children of the shank; they stay parallel to themselves",
+  "rule": "with R the rotation about x of the foot node, node.position = rest + (R * v - v), v = (0, 0, -0.034) m",
+  "v_m": [
+   0,
+   0,
+   -0.034
+  ]
+ },
+ "lean_here": {
+  "what": "tops of the shoulder saddles, in the torso frame",
+  "l": [
+   0.185,
+   0.392,
+   0
+  ],
+  "r": [
+   -0.185,
+   0.392,
+   0
+  ]
+ },
+ "shadow": "nodes named *_shadow are coarse copies that only cast shadows: draw them with colorWrite off, or skip the others in the shadow pass",
+ "file": {
+  "triangles": 60020,
+  "shadow_triangles": 2783,
+  "bytes": 987716
+ }
+}

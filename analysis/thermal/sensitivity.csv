@@ -1,0 +1,16 @@
+input,walk_C_worst,hold_s_worst,continuous_Nm_worst,walk_C_best,hold_s_best,continuous_Nm_best
+as designed,41.0,4.65,38.5,41.0,4.65,38.5
+"resin between the wires (0.2 to 0.7 W/m/K)",42.0,4.26,38.0,40.4,5.33,38.7
+"gap beside the slot liner (0.10 to 0 mm)",41.1,4.63,38.4,40.9,4.67,38.5
+"bond line stator to housing (0.08 to 0.01 mm)",41.5,4.61,38.2,40.8,4.66,38.6
+"end turns: in air, or potted at 1 W/m/K",41.0,4.65,38.5,40.3,4.77,38.9
+"heat out of the gears (half to double)",41.1,4.64,38.5,41.0,4.65,38.5
+"thigh link: a plastic or covered one takes nothing, a big one double",56.6,3.55,26.0,37.7,4.91,44.3
+"bolted joint to the thigh (a quarter to double)",43.1,4.49,36.2,40.6,4.68,39.0
+"knee inside a shell: still air, bare metal inside",57.4,3.5,32.2,39.6,4.76,38.9
+"motor constant, 10 % off",43.4,3.5,34.6,39.3,6.04,42.3
+"iron loss, double to half",43.1,4.49,38.5,40.0,4.73,38.5
+"gear loss, 1.5 times to 0.7",42.6,4.53,38.5,40.1,4.72,38.5
+"walking torque read from the G1 figure, 20 % off",45.7,4.32,38.5,37.3,4.92,38.5
+"copper heat capacity, 10 % less fill to 10 % more",41.1,4.11,38.6,40.9,5.21,38.4
+all together,173.1,0.0,17.6,30.8,10.44,51.6

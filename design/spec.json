@@ -1,0 +1,18 @@
+{
+  "peak_torque_Nm": 140,
+  "od_mm": 80,
+  "length_mm": 70,
+  "bus_V": 48,
+  "speed_at_peak_rad_s": 8,
+  "speed_no_load_rad_s": 20,
+  "robot_mass_kg": 45,
+  "robot_height_m": 1.45,
+  "ambient_C": 25,
+  "magnet_C": 80,
+  "copper_limit_C": 140,
+  "peak_hold_s_min": 2.0,
+  "life_h": 2000,
+  "bore_wire_mm": 5,
+  "foot_offset_mm": 15,
+  "_kind": "assumed: the main dials. Peak torque and envelope were the task; robot, speeds, temperatures and life are our own choices"
+}

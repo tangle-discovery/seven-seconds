@@ -1,0 +1,112 @@
+{
+ "group": "CubeMars",
+ "results": {
+  "kM": {
+   "predicted": 0.12673814558852148,
+   "low": 0.11432855482122704,
+   "high": 0.1360357393452247,
+   "target": 0.10210549404852619,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "kT": {
+   "predicted": 0.10784574857131338,
+   "low": 0.09134229693460005,
+   "high": 0.11139940033698997,
+   "target": 0.105,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "R_LL": {
+   "predicted": 0.9651653862995961,
+   "low": 0.7473662388874657,
+   "high": 1.133590844790394,
+   "target": 1.41,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "L_LL": {
+   "predicted": 0.0013170299356843915,
+   "low": 0.000990640534569841,
+   "high": 0.0012968191588324327,
+   "target": 0.0015,
+   "target_kind": "published",
+   "spent": false
+  },
+  "T_at_Ipk": {
+   "predicted": 1.5932850803363001,
+   "low": 1.4103865646673053,
+   "high": 1.7229999299171674,
+   "target": 1.67,
+   "target_kind": "published",
+   "spent": false
+  },
+  "J_kgcm2": {
+   "predicted": 0.05630861502735471,
+   "low": 0.054094849908200834,
+   "high": 0.0580794179596141,
+   "target": 0.0901,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "mass_g": {
+   "predicted": 204.21963863653986,
+   "low": 193.11884847353915,
+   "high": 212.49942883952602,
+   "target": 193,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "cogging_pp": {
+   "predicted": 0.001132066020976111,
+   "low": 0.0,
+   "high": 0.012140221372942964,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "sat_ratio": {
+   "predicted": 0.8644888105773713,
+   "low": 0.8397079743639868,
+   "high": 0.917209232894023,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "turns_eff": {
+   "predicted": 36.0,
+   "low": 33.23867376931568,
+   "high": 35.970703748894756,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "B_tooth": {
+   "predicted": 1.2873404924011544,
+   "low": 1.1276375016134161,
+   "high": 1.3548926763984952,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "copper_g": {
+   "predicted": 54.87727621112212,
+   "low": 41.69653847597214,
+   "high": 67.84545111598253,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "magnet_g": {
+   "predicted": 19.76931502940336,
+   "low": 15.795346113667332,
+   "high": 22.192486071273006,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  }
+ },
+ "note": "bench values of arXiv 2202.12365; sheet inertia 22.8 g cm2 disagrees with their 90 and with any solid ring, taken as a misprint. Peak current printed as DC; converted at 2/sqrt3",
+ "thermal_error": null,
+ "seconds": 42.3
+}

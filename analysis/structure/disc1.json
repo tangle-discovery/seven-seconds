@@ -1,0 +1,52 @@
+{
+ "_about": "Ring 1, its 7075 cup and the flat disc that carries them: does that cup hold the ring round, and what does the disc see? NGSolve, solid of revolution from cad/layout.py, teeth left off, bond taken as stiff.\nThree planets push at 140 N\u00b7m: outward and round, over the planet's face. Held at the disc's rim between ring 2 and the housing. For comparison the same steel ring with nothing round it.\npython analysis/structure/disc1.py       writes disc1.json",
+ "torque_out_Nm": 140,
+ "rows": [
+  {
+   "case": "in its cup, coarse",
+   "out_of_round_um": 8.421935550050923,
+   "at_the_disc_end_um": 2.5335987765103165,
+   "hoop_swing_at_root_circle_MPa": 129.6551292033779,
+   "dof": 59952,
+   "h": 1.8,
+   "order": 2,
+   "cup_and_disc_peak_MPa": 25.146908831297694,
+   "peak_at_r_z": [
+    24.1,
+    33.7
+   ],
+   "twist_urad": 73.81153251898344
+  },
+  {
+   "case": "in its cup, fine",
+   "out_of_round_um": 8.474594350355883,
+   "at_the_disc_end_um": 2.532375948769256,
+   "hoop_swing_at_root_circle_MPa": 130.34962154345274,
+   "dof": 144099,
+   "h": 1.1,
+   "order": 2,
+   "cup_and_disc_peak_MPa": 24.143616145460516,
+   "peak_at_r_z": [
+    25.0,
+    33.7
+   ],
+   "twist_urad": 73.8906461297995
+  },
+  {
+   "case": "bare ring",
+   "out_of_round_um": 221.88028464924636,
+   "at_the_disc_end_um": 221.88028464924636,
+   "hoop_swing_at_root_circle_MPa": 626.3223502433002,
+   "dof": 30648,
+   "h": 1.1,
+   "order": 2
+  }
+ ],
+ "ring1_root_swing_MPa": 807.028764833515,
+ "ring1_factor_at_140_judged_like_ring2": 1.8527992163713862,
+ "notch_assumed": 1.6,
+ "yield_assumed_MPa": 460.0,
+ "factor_at_140": 19.052655460913183,
+ "factor_at_210": 12.701770307275455,
+ "kind": "computed, one code, two meshes"
+}

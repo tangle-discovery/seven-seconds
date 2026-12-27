@@ -1,0 +1,16 @@
+quantity,designs,mean_error,rms_error,worst_low,worst_high,unit,disagree_on_forever
+hottest copper walking,60,1.05,1.57,0.33,8.39,K,0
+magnets walking,60,0.99,1.22,0.32,3.07,K,0
+continuous torque, copper limit, still air,60,2.4,2.7,0.0,5.0,%,0
+search: copper hold at 140 N·m, dead still,58,-3.2,5.2,-27.5,1.2,%,0
+search: copper hold at 140 N·m, rocking,58,-3.0,4.9,-26.8,0.9,%,0
+search: switches at 140 N·m, dead still,60,-1.7,8.7,-36.9,6.6,%,0
+page model: copper hold at 140 N·m, dead still,53,14.4,63.1,-27.5,369.7,%,5
+page model: copper hold at 100 N·m, dead still,42,0.9,24.1,-28.7,115.7,%,6
+page model: copper hold at 70 N·m, dead still,32,-1.8,25.0,-35.8,96.7,%,0
+page model: copper hold at 50 N·m, dead still,14,-14.5,21.6,-42.9,14.9,%,3
+page model: copper hold at 140 N·m, rocking,52,12.2,47.2,-26.8,227.1,%,6
+page model: copper hold at 100 N·m, rocking,42,9.8,53.3,-28.8,280.3,%,5
+page model: copper hold at 70 N·m, rocking,31,6.1,37.0,-33.5,145.7,%,1
+page model: copper hold at 50 N·m, rocking,13,-10.9,19.6,-40.2,31.4,%,3
+machines drawn 160; left out because they walk above 120 C or hold the peak for under 1 s: 100,,,,,,,

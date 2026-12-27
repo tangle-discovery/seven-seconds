@@ -1,0 +1,64 @@
+{
+ "steady": {
+  "flat slab": {
+   "mean_over_peak": 0.667,
+   "burke_over_true": 1.333
+  },
+  "round bundle": {
+   "mean_over_peak": 0.5,
+   "burke_over_true": 1.0
+  },
+  "square bundle": {
+   "mean_over_peak": 0.477,
+   "burke_over_true": 0.954
+  }
+ },
+ "slot_time_constant_s": 10.89,
+ "half_thickness_mm": 1.65,
+ "burst_from_cold_surface_held": [
+  {
+   "t_s": 0.5,
+   "mean_K": 12.6,
+   "hottest_K": 15.03,
+   "burke_K": 25.2,
+   "burke_over_true": 1.677
+  },
+  {
+   "t_s": 1,
+   "mean_K": 23.19,
+   "hottest_K": 29.81,
+   "burke_K": 46.38,
+   "burke_over_true": 1.556
+  },
+  {
+   "t_s": 2,
+   "mean_K": 40.67,
+   "hottest_K": 56.34,
+   "burke_K": 81.34,
+   "burke_over_true": 1.444
+  },
+  {
+   "t_s": 4,
+   "mean_K": 65.53,
+   "hottest_K": 95.26,
+   "burke_K": 131.06,
+   "burke_over_true": 1.376
+  },
+  {
+   "t_s": 8,
+   "mean_K": 91.37,
+   "hottest_K": 135.85,
+   "burke_K": 182.74,
+   "burke_over_true": 1.345
+  },
+  {
+   "t_s": 16,
+   "mean_K": 106.02,
+   "hottest_K": 158.88,
+   "burke_K": 212.05,
+   "burke_over_true": 1.335
+  }
+ ],
+ "reading": "In steady running the rule is exact for a round bundle, 5 percent low for a square one and 33 percent high for a flat one. Early in a burst it reads about half as much again as the truth, because everything in the slot heats together. Use it for walking, not for the peak.",
+ "kind": "computed; conductivity and heat capacity of the winding assumed"
+}

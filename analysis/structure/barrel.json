@@ -1,0 +1,48 @@
+{
+ "_about": "The motor housing's thin wall (6082-T6), shrunk over the stator, where the groove for the torque gauges' flex leaves the least metal. Flat section, 60 degrees either side of the groove, plane stress, NGSolve.\nThe stator is taken as stiff and slippery: it holds the bore out by half the interference wherever they touch, so the figures are on the high side. The groove's bottom is free.\nInterference: H7 bore on s6 stator (cad/assembly.py), cold adds what aluminium shrinks more than steel. python analysis/structure/barrel.py      writes barrel.json",
+ "wall_mm": 1.375,
+ "wall_under_groove_mm": 0.925,
+ "groove_wide_mm": 3.4635,
+ "yield_assumed_MPa": 250.0,
+ "rows": [
+  {
+   "plain_hoop_MPa": 26.13947904095097,
+   "groove_bottom_MPa": 37.64917645048287,
+   "outside_over_groove_MPa": 39.08408277976467,
+   "mean_through_wall_MPa": 38.63346085228625,
+   "corner_sharp_max_MPa": 71.82010107810231,
+   "dof": 28578,
+   "case": "loosest, 20 C",
+   "interference_um": 27.1,
+   "factor_wall": 6.39646583005997
+  },
+  {
+   "plain_hoop_MPa": 76.14044027173003,
+   "groove_bottom_MPa": 109.66648823789737,
+   "outside_over_groove_MPa": 113.84615836399675,
+   "mean_through_wall_MPa": 112.5335632698033,
+   "corner_sharp_max_MPa": 209.20134283638566,
+   "dof": 28578,
+   "case": "tightest, 20 C",
+   "interference_um": 78.9,
+   "factor_wall": 2.1959458588025678
+  },
+  {
+   "plain_hoop_MPa": 102.74143924825897,
+   "groove_bottom_MPa": 147.98040040992186,
+   "outside_over_groove_MPa": 153.62031164242796,
+   "mean_through_wall_MPa": 151.84913841771646,
+   "corner_sharp_max_MPa": 282.2895031714181,
+   "dof": 28578,
+   "case": "tightest, -10 C",
+   "interference_um": 106.5,
+   "factor_wall": 1.627388965216454
+  }
+ ],
+ "hand_no_groove_MPa": [
+  24.55663430420712,
+  71.49514563106796,
+  96.50485436893204
+ ],
+ "kind": "computed, stator stiff"
+}

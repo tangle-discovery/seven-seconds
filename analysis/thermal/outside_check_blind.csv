@@ -1,0 +1,23 @@
+quantity,unit,published,ours_best_build,ours_nominal,ours_worst_build,nominal_error,published_in_our_range,source,note
+TBM2G-08508 winding to air on its plate,K/W,1.93,1.893,2.406,3.139,+25%,inside,Kollmorgen SG_00396,"range: slot resin 0.7 to 0.2, plate emissivity 0.8 to 0.1 (finish not stated)"
+"TBM2G-08508 stall torque for ever, winding 155 C, with ITS motor constant",N·m,1.21,1.233,1.091,0.955,-10%,inside,Kollmorgen SG_00396,
+TBM2G-08513 winding to air on its plate,K/W,1.8,1.576,2.04,2.704,+13%,inside,Kollmorgen SG_00396,"range: slot resin 0.7 to 0.2, plate emissivity 0.8 to 0.1 (finish not stated)"
+"TBM2G-08513 stall torque for ever, winding 155 C, with ITS motor constant",N·m,1.65,1.782,1.564,1.358,-5%,inside,Kollmorgen SG_00396,
+TBM2G-08526 winding to air on its plate,K/W,1.67,1.249,1.658,2.246,-1%,inside,Kollmorgen SG_00396,"range: slot resin 0.7 to 0.2, plate emissivity 0.8 to 0.1 (finish not stated)"
+"TBM2G-08526 stall torque for ever, winding 155 C, with ITS motor constant",N·m,2.69,3.045,2.641,2.27,-2%,inside,Kollmorgen SG_00396,
+DT 85 M winding to housing,K/W,0.3,0.583,0.713,0.91,+138%,OUTSIDE,maxon catalogue,slot count assumed
+DT 85 M winding time constant,s,21.0,24.103,29.464,37.61,+40%,OUTSIDE,maxon catalogue,ours = R x copper only
+DT 85 M whole-motor heat capacity,J/K,344.6808510638298,311.22,333.45,348.27,-3%,inside,maxon: 810 s over 2.35 K/W,"ours = 741 g times the specific heat of steel, copper, magnet mix"
+T-motor U8 winding to its base,K/W,0.5,0.754,0.895,1.085,+79%,OUTSIDE,"Lee 2019 table I, measured",cross-section borrowed from a sister motor
+T-motor U8 winding time constant,s,12.9,16.589,19.694,23.886,+53%,OUTSIDE,"Lee 2019 table I, measured",
+Mini Cheetah winding heat capacity,J/K,32.0,18.991,22.342,25.693,-30%,OUTSIDE,Katz 2018,his thermal mass may hold some iron
+Urs RI50 winding to housing,K/W,0.828,0.764,0.951,1.239,+15%,inside,"Urs 2022 table 3, measured with fan",1.09 without the fan
+Urs RI50 winding heat capacity,J/K,15.9,23.535,20.466,17.396,+29%,OUTSIDE,"Urs 2022 table 3, measured",18.4 without the fan
+Urs hold at 19.1 N·m from cold to 100 C,s,2.0,2.885,2.834,2.81,+42%,OUTSIDE,Urs 2022 table 2,their fan-cooled case to air (1.44 K/W) given; winding side ours
+Urs hold at 7.5 N·m from cold to 100 C,s,20.0,39.574,27.407,22.337,+37%,OUTSIDE,Urs 2022 table 2,their fan-cooled case to air (1.44 K/W) given; winding side ours
+Urs continuous torque,N·m,4.4,4.136,3.913,3.629,-11%,OUTSIDE,Urs 2022 table 2,
+RAIPAL case to air,K/W,1.33,1.66,1.654,1.643,+24%,OUTSIDE,"RAIPAL 2026 table IV, measured, middle of 1.09 to 1.58","ours has our thigh link on it, theirs an arm"
+RAIPAL whole heat capacity,J/K,742.0,1068.029,1068.029,1068.029,+44%,OUTSIDE,"RAIPAL 2026 table IV, measured, middle of 672 to 965",
+RAIPAL continuous torque,N·m,52.0,50.534,49.031,47.012,-6%,OUTSIDE,"RAIPAL 2026 table IV, middle of 47.1 to 64.5",
+RAIPAL hold at 180 N·m from 20 C to 80 C copper,s,26.0,37.475,28.777,24.853,+11%,inside,RAIPAL 2026 table II,motor section guessed; which spot reached 80 C is not stated
+RAIPAL hold at 56 N·m from 20 C to 80 C copper,s,1800.0,3446.077,2938.687,2386.473,+63%,OUTSIDE,RAIPAL 2026 table II,motor section guessed; which spot reached 80 C is not stated

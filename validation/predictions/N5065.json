@@ -1,0 +1,96 @@
+{
+ "group": "ODrive",
+ "results": {
+  "kM": {
+   "predicted": 0.18659881167995251,
+   "low": 0.18004114052623166,
+   "high": 0.19257297121077355,
+   "target": 0.12403473458920845,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "kT": {
+   "predicted": 0.03534190392177327,
+   "low": 0.03440110710026411,
+   "high": 0.036448543800790434,
+   "target": 0.03,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "R_LL": {
+   "predicted": 0.04778901006341569,
+   "low": 0.04447355032846473,
+   "high": 0.051964548450913244,
+   "target": 0.078,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "L_LL": {
+   "predicted": 7.474073665583375e-05,
+   "low": 6.338301469263655e-05,
+   "high": 7.741011520807028e-05,
+   "target": 4.04e-05,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "J_kgcm2": {
+   "predicted": 0.5181666295952922,
+   "low": 0.5101313481700774,
+   "high": 0.529398832758406,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "mass_g": {
+   "predicted": 314.26002457001084,
+   "low": 304.00853298693175,
+   "high": 322.1424606638878,
+   "target": 411,
+   "target_kind": "published",
+   "spent": false
+  },
+  "cogging_pp": {
+   "predicted": 0.008749309921313416,
+   "low": 0.012325850875058428,
+   "high": 0.03287023458475766,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "turns_eff": {
+   "predicted": 10,
+   "low": 10.0,
+   "high": 10.0,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "B_tooth": {
+   "predicted": 1.4389104813117768,
+   "low": 1.4261645775864764,
+   "high": 1.4779544772066218,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "copper_g": {
+   "predicted": 58.96396790856332,
+   "low": 54.560184720574895,
+   "high": 62.14177193841111,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "magnet_g": {
+   "predicted": 55.928816821608095,
+   "low": 54.86969920613669,
+   "high": 56.64136494295405,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  }
+ },
+ "note": "delta winding: star-equivalent kT = winding value / sqrt3. kT by string and balance; from Kv 259 it is 0.0319. Mass is the whole housed motor",
+ "thermal_error": null,
+ "seconds": 18.2
+}

@@ -1,0 +1,735 @@
+{
+ "total_g": 751.7,
+ "length_mm": 59.04,
+ "length_motor_mm": 59.04,
+ "length_gear_mm": 57.5,
+ "length_motor_set_by": "cover and plug, board, bulkhead, end turns, stack, end turns, ring-1 disc, ring-2 lugs, torque sleeve, stage two, carrier plate, crossed roller, flange",
+ "length_gear_set_by": "cover and plug, board, encoder ring, rotor bearing, spring, rotor bearing, rotor web, grease shield, carrier 1, stage one, ring-1 disc, ring-2 lugs, torque sleeve, stage two, carrier plate, crossed roller, flange",
+ "od_mm": 80.0,
+ "torque_per_kg_at_spec": 186.3,
+ "groups": {
+  "motor": 234.21,
+  "rotor": 101.33,
+  "rear": 40.66,
+  "housing": 51.73,
+  "gears2": 159.41,
+  "gears1": 77.53,
+  "output": 56.55,
+  "wires": 3.54,
+  "fluids": 26.68
+ },
+ "parts": {
+  "stator_core": {
+   "count": 24,
+   "each_g": 3.8243,
+   "total_g": 91.783,
+   "material": "NO20-1350N, 0.2 mm, bonded",
+   "group": "motor",
+   "how": "computed: volume x density"
+  },
+  "coil": {
+   "count": 24,
+   "each_g": 3.697,
+   "total_g": 88.728,
+   "material": "Cu-ETP, enamel grade 2, class 200",
+   "group": "motor",
+   "how": "computed: 14 turns x 3 strands x 0.511 mm, mean turn 47.9 mm; fill of the drawn coil 0.59"
+  },
+  "gear_housing": {
+   "count": 1,
+   "each_g": 49.1566,
+   "total_g": 49.157,
+   "material": "EN AW-7075-T6",
+   "group": "housing",
+   "how": "computed: volume x density"
+  },
+  "motor_housing": {
+   "count": 1,
+   "each_g": 48.123,
+   "total_g": 48.123,
+   "material": "EN AW-6082-T6",
+   "group": "motor",
+   "how": "computed: volume x density"
+  },
+  "ring2": {
+   "count": 1,
+   "each_g": 47.8656,
+   "total_g": 47.866,
+   "material": "18CrNiMo7-6, low pressure carburised, case 0.16 to 0.20 mm",
+   "group": "gears2",
+   "how": "computed: volume x density"
+  },
+  "rotor_cup": {
+   "count": 1,
+   "each_g": 46.0742,
+   "total_g": 46.074,
+   "material": "C15 / 1.0401 low carbon steel, phosphated",
+   "group": "rotor",
+   "how": "computed: volume x density"
+  },
+  "magnet": {
+   "count": 28,
+   "each_g": 1.5828,
+   "total_g": 44.319,
+   "material": "NdFeB N48SH, NiCuNi or epoxy coated",
+   "group": "rotor",
+   "how": "computed: volume x density"
+  },
+  "carrier2": {
+   "count": 1,
+   "each_g": 40.9928,
+   "total_g": 40.993,
+   "material": "EN AW-7075-T6",
+   "group": "gears2",
+   "how": "computed: volume x density"
+  },
+  "planet2": {
+   "count": 3,
+   "each_g": 11.4568,
+   "total_g": 34.37,
+   "material": "18CrNiMo7-6, case hardened 60 HRC, ground",
+   "group": "gears2",
+   "how": "computed: volume x density"
+  },
+  "varnish": {
+   "count": 1,
+   "each_g": 21.3,
+   "total_g": 21.3,
+   "material": "CoolTherm EP-2000, potting of the winding",
+   "group": "fluids",
+   "how": "computed: free room in the winding times 2.73 g/cm3, 95 % filled (assumed); analysis/assembly/resin.json"
+  },
+  "pin2": {
+   "count": 3,
+   "each_g": 6.9042,
+   "total_g": 20.712,
+   "material": "100Cr6",
+   "group": "gears2",
+   "how": "computed: volume x density"
+  },
+  "output_bearing_outer": {
+   "count": 1,
+   "each_g": 17.8462,
+   "total_g": 17.846,
+   "material": "100Cr6",
+   "group": "output",
+   "how": "computed: RAU5005, share of catalogue mass"
+  },
+  "carrier1_front": {
+   "count": 1,
+   "each_g": 16.1358,
+   "total_g": 16.136,
+   "material": "18CrNiMo7-6, case hardened 60 HRC, ground",
+   "group": "gears1",
+   "how": "computed: volume x density"
+  },
+  "board": {
+   "count": 1,
+   "each_g": 15.215,
+   "total_g": 15.215,
+   "material": "FR-4, 6 layers, 70 um",
+   "group": "rear",
+   "how": "computed: 6 layers of 70 um copper covering 55 % (assumed), the rest glass and resin at 1.85 g/cm3"
+  },
+  "rear_cover": {
+   "count": 1,
+   "each_g": 12.8839,
+   "total_g": 12.884,
+   "material": "EN AW-6082-T6",
+   "group": "rear",
+   "how": "computed: volume x density"
+  },
+  "needles2": {
+   "count": 3,
+   "each_g": 4.2492,
+   "total_g": 12.748,
+   "material": "100Cr6",
+   "group": "gears2",
+   "how": "computed: volume x density"
+  },
+  "ring1_cup": {
+   "count": 1,
+   "each_g": 12.7426,
+   "total_g": 12.743,
+   "material": "EN AW-7075-T6",
+   "group": "gears1",
+   "how": "computed: volume x density"
+  },
+  "ring1": {
+   "count": 1,
+   "each_g": 12.6196,
+   "total_g": 12.62,
+   "material": "31CrMoV9, gas nitrided",
+   "group": "gears1",
+   "how": "computed: volume x density"
+  },
+  "output_flange": {
+   "count": 1,
+   "each_g": 11.5369,
+   "total_g": 11.537,
+   "material": "EN AW-7075-T6",
+   "group": "output",
+   "how": "computed: volume x density"
+  },
+  "output_bearing_inner": {
+   "count": 1,
+   "each_g": 11.0198,
+   "total_g": 11.02,
+   "material": "100Cr6",
+   "group": "output",
+   "how": "computed: RAU5005, share of catalogue mass"
+  },
+  "sun2": {
+   "count": 1,
+   "each_g": 10.5684,
+   "total_g": 10.568,
+   "material": "18CrNiMo7-6, case hardened 60 HRC, ground",
+   "group": "gears1",
+   "how": "computed: volume x density"
+  },
+  "planet1": {
+   "count": 3,
+   "each_g": 2.8306,
+   "total_g": 8.492,
+   "material": "18CrNiMo7-6, case hardened 60 HRC, ground",
+   "group": "gears1",
+   "how": "computed: volume x density"
+  },
+  "carrier1_rear": {
+   "count": 1,
+   "each_g": 6.2427,
+   "total_g": 6.243,
+   "material": "18CrNiMo7-6, case hardened 60 HRC, ground",
+   "group": "gears1",
+   "how": "computed: volume x density"
+  },
+  "bearing_keeper": {
+   "count": 1,
+   "each_g": 5.9823,
+   "total_g": 5.982,
+   "material": "EN AW-7075-T6",
+   "group": "output",
+   "how": "computed: volume x density"
+  },
+  "sun1": {
+   "count": 1,
+   "each_g": 4.2701,
+   "total_g": 4.27,
+   "material": "18CrNiMo7-6, case hardened 60 HRC, ground",
+   "group": "rotor",
+   "how": "computed: volume x density"
+  },
+  "pin1": {
+   "count": 3,
+   "each_g": 1.1379,
+   "total_g": 3.414,
+   "material": "100Cr6",
+   "group": "gears1",
+   "how": "computed: volume x density"
+  },
+  "needles1": {
+   "count": 3,
+   "each_g": 1.1377,
+   "total_g": 3.413,
+   "material": "100Cr6",
+   "group": "gears1",
+   "how": "computed: volume x density"
+  },
+  "bus_plug": {
+   "count": 2,
+   "each_g": 1.6,
+   "total_g": 3.2,
+   "material": "PA66",
+   "group": "rear",
+   "how": "published: XT30PW22 in analysis/buyable.json"
+  },
+  "output_bearing_rollers": {
+   "count": 1,
+   "each_g": 3.134,
+   "total_g": 3.134,
+   "material": "100Cr6",
+   "group": "output",
+   "how": "computed: RAU5005, share of catalogue mass"
+  },
+  "shank_dowel": {
+   "count": 3,
+   "each_g": 0.941,
+   "total_g": 2.823,
+   "material": "100Cr6",
+   "group": "output",
+   "how": "computed: volume x density"
+  },
+  "stator_insulation": {
+   "count": 24,
+   "each_g": 0.1155,
+   "total_g": 2.771,
+   "material": "LCP / PPS GF30 end plates, Nomex 410 liners",
+   "group": "motor",
+   "how": "computed: volume x density"
+  },
+  "capacitor": {
+   "count": 25,
+   "each_g": 0.1,
+   "total_g": 2.5,
+   "material": "X7R ceramic",
+   "group": "rear",
+   "how": "computed: package mass, analysis/buyable.json"
+  },
+  "grease": {
+   "count": 1,
+   "each_g": 2.4398,
+   "total_g": 2.44,
+   "material": "grease",
+   "group": "fluids",
+   "how": "assumed: 30% of the free gear space at 0.9 g/cm3; weigh the syringe"
+  },
+  "washer2": {
+   "count": 6,
+   "each_g": 0.3906,
+   "total_g": 2.344,
+   "material": "100Cr6",
+   "group": "gears2",
+   "how": "computed: volume x density"
+  },
+  "encoder_magnet_motor": {
+   "count": 1,
+   "each_g": 2.1302,
+   "total_g": 2.13,
+   "material": "NdFeB N48SH, NiCuNi or epoxy coated",
+   "group": "rotor",
+   "how": "computed: volume x density"
+  },
+  "keeper_screw": {
+   "count": 12,
+   "each_g": 0.1758,
+   "total_g": 2.109,
+   "material": "steel 12.9 / 10.9, black",
+   "group": "output",
+   "how": "computed: volume x density"
+  },
+  "rotor_bearing_rear": {
+   "count": 1,
+   "each_g": 1.9,
+   "total_g": 1.9,
+   "material": "100Cr6",
+   "group": "rotor",
+   "how": "published: 6700ZZ in analysis/buyable.json"
+  },
+  "rotor_bearing_front": {
+   "count": 1,
+   "each_g": 1.9,
+   "total_g": 1.9,
+   "material": "100Cr6",
+   "group": "rotor",
+   "how": "published: 6700ZZ in analysis/buyable.json"
+  },
+  "thigh_dowel": {
+   "count": 4,
+   "each_g": 0.4411,
+   "total_g": 1.764,
+   "material": "100Cr6",
+   "group": "housing",
+   "how": "computed: volume x density"
+  },
+  "mosfet": {
+   "count": 12,
+   "each_g": 0.12,
+   "total_g": 1.44,
+   "material": "epoxy package",
+   "group": "rear",
+   "how": "computed: package mass, analysis/buyable.json"
+  },
+  "washer1": {
+   "count": 6,
+   "each_g": 0.2353,
+   "total_g": 1.412,
+   "material": "100Cr6",
+   "group": "gears1",
+   "how": "computed: volume x density"
+  },
+  "grease_shield": {
+   "count": 1,
+   "each_g": 1.3395,
+   "total_g": 1.339,
+   "material": "PEEK 450G",
+   "group": "gears1",
+   "how": "computed: volume x density"
+  },
+  "wire_tube": {
+   "count": 1,
+   "each_g": 1.3164,
+   "total_g": 1.316,
+   "material": "EN AW-6082-T6",
+   "group": "wires",
+   "how": "computed: volume x density"
+  },
+  "sensors_sleeves_sealant": {
+   "count": 1,
+   "each_g": 1.3,
+   "total_g": 1.3,
+   "material": "sensors_sleeves_sealant",
+   "group": "fluids",
+   "how": "assumed, 0.8 to 2.0: three winding thermistors 0.2, sleeves 0.1, sealant beads 0.4, conformal coat 0.4, lacing and label 0.2; settle by weighing"
+  },
+  "small_parts": {
+   "count": 52,
+   "each_g": 0.02,
+   "total_g": 1.04,
+   "material": "X7R ceramic",
+   "group": "rear",
+   "how": "computed: package mass, analysis/buyable.json"
+  },
+  "board_screw": {
+   "count": 4,
+   "each_g": 0.2352,
+   "total_g": 0.941,
+   "material": "steel 12.9 / 10.9, black",
+   "group": "rear",
+   "how": "computed: volume x density"
+  },
+  "flange_shim": {
+   "count": 1,
+   "each_g": 0.9336,
+   "total_g": 0.934,
+   "material": "C75S / 17-7PH",
+   "group": "output",
+   "how": "computed: volume x density"
+  },
+  "wire_power_plus": {
+   "count": 1,
+   "each_g": 0.9219,
+   "total_g": 0.922,
+   "material": "18 AWG, PTFE",
+   "group": "wires",
+   "how": "computed: volume x density"
+  },
+  "wire_power_minus": {
+   "count": 1,
+   "each_g": 0.9224,
+   "total_g": 0.922,
+   "material": "18 AWG, PTFE",
+   "group": "wires",
+   "how": "computed: volume x density"
+  },
+  "adhesive": {
+   "count": 1,
+   "each_g": 0.8416,
+   "total_g": 0.842,
+   "material": "adhesive",
+   "group": "fluids",
+   "how": "assumed: bond lines 0.04 and 0.08 mm at 1.1 g/cm3 plus 0.4 g elsewhere"
+  },
+  "flange_screw": {
+   "count": 3,
+   "each_g": 0.2772,
+   "total_g": 0.832,
+   "material": "steel 12.9 / 10.9, black",
+   "group": "output",
+   "how": "computed: volume x density"
+  },
+  "joint_screw": {
+   "count": 8,
+   "each_g": 0.1018,
+   "total_g": 0.814,
+   "material": "steel 12.9 / 10.9, black",
+   "group": "housing",
+   "how": "computed: volume x density"
+  },
+  "solder": {
+   "count": 1,
+   "each_g": 0.8,
+   "total_g": 0.8,
+   "material": "solder",
+   "group": "fluids",
+   "how": "assumed: paste and hand joints, analysis/buyable.json board table"
+  },
+  "encoder_target": {
+   "count": 1,
+   "each_g": 0.7797,
+   "total_g": 0.78,
+   "material": "G10 disc with 35 um copper, hub EN AW-6082-T6",
+   "group": "rear",
+   "how": "computed: aluminium hub, G10 disc 27 mm, half-moon of 0.035 mm copper: volume x density of each"
+  },
+  "gap_pad": {
+   "count": 1,
+   "each_g": 0.7038,
+   "total_g": 0.704,
+   "material": "silicone",
+   "group": "rear",
+   "how": "computed: volume x density"
+  },
+  "cover_screw": {
+   "count": 6,
+   "each_g": 0.1018,
+   "total_g": 0.611,
+   "material": "steel 12.9 / 10.9, black",
+   "group": "rear",
+   "how": "computed: volume x density"
+  },
+  "ring1_screw": {
+   "count": 6,
+   "each_g": 0.1018,
+   "total_g": 0.611,
+   "material": "steel 12.9 / 10.9, black",
+   "group": "gears1",
+   "how": "computed: volume x density"
+  },
+  "jumper_u": {
+   "count": 1,
+   "each_g": 0.6085,
+   "total_g": 0.608,
+   "material": "Cu-ETP, enamel grade 2, class 200",
+   "group": "motor",
+   "how": "computed: volume x density"
+  },
+  "jumper_v": {
+   "count": 1,
+   "each_g": 0.6085,
+   "total_g": 0.608,
+   "material": "Cu-ETP, enamel grade 2, class 200",
+   "group": "motor",
+   "how": "computed: volume x density"
+  },
+  "jumper_w": {
+   "count": 1,
+   "each_g": 0.6085,
+   "total_g": 0.608,
+   "material": "Cu-ETP, enamel grade 2, class 200",
+   "group": "motor",
+   "how": "computed: volume x density"
+  },
+  "star_ring": {
+   "count": 1,
+   "each_g": 0.6085,
+   "total_g": 0.608,
+   "material": "Cu-ETP, enamel grade 2, class 200",
+   "group": "motor",
+   "how": "computed: volume x density"
+  },
+  "thrust_ring": {
+   "count": 1,
+   "each_g": 0.5476,
+   "total_g": 0.548,
+   "material": "PEEK 450G",
+   "group": "gears1",
+   "how": "computed: volume x density"
+  },
+  "preload_spring": {
+   "count": 1,
+   "each_g": 0.3625,
+   "total_g": 0.362,
+   "material": "C75S / 17-7PH",
+   "group": "rotor",
+   "how": "computed: volume x density"
+  },
+  "shaft_circlip": {
+   "count": 1,
+   "each_g": 0.34,
+   "total_g": 0.34,
+   "material": "C75S / 17-7PH",
+   "group": "rotor",
+   "how": "published: DIN471-10 in analysis/buyable.json"
+  },
+  "output_seal": {
+   "count": 1,
+   "each_g": 0.3387,
+   "total_g": 0.339,
+   "material": "PTFE with 15% graphite",
+   "group": "output",
+   "how": "computed: volume x density"
+  },
+  "tube_guide": {
+   "count": 1,
+   "each_g": 0.3162,
+   "total_g": 0.316,
+   "material": "PEEK 450G",
+   "group": "rear",
+   "how": "computed: volume x density"
+  },
+  "phase_lead": {
+   "count": 1,
+   "each_g": 0.2532,
+   "total_g": 0.253,
+   "material": "Cu-ETP, enamel grade 2, class 200",
+   "group": "motor",
+   "how": "computed: volume x density"
+  },
+  "inductor": {
+   "count": 1,
+   "each_g": 0.25,
+   "total_g": 0.25,
+   "material": "epoxy package",
+   "group": "rear",
+   "how": "computed: package mass, analysis/buyable.json"
+  },
+  "torque_gauge": {
+   "count": 6,
+   "each_g": 0.04,
+   "total_g": 0.24,
+   "material": "polyimide flex with copper tracks",
+   "group": "gears2",
+   "how": "computed: SGT-1D in analysis/buyable.json"
+  },
+  "gate_driver": {
+   "count": 1,
+   "each_g": 0.17,
+   "total_g": 0.17,
+   "material": "epoxy package",
+   "group": "rear",
+   "how": "computed: package mass, analysis/buyable.json"
+  },
+  "wire_can_high": {
+   "count": 1,
+   "each_g": 0.1499,
+   "total_g": 0.15,
+   "material": "28 AWG, PTFE",
+   "group": "wires",
+   "how": "computed: volume x density"
+  },
+  "wire_can_low": {
+   "count": 1,
+   "each_g": 0.15,
+   "total_g": 0.15,
+   "material": "28 AWG, PTFE",
+   "group": "wires",
+   "how": "computed: volume x density"
+  },
+  "gauge_leads": {
+   "count": 1,
+   "each_g": 0.1416,
+   "total_g": 0.142,
+   "material": "polyimide flex with copper tracks",
+   "group": "gears2",
+   "how": "computed: volume x density"
+  },
+  "brake_switch": {
+   "count": 3,
+   "each_g": 0.041,
+   "total_g": 0.123,
+   "material": "epoxy package",
+   "group": "rear",
+   "how": "computed: package mass, analysis/buyable.json"
+  },
+  "shunt": {
+   "count": 3,
+   "each_g": 0.04,
+   "total_g": 0.12,
+   "material": "epoxy package",
+   "group": "rear",
+   "how": "computed: package mass, analysis/buyable.json"
+  },
+  "microcontroller": {
+   "count": 1,
+   "each_g": 0.095,
+   "total_g": 0.095,
+   "material": "epoxy package",
+   "group": "rear",
+   "how": "computed: package mass, analysis/buyable.json"
+  },
+  "grommet": {
+   "count": 1,
+   "each_g": 0.0814,
+   "total_g": 0.081,
+   "material": "silicone",
+   "group": "wires",
+   "how": "computed: volume x density"
+  },
+  "can_transceiver": {
+   "count": 1,
+   "each_g": 0.08,
+   "total_g": 0.08,
+   "material": "epoxy package",
+   "group": "rear",
+   "how": "computed: package mass, analysis/buyable.json"
+  },
+  "torque_chip": {
+   "count": 1,
+   "each_g": 0.08,
+   "total_g": 0.08,
+   "material": "epoxy package",
+   "group": "rear",
+   "how": "computed: package mass, analysis/buyable.json"
+  },
+  "plug_gasket": {
+   "count": 2,
+   "each_g": 0.0234,
+   "total_g": 0.047,
+   "material": "silicone",
+   "group": "rear",
+   "how": "computed: volume x density"
+  },
+  "winding_sensor_1": {
+   "count": 1,
+   "each_g": 0.04,
+   "total_g": 0.04,
+   "material": "glass bead thermistor, TEWA TT2-10KC8-3",
+   "group": "motor",
+   "how": "computed: NTC250 in analysis/buyable.json"
+  },
+  "winding_sensor_2": {
+   "count": 1,
+   "each_g": 0.04,
+   "total_g": 0.04,
+   "material": "glass bead thermistor, TEWA TT2-10KC8-3",
+   "group": "motor",
+   "how": "computed: NTC250 in analysis/buyable.json"
+  },
+  "winding_sensor_3": {
+   "count": 1,
+   "each_g": 0.04,
+   "total_g": 0.04,
+   "material": "glass bead thermistor, TEWA TT2-10KC8-3",
+   "group": "motor",
+   "how": "computed: NTC250 in analysis/buyable.json"
+  },
+  "circlip_washer": {
+   "count": 1,
+   "each_g": 0.0381,
+   "total_g": 0.038,
+   "material": "C75S / 17-7PH",
+   "group": "rotor",
+   "how": "computed: volume x density"
+  },
+  "encoder_chip_motor": {
+   "count": 1,
+   "each_g": 0.03,
+   "total_g": 0.03,
+   "material": "epoxy package",
+   "group": "rear",
+   "how": "computed: package mass, analysis/buyable.json"
+  },
+  "encoder_chip_output": {
+   "count": 1,
+   "each_g": 0.03,
+   "total_g": 0.03,
+   "material": "epoxy package",
+   "group": "rear",
+   "how": "computed: package mass, analysis/buyable.json"
+  },
+  "vent": {
+   "count": 1,
+   "each_g": 0.0104,
+   "total_g": 0.01,
+   "material": "ePTFE vent membrane",
+   "group": "rear",
+   "how": "computed: volume x density"
+  },
+  "bus_plug_pins": {
+   "count": 2,
+   "each_g": 0.0,
+   "total_g": 0.0,
+   "material": "gold plated brass",
+   "group": "rear",
+   "how": "computed: inside bus_plug"
+  },
+  "hard_anodise": {
+   "count": 1,
+   "each_g": 0.0,
+   "total_g": 0.0,
+   "material": "hard_anodise",
+   "group": "fluids",
+   "how": "counted as zero: grows from the metal, under 1 g"
+  }
+ }
+}

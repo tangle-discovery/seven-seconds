@@ -1,0 +1,104 @@
+{
+ "group": "Unitree",
+ "results": {
+  "kM": {
+   "predicted": 0.301949022327246,
+   "low": 0.25535578415686977,
+   "high": 0.3147523209863253,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "kT": {
+   "predicted": 0.009683643729007884,
+   "low": 0.008524207834652988,
+   "high": 0.009820554893128013,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "R_LL": {
+   "predicted": 0.0013681389122316822,
+   "low": 0.0010694392633006785,
+   "high": 0.0016437597611320153,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "L_LL": {
+   "predicted": 2.5514255726243487e-06,
+   "low": 1.686836063511484e-06,
+   "high": 2.900616057651813e-06,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "J_kgcm2": {
+   "predicted": 0.4390837797685801,
+   "low": 0.42415847880738594,
+   "high": 0.48024237159963995,
+   "target": 0.489,
+   "target_kind": "published",
+   "spent": false
+  },
+  "mass_g": {
+   "predicted": 386.0988896388385,
+   "low": 348.50026376072475,
+   "high": 420.7119996292581,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "cogging_pp": {
+   "predicted": 0.01287483074624872,
+   "low": 0.0,
+   "high": 0.0,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "turns_eff": {
+   "predicted": 1,
+   "low": 1.0,
+   "high": 1.0,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "B_tooth": {
+   "predicted": 1.6263011194239558,
+   "low": 1.5545476582580093,
+   "high": 1.7141317157609326,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "copper_g": {
+   "predicted": 103.5133379694788,
+   "low": 80.6693312859284,
+   "high": 141.31126179960748,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "magnet_g": {
+   "predicted": 34.092813980083655,
+   "low": 31.121911318993273,
+   "high": 37.74973903271195,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "loss_at_120Nm_20C_W": {
+   "predicted": 603.7070495136317,
+   "low": 536.3389961566487,
+   "high": 1073.0828567211674,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  }
+ },
+ "note": "no electrical number of this motor is on file, so only inertia is a test; the solve says what its 120 N\u00b7m costs in heat",
+ "thermal_error": null,
+ "seconds": 56.5
+}

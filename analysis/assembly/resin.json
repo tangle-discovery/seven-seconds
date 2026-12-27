@@ -1,0 +1,69 @@
+{
+ "_about": "What fills the winding. Script: analysis/assembly/resin.py, design/knee.json version 7.",
+ "resin": "CoolTherm EP-2000, Parker Lord",
+ "mass_g": 21.3,
+ "mass_g_range": [
+  17.9,
+  22.2
+ ],
+ "free_room_cm3": {
+  "slots, between and beside the wires": 4.26,
+  "slot mouths, against the mandrel": 0.86,
+  "end turns, between the wires": 2.05,
+  "skin on the end turns": 1.03,
+  "all": 8.21
+ },
+ "share_filled": {
+  "value": 0.95,
+  "low": 0.8,
+  "high": 0.99,
+  "kind": "assumed",
+  "settle": "weigh one stator before and after, then saw it"
+ },
+ "does_it_get_in": {
+  "answer": "yes by its maker's words and by our sums, with one figure missing",
+  "maker_says": "'low-viscosity material that can penetrate into tight windings and/or between fine wires'; the sheet names motor stators with small-diameter, tightly packed windings",
+  "source": [
+   "https://www.ellsworth.com/globalassets/literature-library/manufacturer/parker-lord/parker-lord-white-paper---accelerated-endurance-tests-prove-efficacy-of-potted-motors.pdf",
+   "https://www.ameba.ch/wp-content/uploads/2017/09/DS4323_CoolThermEP-2000.pdf"
+  ],
+  "viscosity_Pa_s_at_60_C": 1.9,
+  "seconds_to_fill_with_one_bar": {
+   "plain_rows": 7,
+   "nested_rows": 53
+  },
+  "working_life_h_at_60_C": 3,
+  "kind": "flow sum by hand, channel between touching wires, no yield stress",
+  "largest_ball_between_wires_um": {
+   "plain_rows": 232,
+   "nested_rows": 86
+  },
+  "grain_limit_um": {
+   "third_of_the_gap": 29,
+   "patent_rule": 25,
+   "sources": [
+    "https://www.electronicdesign.com/technologies/industrial/boards/article/21749527/use-underfill-encapsulants-to-enhance-flip-chip-assembly-reliability",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7587807 (largest grain under 0.045 of the wire)"
+   ]
+  },
+  "missing": "The sheet says 'fine-particle filler' and gives no size. Ask the maker one thing: is the largest grain under 25 um?",
+  "if_not": "An unfilled class H epoxy at about 1.15 g/cm3 and 0.2 to 0.35 W/mK gets in for certain: same room, 9 g, and the hold falls back to motion's plain epoxy figure."
+ },
+ "for_the_heat_model": {
+  "conductivity_W_mK": 1.9,
+  "density_kg_m3": 2730.0,
+  "specific_heat_J_kgK": 970.0,
+  "specific_heat_range": [
+   850,
+   1050
+  ],
+  "kinds": {
+   "conductivity": "published, test method not given",
+   "density": "published",
+   "specific_heat": "computed: a ceramic taken to be alumina, its share from the density; not in the sheet"
+  },
+  "J_per_K": 20.7
+ },
+ "how": "Ring of teeth on the waxed mandrel, band on, a silicone cup on each end. Everything at 60 C. Fill from below under vacuum, let the air back in, top up, bake 2 h each at 120, 150, 180 and 210 C. Weigh before and after: 21 g more, or there are holes.",
+ "before": "The list carried 5.5 % of the copper's mass, a coat of varnish and not a filled winding."
+}

@@ -1,0 +1,2704 @@
+{
+ "about": "Hold = 140 N\u00b7m, joint dead still, from the G1 walk, copper to 140 C, time-stepped heat network, field mesh fineness 1.5. fill: the same design with bare copper 0.35 and 0.55 of the slot instead of the 0.45 assumed",
+ "designs": [
+  {
+   "goal_s": 4.3,
+   "round": 2,
+   "sec": 353,
+   "mass_g": 744.3,
+   "Nm_per_kg": 188.1,
+   "length_mm": 58.31,
+   "still_copper_s": 4.36,
+   "still_switch_s": null,
+   "moving_copper_s": 6.9,
+   "moving_switch_s": null,
+   "walk_hot_C": 41.27,
+   "still_copper_s_flux_low": 3.65,
+   "fill": {
+    "0.35": {
+     "same_stack": {
+      "mass_g": 725.7,
+      "still_s": 2.37
+     },
+     "same_hold": {
+      "mass_g": 773.1,
+      "stack_mm": 17.0,
+      "length_mm": 61.4,
+      "saturated": false
+     }
+    },
+    "0.55": {
+     "same_stack": {
+      "mass_g": 762.9,
+      "still_s": 7.38
+     },
+     "same_hold": {
+      "mass_g": 729.4,
+      "stack_mm": 12.0,
+      "length_mm": 56.4,
+      "saturated": false
+     }
+    }
+   },
+   "kM": 0.3188,
+   "kT_NmA": 0.07447,
+   "V_ph_pk": 15.35,
+   "V_ph_noload": 22.73,
+   "V_ph_limit_42V": 23.04,
+   "I_phase_pk": 84.8,
+   "I_fw": 19.7,
+   "T_motor": 5.45,
+   "T_demag_Nm": 233.0,
+   "demag_margin_80C": 1.67,
+   "lobes": 4,
+   "lcm": 168,
+   "f_ring_Hz": 3247.0,
+   "knee_rad_s_ring": 26.8,
+   "f_elec_Hz": 1211.0,
+   "T_landing": 167.0,
+   "gear_sf": 1.24,
+   "gear_sf_name": "s2_contact_sun",
+   "P_walk_W": 4.01,
+   "P_iron_3000rpm_W": 22.27,
+   "P_gear_3000rpm_W": 15.58,
+   "cont_Nm": 41.3,
+   "T_shift_C": 43.0,
+   "cost": 321.0,
+   "mass_groups_g": {
+    "motor": 241.5,
+    "gear": 258.7,
+    "other": 244.1
+   },
+   "mass_split_g": {
+    "iron": 82.0,
+    "copper": 83.6,
+    "magnets": 43.5,
+    "back_iron": 32.5,
+    "sun1": 4.8,
+    "planets1": 8.8,
+    "ring1": 24.8,
+    "carrier1": 26.2,
+    "sun2": 7.1,
+    "planets2": 44.9,
+    "ring2": 46.1,
+    "carrier2": 42.7,
+    "pins_bearings": 48.8,
+    "grease_retainers": 4.5,
+    "motor_housing": 45.6,
+    "rotor_web": 20.0,
+    "winding_parts": 8.3,
+    "front_housing": 54.3,
+    "rear_cover": 13.9,
+    "output_flange": 16.1,
+    "output_bearing": 32.0,
+    "bearing_keeper": 7.9,
+    "rotor_bearings": 4.2,
+    "board": 23.1,
+    "encoders_magnets": 2.2,
+    "connectors_leads": 2.2,
+    "wire_tube": 1.4,
+    "screws_pins": 3.4,
+    "sensing_seal": 1.4,
+    "glue_varnish": 8.1
+   },
+   "motor": {
+    "type": "in",
+    "slots": 24,
+    "poles": 28,
+    "stator_od_mm": 77.25,
+    "stator_id_mm": 60.83,
+    "rotor_od_mm": 60.23,
+    "rotor_id_mm": 52.05,
+    "gap_mm": 0.3,
+    "magnet_t_mm": 2.45,
+    "magnet_arc": 0.825,
+    "magnet_shape": "parallel",
+    "magnet_grade": "N48SH",
+    "tooth_w_mm": 2.45,
+    "yoke_t_mm": 1.51,
+    "back_iron_mm": 1.64,
+    "slot_open_mm": 2.96,
+    "tip_h_mm": 0.6,
+    "tip_taper_mm": 0.3,
+    "lam": "NO20",
+    "lam_t_mm": 0.2,
+    "stack_mm": 13.95,
+    "magnet_len_mm": 14.95,
+    "fill": 0.45,
+    "turns": 7,
+    "parallel": 1,
+    "slot_liner_mm": 0.25,
+    "strands": 7,
+    "strand_mm": 0.47,
+    "connection": "star"
+   },
+   "gear": {
+    "kind": "planetary2",
+    "ratio": 27.185354691075514,
+    "T_peak_Nm": 140.0,
+    "material": "18CrNiMo7-6",
+    "sun_bore_mm": 6.5,
+    "stage1": {
+     "m_mm": 0.5,
+     "z_sun": 19,
+     "z_planet": 30,
+     "z_ring": 80,
+     "planets": 3,
+     "face_mm": 4.0,
+     "x_sun": 0.378,
+     "x_planet": 0.158,
+     "x_ring": 0.158,
+     "centre_mm": 12.5,
+     "od_mm": 44.20801930150115
+    },
+    "stage2": {
+     "m_mm": 0.6,
+     "z_sun": 23,
+     "z_planet": 37,
+     "z_ring": 97,
+     "planets": 4,
+     "face_mm": 8.5,
+     "x_sun": 0.114,
+     "x_planet": -0.114,
+     "x_ring": -0.114,
+     "centre_mm": 18.0,
+     "od_mm": 63.58378378378379
+    },
+    "mass_g": {
+     "sun1": 4.82,
+     "planets1": 8.82,
+     "ring1": 24.77,
+     "carrier1": 26.24,
+     "sun2": 7.13,
+     "planets2": 44.86,
+     "ring2": 46.11,
+     "carrier2": 42.69,
+     "pins_bearings": 48.79,
+     "grease_retainers": 4.47
+    },
+    "mass_total_g": 258.67940461120577,
+    "front_length_mm": 15.7,
+    "nested_od_mm": 44.20801930150115,
+    "nested_length_mm": 9.6,
+    "efficiency": 0.9448099911471911,
+    "loss_coeff": 0.05574992844033555,
+    "drag_out_Nm": 0.37295194508009155,
+    "inertia_kgm2_at_motor": 5.368261886399861e-07,
+    "sf_min": 1.2378981563987401,
+    "sf_min_name": "s2_contact_sun",
+    "backlash_arcmin": 6.077936290747773,
+    "stiffness_Nm_per_rad": 69901.07908102138,
+    "sun_bore_max_mm": 6.628
+   },
+   "demag_margin_100C": 1.65,
+   "plain": true,
+   "rival_case": {
+    "joint_speed_rad_s": 11.56,
+    "C": {
+     "windings": 135.0,
+     "housing": 125.5,
+     "gears": 141.0,
+     "rotor": 136.8
+    },
+    "heat_W": {
+     "copper_20C": 4.7,
+     "iron": 22.3,
+     "gear": 15.6
+    },
+    "continuous_Nm": 0.0,
+    "limited_by": "housing",
+    "heat_total_W": 42.6
+   }
+  },
+  {
+   "goal_s": 4.3,
+   "round": 2,
+   "sec": 353,
+   "mass_g": 749.1,
+   "Nm_per_kg": 186.9,
+   "length_mm": 58.71,
+   "still_copper_s": 4.35,
+   "still_switch_s": null,
+   "moving_copper_s": 6.82,
+   "moving_switch_s": null,
+   "walk_hot_C": 41.45,
+   "still_copper_s_flux_low": 3.64,
+   "fill": {
+    "0.35": {
+     "same_stack": {
+      "mass_g": 730.2,
+      "still_s": 2.36
+     },
+     "same_hold": {
+      "mass_g": 779.8,
+      "stack_mm": 17.55,
+      "length_mm": 61.9,
+      "saturated": false
+     }
+    },
+    "0.55": {
+     "same_stack": {
+      "mass_g": 768.0,
+      "still_s": 7.37
+     },
+     "same_hold": {
+      "mass_g": 733.7,
+      "stack_mm": 12.35,
+      "length_mm": 56.7,
+      "saturated": false
+     }
+    }
+   },
+   "kM": 0.3248,
+   "kT_NmA": 0.07652,
+   "V_ph_pk": 15.44,
+   "V_ph_noload": 22.67,
+   "V_ph_limit_42V": 23.04,
+   "I_phase_pk": 85.2,
+   "I_fw": 19.5,
+   "T_motor": 5.63,
+   "T_demag_Nm": 233.0,
+   "demag_margin_80C": 1.66,
+   "lobes": 4,
+   "lcm": 168,
+   "f_ring_Hz": 3247.0,
+   "knee_rad_s_ring": 27.6,
+   "f_elec_Hz": 1177.0,
+   "T_landing": 166.0,
+   "gear_sf": 1.24,
+   "gear_sf_name": "s2_contact_sun",
+   "P_walk_W": 4.12,
+   "P_iron_3000rpm_W": 22.88,
+   "P_gear_3000rpm_W": 16.85,
+   "cont_Nm": 41.0,
+   "T_shift_C": 43.0,
+   "cost": 320.0,
+   "mass_groups_g": {
+    "motor": 247.4,
+    "gear": 256.9,
+    "other": 244.8
+   },
+   "mass_split_g": {
+    "iron": 84.3,
+    "copper": 85.1,
+    "magnets": 44.6,
+    "back_iron": 33.3,
+    "sun1": 4.9,
+    "planets1": 8.4,
+    "ring1": 25.5,
+    "carrier1": 24.8,
+    "sun2": 7.1,
+    "planets2": 44.9,
+    "ring2": 46.1,
+    "carrier2": 42.7,
+    "pins_bearings": 48.2,
+    "grease_retainers": 4.5,
+    "motor_housing": 46.2,
+    "rotor_web": 20.0,
+    "winding_parts": 8.4,
+    "front_housing": 54.3,
+    "rear_cover": 13.9,
+    "output_flange": 16.1,
+    "output_bearing": 32.0,
+    "bearing_keeper": 7.9,
+    "rotor_bearings": 4.2,
+    "board": 23.1,
+    "encoders_magnets": 2.2,
+    "connectors_leads": 2.2,
+    "wire_tube": 1.4,
+    "screws_pins": 3.4,
+    "sensing_seal": 1.4,
+    "glue_varnish": 8.1
+   },
+   "motor": {
+    "type": "in",
+    "slots": 24,
+    "poles": 28,
+    "stator_od_mm": 77.25,
+    "stator_id_mm": 60.83,
+    "rotor_od_mm": 60.23,
+    "rotor_id_mm": 52.05,
+    "gap_mm": 0.3,
+    "magnet_t_mm": 2.45,
+    "magnet_arc": 0.825,
+    "magnet_shape": "parallel",
+    "magnet_grade": "N48SH",
+    "tooth_w_mm": 2.45,
+    "yoke_t_mm": 1.51,
+    "back_iron_mm": 1.64,
+    "slot_open_mm": 2.96,
+    "tip_h_mm": 0.6,
+    "tip_taper_mm": 0.3,
+    "lam": "NO20",
+    "lam_t_mm": 0.2,
+    "stack_mm": 14.35,
+    "magnet_len_mm": 15.35,
+    "fill": 0.45,
+    "turns": 7,
+    "parallel": 1,
+    "slot_liner_mm": 0.25,
+    "strands": 7,
+    "strand_mm": 0.47,
+    "connection": "star"
+   },
+   "gear": {
+    "kind": "planetary2",
+    "ratio": 26.41304347826087,
+    "T_peak_Nm": 140.0,
+    "material": "18CrNiMo7-6",
+    "sun_bore_mm": 6.5,
+    "stage1": {
+     "m_mm": 0.6,
+     "z_sun": 16,
+     "z_planet": 24,
+     "z_ring": 65,
+     "planets": 3,
+     "face_mm": 4.0,
+     "x_sun": 0.372,
+     "x_planet": 0.172,
+     "x_ring": 0.172,
+     "centre_mm": 12.3,
+     "od_mm": 43.506128240971755
+    },
+    "stage2": {
+     "m_mm": 0.6,
+     "z_sun": 23,
+     "z_planet": 37,
+     "z_ring": 97,
+     "planets": 4,
+     "face_mm": 8.5,
+     "x_sun": 0.114,
+     "x_planet": -0.114,
+     "x_ring": -0.114,
+     "centre_mm": 18.0,
+     "od_mm": 63.58378378378379
+    },
+    "mass_g": {
+     "sun1": 4.92,
+     "planets1": 8.36,
+     "ring1": 25.46,
+     "carrier1": 24.75,
+     "sun2": 7.13,
+     "planets2": 44.86,
+     "ring2": 46.11,
+     "carrier2": 42.69,
+     "pins_bearings": 48.19,
+     "grease_retainers": 4.45
+    },
+    "mass_total_g": 256.925748533487,
+    "front_length_mm": 15.7,
+    "nested_od_mm": 43.506128240971755,
+    "nested_length_mm": 9.6,
+    "efficiency": 0.9413164813027243,
+    "loss_coeff": 0.05968629683705684,
+    "drag_out_Nm": 0.37179347826086956,
+    "inertia_kgm2_at_motor": 5.306868852508982e-07,
+    "sf_min": 1.2378981563987401,
+    "sf_min_name": "s2_contact_sun",
+    "backlash_arcmin": 6.162789942748611,
+    "stiffness_Nm_per_rad": 69380.35961391599,
+    "sun_bore_max_mm": 6.5464
+   },
+   "demag_margin_100C": 1.64,
+   "plain": true,
+   "rival_case": {
+    "joint_speed_rad_s": 11.89,
+    "C": {
+     "windings": 138.5,
+     "housing": 128.9,
+     "gears": 145.5,
+     "rotor": 140.7
+    },
+    "heat_W": {
+     "copper_20C": 4.9,
+     "iron": 22.9,
+     "gear": 16.8
+    },
+    "continuous_Nm": 0.0,
+    "limited_by": "housing",
+    "heat_total_W": 44.6
+   }
+  },
+  {
+   "refused": "no crossed roller in analysis/buyable.json fits this machine:; RAU5005: ; disc shoulder in front of ring 1: 0.50 mm, needs 0.50. Lower gear.stage1.face_mm or raise motor.stack_mm.; RAU6005: only -0.1 mm of flange left outside it for the thigh screws, needs 4.0. Lower gear.stage2.od_mm or raise od_mm",
+   "round": 2,
+   "sec": 90,
+   "mass_g": 790.0,
+   "ratio": 19.95967741935484
+  },
+  {
+   "goal_s": 4.3,
+   "round": 2,
+   "sec": 90,
+   "mass_g": 801.7,
+   "Nm_per_kg": 174.6,
+   "length_mm": 59.61,
+   "still_copper_s": 4.31,
+   "still_switch_s": null,
+   "moving_copper_s": 6.07,
+   "moving_switch_s": null,
+   "walk_hot_C": 41.13,
+   "still_copper_s_flux_low": 3.46,
+   "fill": {
+    "0.35": {
+     "same_stack": {
+      "mass_g": 784.4,
+      "still_s": 2.13
+     },
+     "same_hold": {
+      "mass_g": 848.9,
+      "stack_mm": 22.4,
+      "length_mm": 63.2,
+      "saturated": false
+     }
+    },
+    "0.55": {
+     "same_stack": {
+      "mass_g": 819.0,
+      "still_s": 7.88
+     },
+     "same_hold": {
+      "mass_g": 777.5,
+      "stack_mm": 16.65,
+      "length_mm": 57.5,
+      "saturated": false
+     }
+    }
+   },
+   "kM": 0.4137,
+   "kT_NmA": 0.1189,
+   "V_ph_pk": 19.69,
+   "V_ph_noload": 22.72,
+   "V_ph_limit_42V": 23.04,
+   "I_phase_pk": 81.4,
+   "I_fw": 19.5,
+   "T_motor": 7.74,
+   "T_demag_Nm": 204.0,
+   "demag_margin_80C": 1.46,
+   "lobes": 4,
+   "lcm": 360,
+   "f_ring_Hz": 3202.0,
+   "knee_rad_s_ring": 26.2,
+   "f_elec_Hz": 1221.0,
+   "T_landing": 161.0,
+   "gear_sf": 1.22,
+   "gear_sf_name": "s1_contact_sun",
+   "P_walk_W": 4.82,
+   "P_iron_3000rpm_W": 44.71,
+   "P_gear_3000rpm_W": 22.12,
+   "cont_Nm": 40.9,
+   "T_shift_C": 43.0,
+   "cost": 332.0,
+   "mass_groups_g": {
+    "motor": 342.9,
+    "gear": 211.6,
+    "other": 247.2
+   },
+   "mass_split_g": {
+    "iron": 142.5,
+    "copper": 77.9,
+    "magnets": 86.0,
+    "back_iron": 36.5,
+    "sun1": 5.5,
+    "planets1": 11.5,
+    "ring1": 24.8,
+    "carrier1": 27.1,
+    "sun2": 11.5,
+    "planets2": 29.3,
+    "ring2": 30.2,
+    "carrier2": 35.9,
+    "pins_bearings": 31.9,
+    "grease_retainers": 4.0,
+    "motor_housing": 49.8,
+    "rotor_web": 17.6,
+    "winding_parts": 9.6,
+    "front_housing": 54.3,
+    "rear_cover": 13.9,
+    "output_flange": 16.1,
+    "output_bearing": 32.0,
+    "bearing_keeper": 7.9,
+    "rotor_bearings": 4.2,
+    "board": 23.1,
+    "encoders_magnets": 2.2,
+    "connectors_leads": 2.2,
+    "wire_tube": 1.4,
+    "screws_pins": 3.4,
+    "sensing_seal": 1.4,
+    "glue_varnish": 8.1
+   },
+   "motor": {
+    "type": "in",
+    "slots": 36,
+    "poles": 40,
+    "stator_od_mm": 77.16,
+    "stator_id_mm": 59.27,
+    "rotor_od_mm": 58.63,
+    "rotor_id_mm": 48.97,
+    "gap_mm": 0.32,
+    "magnet_t_mm": 3.35,
+    "magnet_arc": 0.963,
+    "magnet_shape": "parallel",
+    "magnet_grade": "N48SH",
+    "tooth_w_mm": 2.41,
+    "yoke_t_mm": 1.55,
+    "back_iron_mm": 1.48,
+    "slot_open_mm": 2.04,
+    "tip_h_mm": 0.69,
+    "tip_taper_mm": 0.71,
+    "lam": "M235-35A",
+    "lam_t_mm": 0.35,
+    "stack_mm": 18.8,
+    "magnet_len_mm": 19.8,
+    "fill": 0.45,
+    "turns": 5,
+    "parallel": 1,
+    "slot_liner_mm": 0.25,
+    "strands": 5,
+    "strand_mm": 0.492,
+    "connection": "star"
+   },
+   "gear": {
+    "kind": "planetary2",
+    "ratio": 19.176136363636363,
+    "T_peak_Nm": 140.0,
+    "material": "18CrNiMo7-6",
+    "sun_bore_mm": 6.5,
+    "stage1": {
+     "m_mm": 0.6,
+     "z_sun": 16,
+     "z_planet": 24,
+     "z_ring": 65,
+     "planets": 3,
+     "face_mm": 5.5,
+     "x_sun": 0.372,
+     "x_planet": 0.172,
+     "x_ring": 0.172,
+     "centre_mm": 12.3,
+     "od_mm": 43.506128240971755
+    },
+    "stage2": {
+     "m_mm": 0.5,
+     "z_sun": 33,
+     "z_planet": 29,
+     "z_ring": 92,
+     "planets": 5,
+     "face_mm": 8.0,
+     "x_sun": 0.223,
+     "x_planet": 0.306,
+     "x_ring": 0.306,
+     "centre_mm": 15.75,
+     "od_mm": 50.90580860302853
+    },
+    "mass_g": {
+     "sun1": 5.46,
+     "planets1": 11.5,
+     "ring1": 24.75,
+     "carrier1": 27.11,
+     "sun2": 11.48,
+     "planets2": 29.33,
+     "ring2": 30.22,
+     "carrier2": 35.94,
+     "pins_bearings": 31.85,
+     "grease_retainers": 4.0
+    },
+    "mass_total_g": 211.62625516949686,
+    "front_length_mm": 15.2,
+    "nested_od_mm": 43.506128240971755,
+    "nested_length_mm": 11.1,
+    "efficiency": 0.9435393176250564,
+    "loss_coeff": 0.05736322572449448,
+    "drag_out_Nm": 0.34664299242424246,
+    "inertia_kgm2_at_motor": 6.127642658119268e-07,
+    "sf_min": 1.2248923994706595,
+    "sf_min_name": "s1_contact_sun",
+    "backlash_arcmin": 7.097873035351109,
+    "stiffness_Nm_per_rad": 59302.485525223135,
+    "sun_bore_max_mm": 6.5464
+   },
+   "demag_margin_100C": 1.47,
+   "plain": true,
+   "rival_case": {
+    "joint_speed_rad_s": 16.38,
+    "C": {
+     "windings": 183.2,
+     "housing": 173.4,
+     "gears": 195.5,
+     "rotor": 190.4
+    },
+    "heat_W": {
+     "copper_20C": 5.7,
+     "iron": 44.7,
+     "gear": 22.1
+    },
+    "continuous_Nm": 0.0,
+    "limited_by": "rotor",
+    "heat_total_W": 72.5
+   }
+  },
+  {
+   "goal_s": 4.3,
+   "round": 2,
+   "sec": 90,
+   "mass_g": 817.4,
+   "Nm_per_kg": 171.3,
+   "length_mm": 61.06,
+   "still_copper_s": 4.29,
+   "still_switch_s": null,
+   "moving_copper_s": 6.13,
+   "moving_switch_s": null,
+   "walk_hot_C": 41.14,
+   "still_copper_s_flux_low": 3.45,
+   "fill": {
+    "0.35": {
+     "same_stack": {
+      "mass_g": 799.5,
+      "still_s": 2.11
+     },
+     "same_hold": {
+      "mass_g": 868.5,
+      "stack_mm": 23.6,
+      "length_mm": 64.9,
+      "saturated": false
+     }
+    },
+    "0.55": {
+     "same_stack": {
+      "mass_g": 835.4,
+      "still_s": 7.9
+     },
+     "same_hold": {
+      "mass_g": 792.0,
+      "stack_mm": 17.5,
+      "length_mm": 58.8,
+      "saturated": false
+     }
+    }
+   },
+   "kM": 0.4263,
+   "kT_NmA": 0.12482,
+   "V_ph_pk": 19.83,
+   "V_ph_noload": 22.63,
+   "V_ph_limit_42V": 23.04,
+   "I_phase_pk": 81.3,
+   "I_fw": 19.2,
+   "T_motor": 8.13,
+   "T_demag_Nm": 205.0,
+   "demag_margin_80C": 1.46,
+   "lobes": 4,
+   "lcm": 360,
+   "f_ring_Hz": 3202.0,
+   "knee_rad_s_ring": 27.7,
+   "f_elec_Hz": 1157.0,
+   "T_landing": 160.0,
+   "gear_sf": 1.26,
+   "gear_sf_name": "s1_contact_sun",
+   "P_walk_W": 5.02,
+   "P_iron_3000rpm_W": 46.94,
+   "P_gear_3000rpm_W": 22.26,
+   "cont_Nm": 40.3,
+   "T_shift_C": 43.0,
+   "cost": 343.0,
+   "mass_groups_g": {
+    "motor": 358.9,
+    "gear": 209.7,
+    "other": 248.8
+   },
+   "mass_split_g": {
+    "iron": 149.7,
+    "copper": 80.8,
+    "magnets": 90.1,
+    "back_iron": 38.2,
+    "sun1": 5.8,
+    "planets1": 10.6,
+    "ring1": 21.3,
+    "carrier1": 19.5,
+    "sun2": 9.4,
+    "planets2": 34.4,
+    "ring2": 32.5,
+    "carrier2": 35.9,
+    "pins_bearings": 36.2,
+    "grease_retainers": 4.0,
+    "motor_housing": 51.3,
+    "rotor_web": 17.6,
+    "winding_parts": 9.8,
+    "front_housing": 54.3,
+    "rear_cover": 13.9,
+    "output_flange": 16.1,
+    "output_bearing": 32.0,
+    "bearing_keeper": 7.9,
+    "rotor_bearings": 4.2,
+    "board": 23.1,
+    "encoders_magnets": 2.2,
+    "connectors_leads": 2.2,
+    "wire_tube": 1.4,
+    "screws_pins": 3.4,
+    "sensing_seal": 1.4,
+    "glue_varnish": 8.1
+   },
+   "motor": {
+    "type": "in",
+    "slots": 36,
+    "poles": 40,
+    "stator_od_mm": 77.16,
+    "stator_id_mm": 59.27,
+    "rotor_od_mm": 58.63,
+    "rotor_id_mm": 48.97,
+    "gap_mm": 0.32,
+    "magnet_t_mm": 3.35,
+    "magnet_arc": 0.963,
+    "magnet_shape": "parallel",
+    "magnet_grade": "N48SH",
+    "tooth_w_mm": 2.41,
+    "yoke_t_mm": 1.55,
+    "back_iron_mm": 1.48,
+    "slot_open_mm": 2.04,
+    "tip_h_mm": 0.69,
+    "tip_taper_mm": 0.71,
+    "lam": "M235-35A",
+    "lam_t_mm": 0.35,
+    "stack_mm": 19.75,
+    "magnet_len_mm": 20.75,
+    "fill": 0.45,
+    "turns": 5,
+    "parallel": 1,
+    "slot_liner_mm": 0.25,
+    "strands": 5,
+    "strand_mm": 0.492,
+    "connection": "star"
+   },
+   "gear": {
+    "kind": "planetary2",
+    "ratio": 18.181818181818176,
+    "T_peak_Nm": 140.0,
+    "material": "18CrNiMo7-6",
+    "sun_bore_mm": 6.5,
+    "stage1": {
+     "m_mm": 0.5,
+     "z_sun": 22,
+     "z_planet": 26,
+     "z_ring": 74,
+     "planets": 4,
+     "face_mm": 4.5,
+     "x_sun": 0.046,
+     "x_planet": -0.046,
+     "x_ring": -0.046,
+     "centre_mm": 12.0,
+     "od_mm": 41.00384615384615
+    },
+    "stage2": {
+     "m_mm": 0.5,
+     "z_sun": 30,
+     "z_planet": 32,
+     "z_ring": 95,
+     "planets": 5,
+     "face_mm": 8.5,
+     "x_sun": 0.283,
+     "x_planet": 0.246,
+     "x_ring": 0.246,
+     "centre_mm": 15.75,
+     "od_mm": 52.3456792926837
+    },
+    "mass_g": {
+     "sun1": 5.81,
+     "planets1": 10.58,
+     "ring1": 21.32,
+     "carrier1": 19.47,
+     "sun2": 9.42,
+     "planets2": 34.42,
+     "ring2": 32.53,
+     "carrier2": 35.92,
+     "pins_bearings": 36.24,
+     "grease_retainers": 4.01
+    },
+    "mass_total_g": 209.72328671487944,
+    "front_length_mm": 15.7,
+    "nested_od_mm": 41.00384615384615,
+    "nested_length_mm": 10.1,
+    "efficiency": 0.9468199327305141,
+    "loss_coeff": 0.053674609668787454,
+    "drag_out_Nm": 0.34893939393939394,
+    "inertia_kgm2_at_motor": 6.714165996772992e-07,
+    "sf_min": 1.2563287509272132,
+    "sf_min_name": "s1_contact_sun",
+    "backlash_arcmin": 6.888589719744298,
+    "stiffness_Nm_per_rad": 65565.62762851022,
+    "sun_bore_max_mm": 7.795999999999999
+   },
+   "demag_margin_100C": 1.47,
+   "plain": true,
+   "rival_case": {
+    "joint_speed_rad_s": 17.28,
+    "C": {
+     "windings": 186.5,
+     "housing": 176.6,
+     "gears": 198.8,
+     "rotor": 193.7
+    },
+    "heat_W": {
+     "copper_20C": 5.9,
+     "iron": 46.9,
+     "gear": 22.3
+    },
+    "continuous_Nm": 0.0,
+    "limited_by": "rotor",
+    "heat_total_W": 75.1
+   }
+  },
+  {
+   "goal_s": 4.3,
+   "round": 2,
+   "sec": 266,
+   "mass_g": 790.7,
+   "Nm_per_kg": 177.0,
+   "length_mm": 58.09,
+   "still_copper_s": 4.33,
+   "still_switch_s": null,
+   "moving_copper_s": 6.14,
+   "moving_switch_s": null,
+   "walk_hot_C": 40.98,
+   "still_copper_s_flux_low": 3.51,
+   "fill": {
+    "0.35": {
+     "same_stack": {
+      "mass_g": 773.3,
+      "still_s": 2.18
+     },
+     "same_hold": {
+      "mass_g": 832.3,
+      "stack_mm": 21.9,
+      "length_mm": 61.5,
+      "saturated": false
+     }
+    },
+    "0.55": {
+     "same_stack": {
+      "mass_g": 808.2,
+      "still_s": 7.91
+     },
+     "same_hold": {
+      "mass_g": 768.4,
+      "stack_mm": 16.3,
+      "length_mm": 55.9,
+      "saturated": false
+     }
+    }
+   },
+   "kM": 0.3964,
+   "kT_NmA": 0.10636,
+   "V_ph_pk": 18.38,
+   "V_ph_noload": 22.23,
+   "V_ph_limit_42V": 23.04,
+   "I_phase_pk": 85.7,
+   "I_fw": 19.1,
+   "T_motor": 7.14,
+   "T_demag_Nm": 205.0,
+   "demag_margin_80C": 1.46,
+   "lobes": 4,
+   "lcm": 360,
+   "f_ring_Hz": 2777.0,
+   "knee_rad_s_ring": 21.0,
+   "f_elec_Hz": 1324.0,
+   "T_landing": 165.0,
+   "gear_sf": 1.22,
+   "gear_sf_name": "s1_contact_sun",
+   "P_walk_W": 4.48,
+   "P_iron_3000rpm_W": 41.83,
+   "P_gear_3000rpm_W": 20.76,
+   "cont_Nm": 42.0,
+   "T_shift_C": 43.0,
+   "cost": 330.0,
+   "mass_groups_g": {
+    "motor": 323.3,
+    "gear": 220.5,
+    "other": 247.0
+   },
+   "mass_split_g": {
+    "iron": 118.7,
+    "copper": 78.6,
+    "magnets": 86.4,
+    "back_iron": 39.6,
+    "sun1": 5.3,
+    "planets1": 10.5,
+    "ring1": 25.9,
+    "carrier1": 26.3,
+    "sun2": 10.2,
+    "planets2": 31.4,
+    "ring2": 34.4,
+    "carrier2": 35.9,
+    "pins_bearings": 36.6,
+    "grease_retainers": 4.0,
+    "motor_housing": 48.9,
+    "rotor_web": 18.4,
+    "winding_parts": 9.5,
+    "front_housing": 54.3,
+    "rear_cover": 13.9,
+    "output_flange": 16.1,
+    "output_bearing": 32.0,
+    "bearing_keeper": 7.9,
+    "rotor_bearings": 4.2,
+    "board": 23.1,
+    "encoders_magnets": 2.2,
+    "connectors_leads": 2.2,
+    "wire_tube": 1.4,
+    "screws_pins": 3.4,
+    "sensing_seal": 1.4,
+    "glue_varnish": 8.1
+   },
+   "motor": {
+    "type": "in",
+    "slots": 36,
+    "poles": 40,
+    "stator_od_mm": 77.21,
+    "stator_id_mm": 60.71,
+    "rotor_od_mm": 59.93,
+    "rotor_id_mm": 50.03,
+    "gap_mm": 0.39,
+    "magnet_t_mm": 3.35,
+    "magnet_arc": 0.963,
+    "magnet_shape": "parallel",
+    "magnet_grade": "N48SH",
+    "tooth_w_mm": 2.15,
+    "yoke_t_mm": 1.23,
+    "back_iron_mm": 1.6,
+    "slot_open_mm": 2.05,
+    "tip_h_mm": 0.68,
+    "tip_taper_mm": 0.78,
+    "lam": "M235-35A",
+    "lam_t_mm": 0.35,
+    "stack_mm": 18.45,
+    "magnet_len_mm": 19.45,
+    "fill": 0.45,
+    "turns": 19,
+    "parallel": 4,
+    "slot_liner_mm": 0.25,
+    "strands": 2,
+    "strand_mm": 0.404,
+    "connection": "star"
+   },
+   "gear": {
+    "kind": "planetary2",
+    "ratio": 20.792410714285715,
+    "T_peak_Nm": 140.0,
+    "material": "18CrNiMo7-6",
+    "sun_bore_mm": 6.5,
+    "stage1": {
+     "m_mm": 0.6,
+     "z_sun": 16,
+     "z_planet": 24,
+     "z_ring": 65,
+     "planets": 3,
+     "face_mm": 5.0,
+     "x_sun": 0.372,
+     "x_planet": 0.172,
+     "x_ring": 0.172,
+     "centre_mm": 12.3,
+     "od_mm": 43.506128240971755
+    },
+    "stage2": {
+     "m_mm": 0.6,
+     "z_sun": 28,
+     "z_planet": 29,
+     "z_ring": 87,
+     "planets": 5,
+     "face_mm": 6.5,
+     "x_sun": 0.276,
+     "x_planet": 0.255,
+     "x_ring": 0.255,
+     "centre_mm": 17.4,
+     "od_mm": 58.02633785790792
+    },
+    "mass_g": {
+     "sun1": 5.28,
+     "planets1": 10.46,
+     "ring1": 25.95,
+     "carrier1": 26.32,
+     "sun2": 10.2,
+     "planets2": 31.43,
+     "ring2": 34.4,
+     "carrier2": 35.85,
+     "pins_bearings": 36.59,
+     "grease_retainers": 4.02
+    },
+    "mass_total_g": 220.4997642677881,
+    "front_length_mm": 13.7,
+    "nested_od_mm": 43.506128240971755,
+    "nested_length_mm": 10.6,
+    "efficiency": 0.9425997343261829,
+    "loss_coeff": 0.05837955155367269,
+    "drag_out_Nm": 0.35226004464285715,
+    "inertia_kgm2_at_motor": 5.958293334359343e-07,
+    "sf_min": 1.221981804077189,
+    "sf_min_name": "s1_contact_sun",
+    "backlash_arcmin": 6.693668956450365,
+    "stiffness_Nm_per_rad": 59615.23021273861,
+    "sun_bore_max_mm": 6.5464
+   },
+   "demag_margin_100C": 1.48,
+   "plain": true,
+   "rival_case": {
+    "joint_speed_rad_s": 15.11,
+    "C": {
+     "windings": 176.1,
+     "housing": 166.7,
+     "gears": 187.8,
+     "rotor": 183.5
+    },
+    "heat_W": {
+     "copper_20C": 5.3,
+     "iron": 41.8,
+     "gear": 20.8
+    },
+    "continuous_Nm": 0.0,
+    "limited_by": "rotor",
+    "heat_total_W": 67.9
+   }
+  },
+  {
+   "refused": "no crossed roller in analysis/buyable.json fits this machine:; RAU5005: ; disc shoulder in front of ring 1: 0.32 mm, needs 0.50. Lower gear.stage1.face_mm or raise motor.stack_mm.; RAU6005: only -0.1 mm of flange left outside it for the thigh screws, needs 4.0. Lower gear.stage2.od_mm or raise od_mm",
+   "round": 2,
+   "sec": 266,
+   "mass_g": 777.6,
+   "ratio": 21.82112068965517
+  },
+  {
+   "refused": "no crossed roller in analysis/buyable.json fits this machine:; RAU5005: ; disc shoulder in front of ring 1: 0.42 mm, needs 0.50. Lower gear.stage1.face_mm or raise motor.stack_mm.; RAU6005: only -0.1 mm of flange left outside it for the thigh screws, needs 4.0. Lower gear.stage2.od_mm or raise od_mm",
+   "round": 2,
+   "sec": 266,
+   "mass_g": 780.9,
+   "ratio": 21.71052631578947
+  },
+  {
+   "goal_s": 4.3,
+   "round": 2,
+   "sec": 266,
+   "mass_g": 790.7,
+   "Nm_per_kg": 177.0,
+   "length_mm": 58.09,
+   "still_copper_s": 4.33,
+   "still_switch_s": null,
+   "moving_copper_s": 6.14,
+   "moving_switch_s": null,
+   "walk_hot_C": 40.98,
+   "still_copper_s_flux_low": 3.51,
+   "fill": {
+    "0.35": {
+     "same_stack": {
+      "mass_g": 773.3,
+      "still_s": 2.18
+     },
+     "same_hold": {
+      "mass_g": 832.3,
+      "stack_mm": 21.9,
+      "length_mm": 61.5,
+      "saturated": false
+     }
+    },
+    "0.55": {
+     "same_stack": {
+      "mass_g": 808.2,
+      "still_s": 7.91
+     },
+     "same_hold": {
+      "mass_g": 768.4,
+      "stack_mm": 16.3,
+      "length_mm": 55.9,
+      "saturated": false
+     }
+    }
+   },
+   "kM": 0.3964,
+   "kT_NmA": 0.10636,
+   "V_ph_pk": 18.38,
+   "V_ph_noload": 22.23,
+   "V_ph_limit_42V": 23.04,
+   "I_phase_pk": 85.7,
+   "I_fw": 19.1,
+   "T_motor": 7.14,
+   "T_demag_Nm": 205.0,
+   "demag_margin_80C": 1.46,
+   "lobes": 4,
+   "lcm": 360,
+   "f_ring_Hz": 2777.0,
+   "knee_rad_s_ring": 21.0,
+   "f_elec_Hz": 1324.0,
+   "T_landing": 165.0,
+   "gear_sf": 1.22,
+   "gear_sf_name": "s1_contact_sun",
+   "P_walk_W": 4.48,
+   "P_iron_3000rpm_W": 41.83,
+   "P_gear_3000rpm_W": 20.76,
+   "cont_Nm": 42.0,
+   "T_shift_C": 43.0,
+   "cost": 330.0,
+   "mass_groups_g": {
+    "motor": 323.3,
+    "gear": 220.5,
+    "other": 247.0
+   },
+   "mass_split_g": {
+    "iron": 118.7,
+    "copper": 78.6,
+    "magnets": 86.4,
+    "back_iron": 39.6,
+    "sun1": 5.3,
+    "planets1": 10.5,
+    "ring1": 25.9,
+    "carrier1": 26.3,
+    "sun2": 10.2,
+    "planets2": 31.4,
+    "ring2": 34.4,
+    "carrier2": 35.9,
+    "pins_bearings": 36.6,
+    "grease_retainers": 4.0,
+    "motor_housing": 48.9,
+    "rotor_web": 18.4,
+    "winding_parts": 9.5,
+    "front_housing": 54.3,
+    "rear_cover": 13.9,
+    "output_flange": 16.1,
+    "output_bearing": 32.0,
+    "bearing_keeper": 7.9,
+    "rotor_bearings": 4.2,
+    "board": 23.1,
+    "encoders_magnets": 2.2,
+    "connectors_leads": 2.2,
+    "wire_tube": 1.4,
+    "screws_pins": 3.4,
+    "sensing_seal": 1.4,
+    "glue_varnish": 8.1
+   },
+   "motor": {
+    "type": "in",
+    "slots": 36,
+    "poles": 40,
+    "stator_od_mm": 77.21,
+    "stator_id_mm": 60.71,
+    "rotor_od_mm": 59.93,
+    "rotor_id_mm": 50.03,
+    "gap_mm": 0.39,
+    "magnet_t_mm": 3.35,
+    "magnet_arc": 0.963,
+    "magnet_shape": "parallel",
+    "magnet_grade": "N48SH",
+    "tooth_w_mm": 2.15,
+    "yoke_t_mm": 1.23,
+    "back_iron_mm": 1.6,
+    "slot_open_mm": 2.05,
+    "tip_h_mm": 0.68,
+    "tip_taper_mm": 0.78,
+    "lam": "M235-35A",
+    "lam_t_mm": 0.35,
+    "stack_mm": 18.45,
+    "magnet_len_mm": 19.45,
+    "fill": 0.45,
+    "turns": 19,
+    "parallel": 4,
+    "slot_liner_mm": 0.25,
+    "strands": 2,
+    "strand_mm": 0.404,
+    "connection": "star"
+   },
+   "gear": {
+    "kind": "planetary2",
+    "ratio": 20.792410714285715,
+    "T_peak_Nm": 140.0,
+    "material": "18CrNiMo7-6",
+    "sun_bore_mm": 6.5,
+    "stage1": {
+     "m_mm": 0.6,
+     "z_sun": 16,
+     "z_planet": 24,
+     "z_ring": 65,
+     "planets": 3,
+     "face_mm": 5.0,
+     "x_sun": 0.372,
+     "x_planet": 0.172,
+     "x_ring": 0.172,
+     "centre_mm": 12.3,
+     "od_mm": 43.506128240971755
+    },
+    "stage2": {
+     "m_mm": 0.6,
+     "z_sun": 28,
+     "z_planet": 29,
+     "z_ring": 87,
+     "planets": 5,
+     "face_mm": 6.5,
+     "x_sun": 0.276,
+     "x_planet": 0.255,
+     "x_ring": 0.255,
+     "centre_mm": 17.4,
+     "od_mm": 58.02633785790792
+    },
+    "mass_g": {
+     "sun1": 5.28,
+     "planets1": 10.46,
+     "ring1": 25.95,
+     "carrier1": 26.32,
+     "sun2": 10.2,
+     "planets2": 31.43,
+     "ring2": 34.4,
+     "carrier2": 35.85,
+     "pins_bearings": 36.59,
+     "grease_retainers": 4.02
+    },
+    "mass_total_g": 220.4997642677881,
+    "front_length_mm": 13.7,
+    "nested_od_mm": 43.506128240971755,
+    "nested_length_mm": 10.6,
+    "efficiency": 0.9425997343261829,
+    "loss_coeff": 0.05837955155367269,
+    "drag_out_Nm": 0.35226004464285715,
+    "inertia_kgm2_at_motor": 5.958293334359343e-07,
+    "sf_min": 1.221981804077189,
+    "sf_min_name": "s1_contact_sun",
+    "backlash_arcmin": 6.693668956450365,
+    "stiffness_Nm_per_rad": 59615.23021273861,
+    "sun_bore_max_mm": 6.5464
+   },
+   "demag_margin_100C": 1.48,
+   "plain": true,
+   "rival_case": {
+    "joint_speed_rad_s": 15.11,
+    "C": {
+     "windings": 176.1,
+     "housing": 166.7,
+     "gears": 187.8,
+     "rotor": 183.5
+    },
+    "heat_W": {
+     "copper_20C": 5.3,
+     "iron": 41.8,
+     "gear": 20.8
+    },
+    "continuous_Nm": 0.0,
+    "limited_by": "rotor",
+    "heat_total_W": 67.9
+   }
+  }
+ ],
+ "fine_maps": {
+  "2/353/1.5": [
+   {
+    "slot_area_mm2": 37.73777055105348,
+    "kw": 0.9330127018922187,
+    "balanced": true,
+    "unknowns": 4956,
+    "psi_hot": 0.033628365998983244,
+    "cogging_pp": 8.046503847274952,
+    "B_tooth": 1.7751788794651306,
+    "B_yoke": 1.5467874875682417,
+    "fe_h": 0.7314883720440947,
+    "fe_e": 0.0032649133177208405,
+    "iron_samples_ok": true,
+    "mag_e": 0.007261141689058959,
+    "NI": [
+     33.96399349594813,
+     169.81996747974065,
+     382.09492682941647,
+     636.8248780490275,
+     934.0098211385736,
+     1358.5597398379252
+    ],
+    "T_hot": [
+     23.94986710105036,
+     119.29980689314235,
+     263.68233600127957,
+     418.3713670089572,
+     558.3107047732549,
+     694.1846233429766
+    ],
+    "T_ark": [
+     27.980499999390073,
+     125.27158641253915,
+     267.8085503506444,
+     420.320504048598,
+     559.4279075913277,
+     697.4052400991166
+    ],
+    "pd": [
+     0.03357879167215233,
+     0.03345273980261162,
+     0.03286173364963916,
+     0.031284026008971025,
+     0.02846460865305743,
+     0.024331952188810946
+    ],
+    "pq": [
+     0.001235333445907574,
+     0.00611406277847718,
+     0.013465841860778795,
+     0.021943175707126138,
+     0.030155277722939952,
+     0.03811236713271121
+    ],
+    "Bmag_1pc": [
+     0.6732519293513274,
+     0.6628527815441378,
+     0.6533267915550602,
+     0.6348284702457719,
+     0.5941110816141124,
+     0.5009254196077624
+    ],
+    "Bmag_5pc": [
+     0.8141961389925791,
+     0.8169917940076166,
+     0.805726220643068,
+     0.7672841927429498,
+     0.6892096037054037,
+     0.6189120095672819
+    ],
+    "magnet_C": 80.0,
+    "T_cold_low": 24.839931230743403,
+    "psi_cold": 0.03479074094991053,
+    "area_mm2": {
+     "iron": 800.3077565381207,
+     "back_iron": 276.63559631570723,
+     "magnets": 382.5244525711714
+    },
+    "J_per_m": 0.003993692432633075
+   },
+   {
+    "slot_area_mm2": 37.730352205858146,
+    "kw": 0.9330127018922187,
+    "balanced": true,
+    "unknowns": 1554,
+    "psi_hot": 0.032736554153448685,
+    "cogging_pp": 0.0,
+    "B_tooth": 1.7049448831321918,
+    "B_yoke": 1.6160920328049797,
+    "fe_h": 0.6760540048421808,
+    "fe_e": 0.002620715987132601,
+    "iron_samples_ok": true,
+    "mag_e": 0.0049274731061319434,
+    "NI": [
+     33.957316985272335,
+     169.78658492636168,
+     382.0198160843138,
+     636.6996934738563,
+     933.8262170949893,
+     1358.2926794108935
+    ],
+    "T_hot": [
+     23.389845089387165,
+     116.56400169789342,
+     257.64574087006446,
+     409.02908797003795,
+     547.6026096292992,
+     685.5872894635515
+    ],
+    "T_ark": [
+     33.2648183957841,
+     128.01850946042367,
+     268.0920542467485,
+     416.69467266599736,
+     553.7891621530952,
+     690.4378443981246
+    ],
+    "pd": [
+     0.03280006331468245,
+     0.03269202186925498,
+     0.03211572878363096,
+     0.030591463789389477,
+     0.02792416219087566,
+     0.02403533073456452
+    ],
+    "pq": [
+     0.0011890704408743357,
+     0.005902230263928947,
+     0.013102902202203549,
+     0.021456664209370483,
+     0.029511778279428892,
+     0.03735313636090384
+    ],
+    "Bmag_1pc": [
+     0.666180324045561,
+     0.6718062671528953,
+     0.6563945295556486,
+     0.605830734960631,
+     0.5648619166653518,
+     0.47736006283924515
+    ],
+    "Bmag_5pc": [
+     0.7130994523119563,
+     0.7234861294681945,
+     0.7134017507435744,
+     0.7148324004290156,
+     0.6275699527336757,
+     0.5796031351356467
+    ],
+    "magnet_C": 100.0,
+    "area_mm2": {
+     "iron": 800.0828357097938,
+     "back_iron": 276.67558856089045,
+     "magnets": 382.58071067033086
+    },
+    "J_per_m": 0.003992451344588535
+   }
+  ],
+  "2/90/1.5": [
+   {
+    "slot_area_mm2": 21.1575238933768,
+    "kw": 0.9452136366029511,
+    "balanced": true,
+    "unknowns": 7080,
+    "psi_hot": 0.03909905673862544,
+    "cogging_pp": 1.9264745126054867,
+    "B_tooth": 1.41777160653827,
+    "B_yoke": 1.2746387590796626,
+    "fe_h": 0.7843489105059167,
+    "fe_e": 0.009501105908206107,
+    "iron_samples_ok": true,
+    "mag_e": 0.005789641970708075,
+    "NI": [
+     19.041771504039122,
+     95.20885752019561,
+     214.21992942044014,
+     357.03321570073354,
+     523.6487163610759,
+     761.6708601615649
+    ],
+    "T_hot": [
+     22.34817669520232,
+     111.25709891458754,
+     244.9656380485314,
+     387.1751441749783,
+     516.7124267918697,
+     641.6902330288619
+    ],
+    "T_ark": [
+     26.812932110204223,
+     115.44248870824782,
+     248.4984236103882,
+     390.3072150716778,
+     519.5305389869019,
+     645.8968722405232
+    ],
+    "pd": [
+     0.03912131930663042,
+     0.03895194271218859,
+     0.03811746783026086,
+     0.03614744391172742,
+     0.03289179753828052,
+     0.02808256893241031
+    ],
+    "pq": [
+     0.0019570909639535774,
+     0.009742319790901337,
+     0.02141452011230023,
+     0.033713387554914334,
+     0.0445288546302983,
+     0.05448437322153872
+    ],
+    "Bmag_1pc": [
+     0.7621801467437014,
+     0.7626010156367308,
+     0.7510102583361795,
+     0.7291421599932894,
+     0.6976317030071068,
+     0.6489118232364428
+    ],
+    "Bmag_5pc": [
+     0.9110551203005287,
+     0.9037974992183984,
+     0.862487472610776,
+     0.8301660400390345,
+     0.809760699954631,
+     0.7634671812207823
+    ],
+    "magnet_C": 80.0,
+    "T_cold_low": 23.730518336260488,
+    "psi_cold": 0.04152450775313423,
+    "area_mm2": {
+     "iron": 1039.1230845045516,
+     "back_iron": 234.55575423765157,
+     "magnets": 571.3214601352261
+    },
+    "J_per_m": 0.0045004451045011044
+   },
+   {
+    "slot_area_mm2": 21.155923099600088,
+    "kw": 0.9452136366029511,
+    "balanced": true,
+    "unknowns": 2166,
+    "psi_hot": 0.03871391165247598,
+    "cogging_pp": 0.0,
+    "B_tooth": 1.396739022150152,
+    "B_yoke": 1.359741055871646,
+    "fe_h": 0.7548853534801261,
+    "fe_e": 0.00883697733289371,
+    "iron_samples_ok": true,
+    "mag_e": 0.004561532654852151,
+    "NI": [
+     19.040330789640077,
+     95.20165394820039,
+     214.20372138345087,
+     357.00620230575146,
+     523.6090967151022,
+     761.6132315856031
+    ],
+    "T_hot": [
+     22.126234009588075,
+     110.17964182457352,
+     242.85197183633318,
+     384.5209555135703,
+     515.4183909760252,
+     644.6353880565887
+    ],
+    "T_ark": [
+     34.32020667896659,
+     121.80004494362906,
+     253.4716905131695,
+     394.2815568747144,
+     524.0266854164947,
+     654.998229935698
+    ],
+    "pd": [
+     0.03873573110684794,
+     0.03857763573607756,
+     0.03779143366695583,
+     0.035902359961826315,
+     0.03281190708931135,
+     0.028213593694817244
+    ],
+    "pq": [
+     0.001905303593922034,
+     0.009480866850188558,
+     0.020824393447389088,
+     0.032773259901354226,
+     0.04333199904451107,
+     0.05325887550185504
+    ],
+    "Bmag_1pc": [
+     0.7770278331148253,
+     0.7788682131326481,
+     0.769152427395697,
+     0.7537533274672824,
+     0.7160207647237535,
+     0.6456422894663569
+    ],
+    "Bmag_5pc": [
+     0.8169364496466828,
+     0.8182822160993847,
+     0.8207928864699645,
+     0.8068647703980658,
+     0.7643666243376395,
+     0.7266584233418507
+    ],
+    "magnet_C": 100.0,
+    "area_mm2": {
+     "iron": 1038.8845674676286,
+     "back_iron": 234.51254895672054,
+     "magnets": 569.5523061601621
+    },
+    "J_per_m": 0.004487710817628246
+   }
+  ],
+  "2/266/1.5": [
+   {
+    "slot_area_mm2": 21.61457857708246,
+    "kw": 0.9452136366029511,
+    "balanced": true,
+    "unknowns": 7080,
+    "psi_hot": 0.037733651611186025,
+    "cogging_pp": 0.6922230948162706,
+    "B_tooth": 1.5066067634085796,
+    "B_yoke": 1.3864517252240374,
+    "fe_h": 0.7693606511802111,
+    "fe_e": 0.009688369917615633,
+    "iron_samples_ok": true,
+    "mag_e": 0.0045216818900591605,
+    "NI": [
+     19.453120719374215,
+     97.26560359687107,
+     218.84760809295992,
+     364.74601348826656,
+     534.960819782791,
+     778.1248287749686
+    ],
+    "T_hot": [
+     22.044754512119752,
+     109.47932896012635,
+     239.1859198271585,
+     373.5245542534316,
+     493.1380840120353,
+     607.3421544030742
+    ],
+    "T_ark": [
+     26.148693808835617,
+     113.9333012668794,
+     243.87380944407744,
+     378.91790952106817,
+     499.0140893942636,
+     615.4586293987797
+    ],
+    "pd": [
+     0.037774152589931095,
+     0.037519028622518505,
+     0.036431122385637324,
+     0.03413558480335499,
+     0.030727364558041405,
+     0.026017340317972544
+    ],
+    "pq": [
+     0.0018658522262319515,
+     0.009283353170908228,
+     0.020220974863260875,
+     0.03140889945775866,
+     0.04100130472916874,
+     0.049850775415273246
+    ],
+    "Bmag_1pc": [
+     0.7617263366583776,
+     0.7591781339435301,
+     0.7521099405338869,
+     0.7262516443638398,
+     0.7026551562514891,
+     0.6348052159987101
+    ],
+    "Bmag_5pc": [
+     0.8846103118391443,
+     0.868948290582677,
+     0.851235405500304,
+     0.8179585126736622,
+     0.7951727893983476,
+     0.7576792959067454
+    ],
+    "magnet_C": 80.0,
+    "T_cold_low": 23.26514729180362,
+    "psi_cold": 0.03983250808376273,
+    "area_mm2": {
+     "iron": 881.5007873669953,
+     "back_iron": 259.5047511055727,
+     "magnets": 584.7595302577791
+    },
+    "J_per_m": 0.004926492129217986
+   },
+   {
+    "slot_area_mm2": 21.612843711473694,
+    "kw": 0.9452136366029511,
+    "balanced": true,
+    "unknowns": 2166,
+    "psi_hot": 0.03742717043429018,
+    "cogging_pp": 0.0,
+    "B_tooth": 1.4987473287101254,
+    "B_yoke": 1.4697357883786526,
+    "fe_h": 0.7456811253115614,
+    "fe_e": 0.00899778831514456,
+    "iron_samples_ok": true,
+    "mag_e": 0.003705308913503556,
+    "NI": [
+     19.451559340326327,
+     97.25779670163163,
+     218.83004257867117,
+     364.71673763111863,
+     534.9178818589739,
+     778.0623736130531
+    ],
+    "T_hot": [
+     21.85507196785778,
+     108.57499946423292,
+     237.50683067033953,
+     371.8038265249746,
+     493.39206187151007,
+     612.1184747209663
+    ],
+    "T_ark": [
+     32.60385708334312,
+     118.58753475547313,
+     246.23596775892105,
+     379.70226285200215,
+     500.1053082738632,
+     621.1221116021918
+    ],
+    "pd": [
+     0.03745213358901698,
+     0.03721209786307084,
+     0.03617827909909489,
+     0.033981058737975446,
+     0.030745657642306315,
+     0.026224053301301092
+    ],
+    "pq": [
+     0.0018065534520808207,
+     0.008987083749373584,
+     0.01958071866784717,
+     0.030434797684670487,
+     0.03981176022161732,
+     0.04867780819129981
+    ],
+    "Bmag_1pc": [
+     0.7758818412965951,
+     0.7776557747128487,
+     0.768381640760993,
+     0.7507585449629358,
+     0.6947271584551997,
+     0.6448208839110349
+    ],
+    "Bmag_5pc": [
+     0.8152416200152247,
+     0.8161711287803725,
+     0.8168226387971216,
+     0.7912077935357695,
+     0.7510315862189658,
+     0.7152176778164935
+    ],
+    "magnet_C": 100.0,
+    "area_mm2": {
+     "iron": 881.1949055730634,
+     "back_iron": 259.456950207765,
+     "magnets": 582.9517423487532
+    },
+    "J_per_m": 0.004912844099738278
+   }
+  ],
+  "2/2/1.5": [
+   {
+    "slot_area_mm2": 19.557715057694985,
+    "kw": 0.9452136366029511,
+    "balanced": true,
+    "unknowns": 7080,
+    "psi_hot": 0.0370564716209842,
+    "cogging_pp": 0.3637191669270763,
+    "B_tooth": 1.3539770511379345,
+    "B_yoke": 1.1830765534262315,
+    "fe_h": 0.7411462993463095,
+    "fe_e": 0.0035451888185024935,
+    "iron_samples_ok": true,
+    "mag_e": 0.0033804166654191493,
+    "NI": [
+     17.601943551925487,
+     88.00971775962743,
+     198.02186495916172,
+     330.0364415986029,
+     484.0534476779509,
+     704.0777420770195
+    ],
+    "T_hot": [
+     19.574079338011273,
+     97.72098457131409,
+     217.93797241721316,
+     352.5032102915186,
+     484.0026828006348,
+     617.2970465722263
+    ],
+    "T_ark": [
+     23.157497597598525,
+     101.57694133887483,
+     222.14468989647185,
+     357.01919536010473,
+     488.6171196262114,
+     623.2020172003635
+    ],
+    "pd": [
+     0.0370680265700357,
+     0.037011437319611346,
+     0.036685843162177864,
+     0.03560245333152637,
+     0.03332983751570137,
+     0.02922485258286056
+    ],
+    "pq": [
+     0.0017101648378658207,
+     0.008525520094485081,
+     0.01895026058739349,
+     0.030470589946460527,
+     0.04140879556728379,
+     0.052132072067884484
+    ],
+    "Bmag_1pc": [
+     0.7630799303970649,
+     0.7562852967003636,
+     0.7504774765500346,
+     0.7250750614557724,
+     0.6862963012596278,
+     0.6374940532077613
+    ],
+    "Bmag_5pc": [
+     0.8613957371812975,
+     0.8589897630363295,
+     0.8415423403607174,
+     0.8137357396168561,
+     0.794074685764969,
+     0.7506012593252448
+    ],
+    "magnet_C": 80.0,
+    "T_cold_low": 20.968454059242795,
+    "psi_cold": 0.03969667906263284,
+    "area_mm2": {
+     "iron": 997.1510061978913,
+     "back_iron": 232.8304974912577,
+     "magnets": 598.1054413286985
+    },
+    "J_per_m": 0.004831693360104238
+   },
+   {
+    "slot_area_mm2": 19.55622881695155,
+    "kw": 0.9452136366029511,
+    "balanced": true,
+    "unknowns": 2166,
+    "psi_hot": 0.03689994254415398,
+    "cogging_pp": 0.0,
+    "B_tooth": 1.3330071414984583,
+    "B_yoke": 1.2815174542024252,
+    "fe_h": 0.7262330473815598,
+    "fe_e": 0.003401560939461572,
+    "iron_samples_ok": true,
+    "mag_e": 0.002854921961378422,
+    "NI": [
+     17.600605935256397,
+     88.00302967628198,
+     198.00681677163448,
+     330.0113612860574,
+     484.0166632195509,
+     704.0242374102559
+    ],
+    "T_hot": [
+     19.49058905926553,
+     97.32563509157097,
+     217.1971207906118,
+     351.79062019262494,
+     484.37438075739806,
+     621.856029007871
+    ],
+    "T_ark": [
+     28.485391119458598,
+     105.46878132124422,
+     224.14184940417917,
+     357.52788058667034,
+     488.85574049973695,
+     626.8518575231043
+    ],
+    "pd": [
+     0.03691272359402742,
+     0.03686450169180995,
+     0.03656391302277064,
+     0.0355331827386885,
+     0.03335796867925082,
+     0.02944292710221457
+    ],
+    "pq": [
+     0.0016551657546955006,
+     0.008257771267663309,
+     0.01837653775486767,
+     0.029564425212026263,
+     0.04021599682359171,
+     0.050826775764956644
+    ],
+    "Bmag_1pc": [
+     0.778416708161792,
+     0.780394651826914,
+     0.7713280688942712,
+     0.7488866699843055,
+     0.7043378874317687,
+     0.644289297753998
+    ],
+    "Bmag_5pc": [
+     0.8176883846299581,
+     0.8190175701921466,
+     0.8183051855816554,
+     0.787849547200315,
+     0.7469523052872233,
+     0.7130020306594351
+    ],
+    "magnet_C": 100.0,
+    "area_mm2": {
+     "iron": 996.9272863153473,
+     "back_iron": 232.78761000342521,
+     "magnets": 596.3318890845154
+    },
+    "J_per_m": 0.004818364125904329
+   }
+  ],
+  "1/3946/1.5": [
+   {
+    "slot_area_mm2": 18.53853802190909,
+    "kw": 0.9330127018922193,
+    "balanced": true,
+    "unknowns": 4704,
+    "psi_hot": 0.034842901954965866,
+    "cogging_pp": 2.8704399857776517,
+    "B_tooth": 1.3060857498356548,
+    "B_yoke": 1.2579026219745628,
+    "fe_h": 0.723410007285276,
+    "fe_e": 0.003780084989557183,
+    "iron_samples_ok": true,
+    "mag_e": 0.0027502225558410634,
+    "NI": [
+     16.684684219718182,
+     83.42342109859091,
+     187.70269747182954,
+     312.83782911971593,
+     458.82881604225,
+     667.3873687887273
+    ],
+    "T_hot": [
+     18.306205173769726,
+     91.3559682464487,
+     203.68214624330858,
+     330.77435400464793,
+     460.2506203906503,
+     602.7108595449424
+    ],
+    "T_ark": [
+     21.905071632172223,
+     94.97521514091639,
+     207.38363745855452,
+     334.5978427889585,
+     463.6245809602027,
+     604.4757625104272
+    ],
+    "pd": [
+     0.034831307739648695,
+     0.034764691137681186,
+     0.034448625234650074,
+     0.033566187224072216,
+     0.03184440535379749,
+     0.028669523841181526
+    ],
+    "pq": [
+     0.001399795251104833,
+     0.006971470791052795,
+     0.01540935936828967,
+     0.02488979972335736,
+     0.03449593547538704,
+     0.04479643690214622
+    ],
+    "Bmag_1pc": [
+     0.7454469917928329,
+     0.7437719072878789,
+     0.7330911684073244,
+     0.7231446252764897,
+     0.6867923944540482,
+     0.6360799125662039
+    ],
+    "Bmag_5pc": [
+     0.9475704400337214,
+     0.9277164436293894,
+     0.9104301820134058,
+     0.8585038502382721,
+     0.8231325548889775,
+     0.7891041189081311
+    ],
+    "magnet_C": 80.0,
+    "T_cold_low": 19.506981673137986,
+    "psi_cold": 0.037120683919279585,
+    "area_mm2": {
+     "iron": 827.6699966899172,
+     "back_iron": 136.14930048957837,
+     "magnets": 446.74965618517797
+    },
+    "J_per_m": 0.0034796161865379358
+   },
+   {
+    "slot_area_mm2": 18.537113456464947,
+    "kw": 0.9330127018922193,
+    "balanced": true,
+    "unknowns": 1470,
+    "psi_hot": 0.03444953990205857,
+    "cogging_pp": 0.0,
+    "B_tooth": 1.2627205429691521,
+    "B_yoke": 1.3462809178507156,
+    "fe_h": 0.6837655819044488,
+    "fe_e": 0.003553590529444611,
+    "iron_samples_ok": true,
+    "mag_e": 0.002042618101485221,
+    "NI": [
+     16.683402110818456,
+     83.41701055409229,
+     187.68827374670764,
+     312.813789577846,
+     458.79355804750753,
+     667.3360844327383
+    ],
+    "T_hot": [
+     18.102416343495484,
+     90.37712365946712,
+     201.73892911167457,
+     327.97589618910484,
+     456.33309512050766,
+     599.5634285576135
+    ],
+    "T_ark": [
+     26.238826685655045,
+     98.7255764263457,
+     210.39628134487407,
+     337.3709591399016,
+     466.59565679722675,
+     608.5626561601114
+    ],
+    "pd": [
+     0.03444620468314654,
+     0.03439484366258827,
+     0.03412259231832811,
+     0.03328476416082497,
+     0.03157578102472065,
+     0.028521999755084536
+    ],
+    "pq": [
+     0.001365433362173715,
+     0.0067998169661676695,
+     0.0150305954202699,
+     0.024205710115672147,
+     0.03347110012680608,
+     0.04346523881591884
+    ],
+    "Bmag_1pc": [
+     0.7774943971110961,
+     0.777434301852012,
+     0.749533653362628,
+     0.7161314566980197,
+     0.6881344744515984,
+     0.6493716215167298
+    ],
+    "Bmag_5pc": [
+     0.8016662822721462,
+     0.8016205172407906,
+     0.8068696833509772,
+     0.813674044906133,
+     0.7528236559038332,
+     0.701658899194219
+    ],
+    "magnet_C": 100.0,
+    "area_mm2": {
+     "iron": 827.5419587526176,
+     "back_iron": 136.15559813788894,
+     "magnets": 446.7762176452611
+    },
+    "J_per_m": 0.0034789310402629035
+   }
+  ],
+  "1/3968/1.5": [
+   {
+    "slot_area_mm2": 19.339188413352918,
+    "kw": 0.9452136366029511,
+    "balanced": true,
+    "unknowns": 7080,
+    "psi_hot": 0.04343665529478424,
+    "cogging_pp": 0.7812932391199756,
+    "B_tooth": 1.7024814873164615,
+    "B_yoke": 1.4607144844560438,
+    "fe_h": 0.9993675761839722,
+    "fe_e": 0.005494265813775303,
+    "iron_samples_ok": true,
+    "mag_e": 0.0021543190830915914,
+    "NI": [
+     17.40526957201763,
+     87.02634786008815,
+     195.80928268519835,
+     326.34880447533055,
+     478.6449132304848,
+     696.2107828807052
+    ],
+    "T_hot": [
+     22.723618071901097,
+     113.18490823989393,
+     250.41840401403584,
+     402.5321103214987,
+     553.7026510204203,
+     715.4155879551644
+    ],
+    "T_ark": [
+     26.42293605365182,
+     116.90870230667463,
+     254.07332786888753,
+     406.10277297549845,
+     558.0825456425288,
+     720.4850136289881
+    ],
+    "pd": [
+     0.043518655806847814,
+     0.043352735894751,
+     0.04262964461813119,
+     0.041114711703290154,
+     0.03856043284664851,
+     0.034252825224136654
+    ],
+    "pq": [
+     0.0013212786449976269,
+     0.006621397512236348,
+     0.014840052681499995,
+     0.024229508335039604,
+     0.03384812562690617,
+     0.04425085897926679
+    ],
+    "Bmag_1pc": [
+     0.20831996937009312,
+     0.2165806559768227,
+     0.2089763102682856,
+     0.20782794761088708,
+     0.1809477445361596,
+     0.12031052924734703
+    ],
+    "Bmag_5pc": [
+     0.3220311394114538,
+     0.31434889300779156,
+     0.31148479734206264,
+     0.29685758147096697,
+     0.2774859555229848,
+     0.25988945201680913
+    ],
+    "magnet_C": 80.0,
+    "T_cold_low": 23.59572850206203,
+    "psi_cold": 0.04511050007503146,
+    "area_mm2": {
+     "iron": 912.8923561904386,
+     "back_iron": 133.1041084846592,
+     "magnets": 574.4974579205475
+    },
+    "J_per_m": 0.004483765635826924
+   },
+   {
+    "slot_area_mm2": 19.33764857053702,
+    "kw": 0.9452136366029511,
+    "balanced": true,
+    "unknowns": 2166,
+    "psi_hot": 0.04221487912314022,
+    "cogging_pp": 0.0,
+    "B_tooth": 1.639411424676153,
+    "B_yoke": 1.4983622106842507,
+    "fe_h": 0.9334670647707686,
+    "fe_e": 0.004752687461229478,
+    "iron_samples_ok": true,
+    "mag_e": 0.0017977453899230454,
+    "NI": [
+     17.403883713483317,
+     87.01941856741658,
+     195.79369177668733,
+     326.3228196278122,
+     478.6068021207912,
+     696.1553485393326
+    ],
+    "T_hot": [
+     22.055808568302005,
+     109.80228343604142,
+     242.71318321136448,
+     389.9938346105399,
+     536.8813700314699,
+     694.5070926242983
+    ],
+    "T_ark": [
+     31.267105643213778,
+     118.74960865092847,
+     251.0574075762431,
+     397.6011842050791,
+     544.1653741226486,
+     702.4989395231437
+    ],
+    "pd": [
+     0.04224307809950622,
+     0.04206045242303179,
+     0.0413212467008711,
+     0.03983722162564336,
+     0.037391958468653445,
+     0.033254411489308494
+    ],
+    "pq": [
+     0.0013268066374974717,
+     0.006654036014672926,
+     0.014859418785250721,
+     0.024130593343899262,
+     0.0335515721350315,
+     0.04374881494980687
+    ],
+    "Bmag_1pc": [
+     0.19194587099262864,
+     0.18074886259307488,
+     0.15636710565437226,
+     0.12304430415478826,
+     0.07935542412804232,
+     0.0035256488667506775
+    ],
+    "Bmag_5pc": [
+     0.23047013051247123,
+     0.23386695698610777,
+     0.2374696498138924,
+     0.23774054438378164,
+     0.22361905914366217,
+     0.20178681202169968
+    ],
+    "magnet_C": 100.0,
+    "area_mm2": {
+     "iron": 912.7988615336988,
+     "back_iron": 133.09236207688446,
+     "magnets": 574.4467586532778
+    },
+    "J_per_m": 0.00448238739252062
+   }
+  ],
+  "2/704/1.5": [
+   {
+    "slot_area_mm2": 21.085007043531892,
+    "kw": 0.9452136366029511,
+    "balanced": true,
+    "unknowns": 7080,
+    "psi_hot": 0.04724907484467285,
+    "cogging_pp": 1.9475968165489501,
+    "B_tooth": 1.9336529319616071,
+    "B_yoke": 1.6815788715174642,
+    "fe_h": 1.6872923196766174,
+    "fe_e": 0.0032883145333272136,
+    "iron_samples_ok": true,
+    "mag_e": 0.002384492222363468,
+    "NI": [
+     18.9765063391787,
+     94.8825316958935,
+     213.4856963157604,
+     355.80949385960065,
+     521.8539243274143,
+     759.060253567148
+    ],
+    "T_hot": [
+     26.895816207588197,
+     134.26263135352838,
+     298.2169461761134,
+     471.6896135455148,
+     625.0855573320586,
+     762.2408346839527
+    ],
+    "T_ark": [
+     31.67357564015464,
+     138.9969236884848,
+     303.0504786158823,
+     476.46247923839667,
+     630.6047398209378,
+     776.5843686774036
+    ],
+    "pd": [
+     0.04724406014971501,
+     0.047168018866335835,
+     0.04656314237481427,
+     0.04418934117701756,
+     0.03992723686279918,
+     0.033473005210581455
+    ],
+    "pq": [
+     0.0019763992701286996,
+     0.00984846257179631,
+     0.021781647533434333,
+     0.03429824528497186,
+     0.045401084864511436,
+     0.055527165524837274
+    ],
+    "Bmag_1pc": [
+     0.24517035798094994,
+     0.23006899083514176,
+     0.22361941336439722,
+     0.1964117136453324,
+     0.166862271588676,
+     0.11128285267289738
+    ],
+    "Bmag_5pc": [
+     0.30505879762428784,
+     0.30788899862715025,
+     0.30775784874408546,
+     0.2946784056728199,
+     0.2777230184944983,
+     0.26689127930888645
+    ],
+    "magnet_C": 80.0,
+    "T_cold_low": 28.70228563226685,
+    "psi_cold": 0.05041573283146371,
+    "area_mm2": {
+     "iron": 915.2338153818345,
+     "back_iron": 131.51622778775587,
+     "magnets": 571.8633097464283
+    },
+    "J_per_m": 0.0036007793519191645
+   },
+   {
+    "slot_area_mm2": 21.083343409413022,
+    "kw": 0.9452136366029511,
+    "balanced": true,
+    "unknowns": 2166,
+    "psi_hot": 0.044292519711137346,
+    "cogging_pp": 0.0,
+    "B_tooth": 1.7780801900876555,
+    "B_yoke": 1.7229711153598455,
+    "fe_h": 1.4399396937327587,
+    "fe_e": 0.0027688282832018457,
+    "iron_samples_ok": true,
+    "mag_e": 0.0018345384983181712,
+    "NI": [
+     18.97500906847172,
+     94.8750453423586,
+     213.46885202030685,
+     355.78142003384477,
+     521.8127493829724,
+     759.0003627388688
+    ],
+    "T_hot": [
+     25.20621231757643,
+     125.89067060624178,
+     280.8705208354654,
+     447.7682097165731,
+     597.2395909423933,
+     732.954115179401
+    ],
+    "T_ark": [
+     37.694797219146025,
+     137.58515771865888,
+     291.2956518539958,
+     457.1235329341728,
+     604.4997288249451,
+     745.8734398238907
+    ],
+    "pd": [
+     0.04427966670374927,
+     0.044230341832587144,
+     0.04385815825544841,
+     0.041951620152431215,
+     0.038151590562490144,
+     0.03218944949005122
+    ],
+    "pq": [
+     0.0019372949155833917,
+     0.009639711643208038,
+     0.021458166475733405,
+     0.033994447868246375,
+     0.044963878744223446,
+     0.05503419223741595
+    ],
+    "Bmag_1pc": [
+     0.19999352276387958,
+     0.1756622372544583,
+     0.14369332600649803,
+     0.10463364075098938,
+     0.07095737554243287,
+     0.02156173876760953
+    ],
+    "Bmag_5pc": [
+     0.25407457806307593,
+     0.245770285001851,
+     0.2521347303383866,
+     0.2643177827412188,
+     0.2506977849099863,
+     0.224823599762241
+    ],
+    "magnet_C": 100.0,
+    "area_mm2": {
+     "iron": 914.7261533493775,
+     "back_iron": 131.50223743574355,
+     "magnets": 571.802476429454
+    },
+    "J_per_m": 0.0035993324547357974
+   }
+  ],
+  "1/1626/1.5": [
+   {
+    "slot_area_mm2": 18.916988811043485,
+    "kw": 0.9452136366029511,
+    "balanced": true,
+    "unknowns": 7080,
+    "psi_hot": 0.04569667370185019,
+    "cogging_pp": 0.937311488958918,
+    "B_tooth": 1.874439169063528,
+    "B_yoke": 1.687878316964272,
+    "fe_h": 1.509566334996979,
+    "fe_e": 0.0029268389565410384,
+    "iron_samples_ok": true,
+    "mag_e": 0.002378110766359184,
+    "NI": [
+     17.025289929939138,
+     85.12644964969569,
+     191.5345117118153,
+     319.22418618635885,
+     468.1954730733263,
+     681.0115971975655
+    ],
+    "T_hot": [
+     23.333722843791314,
+     116.57712461303302,
+     260.9982887932299,
+     423.64307413307193,
+     580.8807751552622,
+     739.7810887440746
+    ],
+    "T_ark": [
+     27.81615399032963,
+     121.01617944996046,
+     265.26030481126406,
+     427.54120476916535,
+     585.2858661827013,
+     741.7614479929794
+    ],
+    "pd": [
+     0.045684435604938387,
+     0.045648610622887165,
+     0.045422325626957236,
+     0.044236735233438185,
+     0.041356001112259635,
+     0.0362099114409775
+    ],
+    "pq": [
+     0.0016430628639197095,
+     0.008204315344194678,
+     0.01832558734090209,
+     0.02962458083427253,
+     0.04053511048749549,
+     0.05111801237756462
+    ],
+    "Bmag_1pc": [
+     0.22117878540832914,
+     0.2165982465922758,
+     0.20025310248909153,
+     0.17777571781308085,
+     0.1609833018757848,
+     0.1317205072503293
+    ],
+    "Bmag_5pc": [
+     0.295485348345725,
+     0.29531021232036575,
+     0.2957168284728281,
+     0.2880171520782041,
+     0.27303382204531,
+     0.2628285670950564
+    ],
+    "magnet_C": 80.0,
+    "T_cold_low": 24.95960627638489,
+    "psi_cold": 0.04887704873483961,
+    "area_mm2": {
+     "iron": 831.6898493960134,
+     "back_iron": 141.7731640801847,
+     "magnets": 571.4272721484531
+    },
+    "J_per_m": 0.003637650639631348
+   },
+   {
+    "slot_area_mm2": 18.915502364560044,
+    "kw": 0.9452136366029511,
+    "balanced": true,
+    "unknowns": 2166,
+    "psi_hot": 0.04283030510704656,
+    "cogging_pp": 0.0,
+    "B_tooth": 1.7252745025176832,
+    "B_yoke": 1.7180245079266323,
+    "fe_h": 1.2875462685141277,
+    "fe_e": 0.002462800160510555,
+    "iron_samples_ok": true,
+    "mag_e": 0.0018557476982989775,
+    "NI": [
+     17.02395212810404,
+     85.1197606405202,
+     191.51946144117045,
+     319.1991024019507,
+     468.15868352286105,
+     680.9580851241616
+    ],
+    "T_hot": [
+     21.86624670588867,
+     109.26457994907815,
+     244.92060282081127,
+     398.97838855245953,
+     549.9722008142354,
+     704.8377309314195
+    ],
+    "T_ark": [
+     33.07065985610757,
+     120.27854758655181,
+     255.18446521854295,
+     408.4935548602682,
+     559.2505528254754,
+     711.7524382934616
+    ],
+    "pd": [
+     0.042814669866994275,
+     0.04278856798424162,
+     0.04262762662652332,
+     0.04166452699377654,
+     0.03915853179494136,
+     0.03450225725238795
+    ],
+    "pq": [
+     0.001611228180601471,
+     0.008036725769166564,
+     0.017977058459162244,
+     0.029161532929103617,
+     0.0399669165745899,
+     0.050559219457226
+    ],
+    "Bmag_1pc": [
+     0.18076329622980492,
+     0.16410512325584564,
+     0.12811712431062858,
+     0.09393989662849614,
+     0.057520846712695195,
+     0.01968401909010578
+    ],
+    "Bmag_5pc": [
+     0.2391210773026533,
+     0.22694861428060056,
+     0.23743355422056667,
+     0.23727280219434388,
+     0.24697280941174193,
+     0.22363454012250936
+    ],
+    "magnet_C": 100.0,
+    "area_mm2": {
+     "iron": 831.2566547857103,
+     "back_iron": 141.75808262225377,
+     "magnets": 571.3664852160123
+    },
+    "J_per_m": 0.0036361929035571175
+   }
+  ],
+  "2/1056/1.5": [
+   {
+    "slot_area_mm2": 18.14908675990104,
+    "kw": 0.9452136366029511,
+    "balanced": true,
+    "unknowns": 7080,
+    "psi_hot": 0.04746996912122865,
+    "cogging_pp": 0.34035554017689584,
+    "B_tooth": 1.945098740556887,
+    "B_yoke": 1.641240228469282,
+    "fe_h": 1.5043797555717524,
+    "fe_e": 0.002944180277128179,
+    "iron_samples_ok": true,
+    "mag_e": 0.0025834568879830825,
+    "NI": [
+     16.334178083910935,
+     81.67089041955467,
+     183.75950344399803,
+     306.26583907333,
+     449.1898973075507,
+     653.3671233564373
+    ],
+    "T_hot": [
+     23.25721598744574,
+     116.17830309708336,
+     259.927907233068,
+     423.68344151123847,
+     588.391115247465,
+     765.7755956413673
+    ],
+    "T_ark": [
+     28.010615658359725,
+     120.88207089800645,
+     264.46087020668244,
+     428.31537038828185,
+     593.3351143862988,
+     769.5704675197007
+    ],
+    "pd": [
+     0.047461251428283696,
+     0.04741726315633365,
+     0.047150016255219654,
+     0.04611281958980249,
+     0.04366313065471032,
+     0.039068162868244334
+    ],
+    "pq": [
+     0.0014771024845063787,
+     0.007372181067456593,
+     0.016429225098641708,
+     0.026678624258875447,
+     0.03702353994921279,
+     0.04808155740712403
+    ],
+    "Bmag_1pc": [
+     0.2258371046834623,
+     0.22267514541528152,
+     0.21364445227346818,
+     0.19315006470408022,
+     0.16681983502738912,
+     0.13502204582929755
+    ],
+    "Bmag_5pc": [
+     0.3004920999401858,
+     0.2993626911502217,
+     0.30082475714248996,
+     0.30229094875992923,
+     0.2923318346471543,
+     0.2719175339955622
+    ],
+    "magnet_C": 80.0,
+    "T_cold_low": 24.81943827438785,
+    "psi_cold": 0.050647290876518355,
+    "area_mm2": {
+     "iron": 883.667119168467,
+     "back_iron": 201.58229026341726,
+     "magnets": 590.0670633409109
+    },
+    "J_per_m": 0.004262585318597657
+   },
+   {
+    "slot_area_mm2": 18.147650504844485,
+    "kw": 0.9452136366029511,
+    "balanced": true,
+    "unknowns": 2166,
+    "psi_hot": 0.04448781332504009,
+    "cogging_pp": 0.0,
+    "B_tooth": 1.788389145713535,
+    "B_yoke": 1.6968033263142452,
+    "fe_h": 1.2844040239165428,
+    "fe_e": 0.0024726929548408603,
+    "iron_samples_ok": true,
+    "mag_e": 0.0019908715442263935,
+    "NI": [
+     16.33288545436004,
+     81.6644272718002,
+     183.74496136155042,
+     306.24160226925073,
+     449.15434999490105,
+     653.3154181744015
+    ],
+    "T_hot": [
+     21.791599358560703,
+     108.8912890498086,
+     244.23643769439633,
+     401.1141704850484,
+     560.7873709963649,
+     734.589165718823
+    ],
+    "T_ark": [
+     34.010510167333734,
+     120.84985458583584,
+     255.2914806266016,
+     411.6508468455153,
+     571.006222581924,
+     741.4870067939765
+    ],
+    "pd": [
+     0.04447387127737733,
+     0.04444664288054105,
+     0.04430714469385608,
+     0.043659882427555224,
+     0.0416180147576389,
+     0.03748006681425692
+    ],
+    "pq": [
+     0.0014532115297133188,
+     0.007238684347264638,
+     0.01618558869877073,
+     0.02651712939286393,
+     0.036905630263326925,
+     0.047862146527713846
+    ],
+    "Bmag_1pc": [
+     0.19519398089672943,
+     0.17906057648349838,
+     0.14419646025465235,
+     0.11098361064333748,
+     0.0723415231300806,
+     0.036178904485780594
+    ],
+    "Bmag_5pc": [
+     0.23929767322721135,
+     0.24291340777434528,
+     0.24491989444822598,
+     0.2519297708902779,
+     0.25388881257562107,
+     0.23771817184966562
+    ],
+    "magnet_C": 100.0,
+    "area_mm2": {
+     "iron": 883.336372523188,
+     "back_iron": 201.56001013852207,
+     "magnets": 590.0018454723604
+    },
+    "J_per_m": 0.00426089585246495
+   }
+  ]
+ }
+}

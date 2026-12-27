@@ -1,0 +1,141 @@
+{
+ "group": "CubeMars",
+ "results": {
+  "kM": {
+   "predicted": 0.2690714916807179,
+   "low": 0.25127300143792464,
+   "high": 0.3037386729455096,
+   "target": 0.23724681241272771,
+   "target_kind": "published",
+   "spent": false
+  },
+  "kT": {
+   "predicted": 0.27351449303735087,
+   "low": 0.26051218616168537,
+   "high": 0.2895999026672884,
+   "target": 0.27565588602458685,
+   "target_kind": "published",
+   "spent": false
+  },
+  "R_LL": {
+   "predicted": 1.3772673660057497,
+   "low": 1.147944022458708,
+   "high": 1.6328447974680578,
+   "target": 1.8,
+   "target_kind": "published",
+   "spent": false
+  },
+  "L_LL": {
+   "predicted": 0.0010600131266787808,
+   "low": 0.0009852026110224081,
+   "high": 0.0011200374194789546,
+   "target": 0.0011,
+   "target_kind": "published",
+   "spent": false
+  },
+  "T_at_Ipk": {
+   "predicted": 4.145632078127667,
+   "low": 3.944691115460178,
+   "high": 4.437490326120472,
+   "target": 4.6368,
+   "target_kind": "computed by others",
+   "spent": false
+  },
+  "J_kgcm2": {
+   "predicted": 0.817927657722835,
+   "low": 0.7748494332169573,
+   "high": 0.854564092859889,
+   "target": 0.65,
+   "target_kind": "published",
+   "spent": false
+  },
+  "mass_g": {
+   "predicted": 203.97739179941166,
+   "low": 191.4998427412018,
+   "high": 217.41112025584857,
+   "target": 315,
+   "target_kind": "published",
+   "spent": false
+  },
+  "cogging_pp": {
+   "predicted": 0.013281949267094932,
+   "low": 0.0,
+   "high": 0.0,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "sat_ratio": {
+   "predicted": 0.7655391028814809,
+   "low": 0.7582539412807714,
+   "high": 0.7775296861117625,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "turns_eff": {
+   "predicted": 25,
+   "low": 25.0,
+   "high": 25.0,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "B_tooth": {
+   "predicted": 1.3842767156586664,
+   "low": 1.3721937644109914,
+   "high": 1.4000925157745625,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "copper_g": {
+   "predicted": 67.99090283134403,
+   "low": 55.918733611734154,
+   "high": 81.29197355534974,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "magnet_g": {
+   "predicted": 24.421579053092064,
+   "low": 22.645845046663638,
+   "high": 25.580419214864982,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "TI": {
+   "I_A": [
+    2.8284271247461903,
+    5.656854249492381,
+    8.485281374238571,
+    11.313708498984761,
+    14.142135623730951,
+    16.970562748477143,
+    19.79898987322333
+   ],
+   "outside_Nm": [
+    0.7174,
+    1.4334,
+    2.1427,
+    2.8324,
+    3.4851,
+    4.0889,
+    4.6368
+   ],
+   "ours_Nm": [
+    0.7609880760652321,
+    1.5136316503211389,
+    2.144134043249933,
+    2.774414992507684,
+    3.3014489703002545,
+    3.723540524213961,
+    4.145632078127667
+   ]
+  }
+ },
+ "note": "second-code check as well: the IEEJ committee solved this motor by FE. kT from Kv 30; mass is the housed motor",
+ "thermal_error": null,
+ "seconds": 12.8
+}

@@ -1,0 +1,54 @@
+{
+ "stack_mm": 12.0,
+ "rows": [
+  {
+   "variant": "base",
+   "k3D_no_load": 0.988895,
+   "k3D_peak_d_axis": 0.825512,
+   "k3D_peak_torque": 0.852275,
+   "dofs": 108199,
+   "layers": 14
+  },
+  {
+   "variant": "finer cross-section (h 2)",
+   "k3D_no_load": 0.988912,
+   "k3D_peak_d_axis": 0.826158,
+   "k3D_peak_torque": 0.852218,
+   "dofs": 153613,
+   "layers": 14
+  },
+  {
+   "variant": "finer along the stack (q 0.6)",
+   "k3D_no_load": 0.988875,
+   "k3D_peak_d_axis": 0.825549,
+   "k3D_peak_torque": 0.852289,
+   "dofs": 138047,
+   "layers": 18
+  },
+  {
+   "variant": "end air 20 mm, not 12",
+   "k3D_no_load": 0.988897,
+   "k3D_peak_d_axis": 0.820544,
+   "k3D_peak_torque": 0.852225,
+   "dofs": 130585,
+   "layers": 17
+  },
+  {
+   "variant": "steel tolerance 5e-4, linear 1e-4",
+   "k3D_no_load": 0.98889,
+   "k3D_peak_d_axis": 0.825361,
+   "k3D_peak_torque": 0.852276,
+   "dofs": 108199,
+   "layers": 14
+  },
+  {
+   "variant": "magnets at 80 C",
+   "k3D_no_load": 0.987341,
+   "k3D_peak_d_axis": 0.821605,
+   "k3D_peak_torque": 0.852164,
+   "dofs": 108199,
+   "layers": 14
+  }
+ ],
+ "seconds": 467.655
+}

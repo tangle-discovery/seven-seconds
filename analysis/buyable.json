@@ -1,0 +1,4545 @@
+{
+ "_about": "Real buyable parts for a knee inside 80 mm by 70 mm. Each number says what it is. Prices are list prices read on 24 December 2026. 'not on file' means looked for and not found.",
+ "written": "2026-12-24T04:25Z",
+ "board": {
+  "_what": "Board mass from area and parts. knee/cost.py board_mass() reads this table; change it here.",
+  "outline_mm": {
+   "D": {
+    "value": 74,
+    "unit": "mm",
+    "kind": "assumed",
+    "why": "inside of an 80 mm housing with a 3 mm wall",
+    "low": 60,
+    "high": 76,
+    "settle": "cad"
+   },
+   "d": {
+    "value": 12,
+    "unit": "mm",
+    "kind": "assumed",
+    "why": "clears the wire tube and rotor hub",
+    "low": 8,
+    "high": 30,
+    "settle": "cad"
+   }
+  },
+  "thickness_mm": {
+   "value": 1.2,
+   "unit": "mm",
+   "kind": "assumed",
+   "why": "six layers",
+   "low": 1.0,
+   "high": 1.6
+  },
+  "laminate_g_cm3": {
+   "value": 1.85,
+   "unit": "g/cm3",
+   "kind": "assumed",
+   "why": "FR-4 handbook"
+  },
+  "copper_um": {
+   "value": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70
+   ],
+   "unit": "um",
+   "kind": "assumed",
+   "why": "2 oz on six layers for 60 to 100 A phase current"
+  },
+  "copper_cover": {
+   "value": 0.6,
+   "unit": "fraction",
+   "kind": "assumed",
+   "why": "filled planes",
+   "low": 0.45,
+   "high": 0.75
+  },
+  "parts": [
+   [
+    "STM32G431",
+    1
+   ],
+   [
+    "DRV8353RS",
+    1
+   ],
+   [
+    "ISC016N08NM8",
+    12
+   ],
+   [
+    "CSS2H-2512",
+    3
+   ],
+   [
+    "GRM32",
+    25
+   ],
+   [
+    "BSZ075N08NS5",
+    3
+   ],
+   [
+    "BSS138",
+    1
+   ],
+   [
+    "BAS116",
+    1
+   ],
+   [
+    "TCAN3414",
+    1
+   ],
+   [
+    "MA732",
+    1
+   ],
+   [
+    "IPS2550",
+    1
+   ],
+   [
+    "ADS1220",
+    1
+   ],
+   [
+    "XT30PW22",
+    2
+   ],
+   [
+    "NTC250",
+    3
+   ],
+   [
+    "SM04B-GHS",
+    1
+   ]
+  ],
+  "small_parts_g": {
+   "value": 0.7,
+   "unit": "g",
+   "kind": "assumed",
+   "why": "about 90 resistors, small capacitors, a 4 mm inductor, TVS diode",
+   "low": 0.4,
+   "high": 1.2
+  },
+  "solder_g": {
+   "value": 0.6,
+   "unit": "g",
+   "kind": "assumed",
+   "why": "paste volume 1100 mm2 of pads by 0.12 mm by half metal, 4 g/cm3 plus hand joints",
+   "low": 0.4,
+   "high": 1.0
+  },
+  "result_g": {
+   "value": 28.3,
+   "unit": "g",
+   "kind": "computed",
+   "source": "this table: laminate 9.3, copper 9.5, listed parts 8.2, small parts 0.7, solder 0.6"
+  }
+ },
+ "wires": [
+  {
+   "id": "bus_wire",
+   "part": "silicone or PTFE wire, 18 AWG",
+   "g_per_m": {
+    "value": 9.5,
+    "unit": "g/m",
+    "kind": "assumed",
+    "why": "0.82 mm2 copper is 7.3 g/m plus jacket",
+    "low": 8.5,
+    "high": 11,
+    "settle": "weigh a metre"
+   },
+   "use": "bus tails if no board plug"
+  },
+  {
+   "id": "phase_wire",
+   "part": "the winding's own ends, sleeved, soldered to the board",
+   "g_per_m": {
+    "value": null,
+    "unit": "g/m",
+    "kind": "computed",
+    "source": "count in the winding"
+   },
+   "use": "no joint, no terminal"
+  },
+  {
+   "id": "sleeve",
+   "part": "polyimide sleeve 1.5 mm",
+   "g_per_m": {
+    "value": 0.6,
+    "unit": "g/m",
+    "kind": "assumed",
+    "why": "wall 0.05",
+    "low": 0.4,
+    "high": 1.0
+   },
+   "use": "lead insulation"
+  }
+ ],
+ "items": [
+  {
+   "id": "RAU3005",
+   "group": "output_bearing",
+   "part": "RAU3005C0",
+   "maker": "THK",
+   "dims_mm": {
+    "d": 30,
+    "D": 41,
+    "B": 5,
+    "pitch": 34.7,
+    "r_min": 0.15
+   },
+   "mass": {
+    "value": 21,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://thk.ru/cataloguespdf/389E_RAU.pdf p.4 (copy of THK catalogue 389E); part confirmed at https://store-na.thk.com/Product/rau5005c0 (0.07 lb)"
+   },
+   "link": "https://www.thk.com/us/en/products/cross_roller_ring/cross_roller_ring/rau/rau/",
+   "use": "output, thin 5 mm type",
+   "rating": {
+    "C_N": {
+     "value": 1890,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://thk.ru/cataloguespdf/389E_RAU.pdf p.4 (copy of THK catalogue 389E); part confirmed at https://store-na.thk.com/Product/rau5005c0 (0.07 lb)"
+    },
+    "C0_N": {
+     "value": 2140,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://thk.ru/cataloguespdf/389E_RAU.pdf p.4 (copy of THK catalogue 389E); part confirmed at https://store-na.thk.com/Product/rau5005c0 (0.07 lb)"
+    }
+   },
+   "notes": "No seals offered in the 5 mm wide series. Radial clearance only C0 (positive, no preload), so preload has to come from the fit or not at all. That clearance is output wobble."
+  },
+  {
+   "id": "RAU4005",
+   "group": "output_bearing",
+   "part": "RAU4005C0",
+   "maker": "THK",
+   "dims_mm": {
+    "d": 40,
+    "D": 51,
+    "B": 5,
+    "pitch": 44.7,
+    "r_min": 0.15
+   },
+   "mass": {
+    "value": 27,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://thk.ru/cataloguespdf/389E_RAU.pdf p.4 (copy of THK catalogue 389E); part confirmed at https://store-na.thk.com/Product/rau5005c0 (0.07 lb)"
+   },
+   "link": "https://www.thk.com/us/en/products/cross_roller_ring/cross_roller_ring/rau/rau/",
+   "use": "output, thin 5 mm type",
+   "rating": {
+    "C_N": {
+     "value": 2140,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://thk.ru/cataloguespdf/389E_RAU.pdf p.4 (copy of THK catalogue 389E); part confirmed at https://store-na.thk.com/Product/rau5005c0 (0.07 lb)"
+    },
+    "C0_N": {
+     "value": 2740,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://thk.ru/cataloguespdf/389E_RAU.pdf p.4 (copy of THK catalogue 389E); part confirmed at https://store-na.thk.com/Product/rau5005c0 (0.07 lb)"
+    }
+   },
+   "notes": "No seals offered in the 5 mm wide series. Radial clearance only C0 (positive, no preload), so preload has to come from the fit or not at all. That clearance is output wobble."
+  },
+  {
+   "id": "RAU5005",
+   "group": "output_bearing",
+   "part": "RAU5005C0",
+   "maker": "THK",
+   "dims_mm": {
+    "d": 50,
+    "D": 61,
+    "B": 5,
+    "pitch": 54.7,
+    "r_min": 0.15
+   },
+   "mass": {
+    "value": 32,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://thk.ru/cataloguespdf/389E_RAU.pdf p.4 (copy of THK catalogue 389E); part confirmed at https://store-na.thk.com/Product/rau5005c0 (0.07 lb)"
+   },
+   "link": "https://www.thk.com/us/en/products/cross_roller_ring/cross_roller_ring/rau/rau/",
+   "use": "output, thin 5 mm type",
+   "price": {
+    "1": {
+     "value": 237.35,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.motion.com/products/sku/18949320"
+    },
+    "1_kr": {
+     "value": 179.32,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://wowtoolz.com/products/eb-1000014919"
+    }
+   },
+   "rating": {
+    "C_N": {
+     "value": 2430,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://thk.ru/cataloguespdf/389E_RAU.pdf p.4 (copy of THK catalogue 389E); part confirmed at https://store-na.thk.com/Product/rau5005c0 (0.07 lb)"
+    },
+    "C0_N": {
+     "value": 3490,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://thk.ru/cataloguespdf/389E_RAU.pdf p.4 (copy of THK catalogue 389E); part confirmed at https://store-na.thk.com/Product/rau5005c0 (0.07 lb)"
+    }
+   },
+   "notes": "No seals offered in the 5 mm wide series. Radial clearance only C0 (positive, no preload), so preload has to come from the fit or not at all. That clearance is output wobble."
+  },
+  {
+   "id": "RAU6005",
+   "group": "output_bearing",
+   "part": "RAU6005C0",
+   "maker": "THK",
+   "dims_mm": {
+    "d": 60,
+    "D": 71,
+    "B": 5,
+    "pitch": 64.7,
+    "r_min": 0.15
+   },
+   "mass": {
+    "value": 38,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://thk.ru/cataloguespdf/389E_RAU.pdf p.4 (copy of THK catalogue 389E); part confirmed at https://store-na.thk.com/Product/rau5005c0 (0.07 lb)"
+   },
+   "link": "https://www.thk.com/us/en/products/cross_roller_ring/cross_roller_ring/rau/rau/",
+   "use": "output, thin 5 mm type",
+   "rating": {
+    "C_N": {
+     "value": 2630,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://thk.ru/cataloguespdf/389E_RAU.pdf p.4 (copy of THK catalogue 389E); part confirmed at https://store-na.thk.com/Product/rau5005c0 (0.07 lb)"
+    },
+    "C0_N": {
+     "value": 4090,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://thk.ru/cataloguespdf/389E_RAU.pdf p.4 (copy of THK catalogue 389E); part confirmed at https://store-na.thk.com/Product/rau5005c0 (0.07 lb)"
+    }
+   },
+   "notes": "No seals offered in the 5 mm wide series. Radial clearance only C0 (positive, no preload), so preload has to come from the fit or not at all. That clearance is output wobble."
+  },
+  {
+   "id": "CRBT305A",
+   "group": "output_bearing",
+   "part": "CRBT305A",
+   "maker": "IKO (Nippon Thompson)",
+   "dims_mm": {
+    "d": 30,
+    "D": 41,
+    "B": 5,
+    "r_min": 0.15,
+    "shoulder_shaft": 32.5,
+    "shoulder_housing": 37
+   },
+   "mass": {
+    "value": 20.7,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.ikont.co.jp/sites/english/static/product/newproduct/pdf/CAT-2957E_CRBT105A.pdf"
+   },
+   "link": "https://www.ikont.co.jp/sites/english/static/product/newproduct/pdf/CAT-2957E_CRBT105A.pdf",
+   "use": "output, the one a published teardown found inside the Unitree G1 knee",
+   "rating": {
+    "C_N": {
+     "value": 1770,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.ikont.co.jp/sites/english/static/product/newproduct/pdf/CAT-2957E_CRBT105A.pdf"
+    },
+    "C0_N": {
+     "value": 1970,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.ikont.co.jp/sites/english/static/product/newproduct/pdf/CAT-2957E_CRBT105A.pdf"
+    }
+   },
+   "notes": "No oil hole, packed with grease, open (no seals)."
+  },
+  {
+   "id": "CRBT405A",
+   "group": "output_bearing",
+   "part": "CRBT405A",
+   "maker": "IKO (Nippon Thompson)",
+   "dims_mm": {
+    "d": 40,
+    "D": 51,
+    "B": 5,
+    "r_min": 0.15,
+    "shoulder_shaft": 42.5,
+    "shoulder_housing": 47
+   },
+   "mass": {
+    "value": 26.5,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.ikont.co.jp/sites/english/static/product/newproduct/pdf/CAT-2957E_CRBT105A.pdf"
+   },
+   "link": "https://www.ikont.co.jp/sites/english/static/product/newproduct/pdf/CAT-2957E_CRBT105A.pdf",
+   "use": "output, the one a published teardown found inside the Unitree G1 knee",
+   "rating": {
+    "C_N": {
+     "value": 2000,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.ikont.co.jp/sites/english/static/product/newproduct/pdf/CAT-2957E_CRBT105A.pdf"
+    },
+    "C0_N": {
+     "value": 2520,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.ikont.co.jp/sites/english/static/product/newproduct/pdf/CAT-2957E_CRBT105A.pdf"
+    }
+   },
+   "notes": "No oil hole, packed with grease, open (no seals)."
+  },
+  {
+   "id": "CRBT505A",
+   "group": "output_bearing",
+   "part": "CRBT505A",
+   "maker": "IKO (Nippon Thompson)",
+   "dims_mm": {
+    "d": 50,
+    "D": 61,
+    "B": 5,
+    "r_min": 0.15,
+    "shoulder_shaft": 52.5,
+    "shoulder_housing": 57
+   },
+   "mass": {
+    "value": 32.3,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.ikont.co.jp/sites/english/static/product/newproduct/pdf/CAT-2957E_CRBT105A.pdf"
+   },
+   "link": "https://www.ikont.co.jp/sites/english/static/product/newproduct/pdf/CAT-2957E_CRBT105A.pdf",
+   "use": "output, the one a published teardown found inside the Unitree G1 knee",
+   "price": {
+    "1": {
+     "value": 375.6,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.bdiexpress.com/us/en/Bearings/CRBT-505-A-C1/p/23283164 (C1 clearance)"
+    },
+    "copy_1": {
+     "value": 350,
+     "unit": "CNY",
+     "kind": "published",
+     "source": "https://www.caitongtong.com/supply/403563410.html (Chinese copy, brand YDPB, class P5; 475 CNY P4)"
+    },
+    "copy_10": {
+     "value": 19.1,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://zmtbearing.en.made-in-china.com/product/kEeYDVoOCWpi/China-Cross-Roller-Thin-Section-Bearing-Crbt505A-for-Rotary-Platform.html (10 to 4,999 pieces; Chinese copy, class not stated)"
+    },
+    "copy_5000": {
+     "value": 18.1,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "copy_20000": {
+     "value": 17.1,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    }
+   },
+   "rating": {
+    "C_N": {
+     "value": 2280,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.ikont.co.jp/sites/english/static/product/newproduct/pdf/CAT-2957E_CRBT105A.pdf"
+    },
+    "C0_N": {
+     "value": 3200,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.ikont.co.jp/sites/english/static/product/newproduct/pdf/CAT-2957E_CRBT105A.pdf"
+    }
+   },
+   "notes": "No oil hole, packed with grease, open (no seals)."
+  },
+  {
+   "id": "CRBS508",
+   "group": "output_bearing",
+   "part": "CRBS508AUU",
+   "maker": "IKO (Nippon Thompson)",
+   "dims_mm": {
+    "d": 50,
+    "D": 66,
+    "B": 8,
+    "r_min": 0.5
+   },
+   "mass": {
+    "value": 84,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.ikont.eu/files/Documents/Catalogues/CAT-57151UKv3_IKO_CRB.pdf"
+   },
+   "link": "https://www.ikont.eu/files/Documents/Catalogues/CAT-57151UKv3_IKO_CRB.pdf",
+   "use": "output if the 5 mm type cannot carry the fall load",
+   "rating": {
+    "C_N": {
+     "value": 4900,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.ikont.eu/files/Documents/Catalogues/CAT-57151UKv3_IKO_CRB.pdf"
+    },
+    "C0_N": {
+     "value": 6170,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.ikont.eu/files/Documents/Catalogues/CAT-57151UKv3_IKO_CRB.pdf"
+    }
+   },
+   "notes": "Two and a half times the mass of CRBT505A for 2.1 times the dynamic rating. Can be bought with two seals (UU)."
+  },
+  {
+   "id": "NB700",
+   "group": "ball_bearing",
+   "part": "NB700",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 10,
+    "D": 15,
+    "B": 3
+   },
+   "mass": {
+    "value": 1,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 960,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 515,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "6700-ZZ class, for example 6705ZZ 25x32x4"
+  },
+  {
+   "id": "6800",
+   "group": "ball_bearing",
+   "part": "6800",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 10,
+    "D": 19,
+    "B": 5
+   },
+   "mass": {
+    "value": 5,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 1720,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 840,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "61800"
+  },
+  {
+   "id": "NB701",
+   "group": "ball_bearing",
+   "part": "NB701",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 12,
+    "D": 18,
+    "B": 4
+   },
+   "mass": {
+    "value": 3,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 1070,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 655,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "6701-ZZ class, for example 6705ZZ 25x32x4"
+  },
+  {
+   "id": "6801",
+   "group": "ball_bearing",
+   "part": "6801",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 12,
+    "D": 21,
+    "B": 5
+   },
+   "mass": {
+    "value": 6,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 1920,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 1040,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "61801"
+  },
+  {
+   "id": "NB702",
+   "group": "ball_bearing",
+   "part": "NB702",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 15,
+    "D": 21,
+    "B": 4
+   },
+   "mass": {
+    "value": 4,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 1150,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 800,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "6702-ZZ class, for example 6705ZZ 25x32x4"
+  },
+  {
+   "id": "6802",
+   "group": "ball_bearing",
+   "part": "6802",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 15,
+    "D": 24,
+    "B": 5
+   },
+   "mass": {
+    "value": 7,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 2070,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 1260,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "61802"
+  },
+  {
+   "id": "NB703",
+   "group": "ball_bearing",
+   "part": "NB703",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 17,
+    "D": 23,
+    "B": 4
+   },
+   "mass": {
+    "value": 4,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 1200,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 895,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "6703-ZZ class, for example 6705ZZ 25x32x4"
+  },
+  {
+   "id": "6803",
+   "group": "ball_bearing",
+   "part": "6803",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 17,
+    "D": 26,
+    "B": 5
+   },
+   "mass": {
+    "value": 8,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 2630,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 1570,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "61803"
+  },
+  {
+   "id": "NB704",
+   "group": "ball_bearing",
+   "part": "NB704",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 20,
+    "D": 27,
+    "B": 4
+   },
+   "mass": {
+    "value": 5,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 1790,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 1340,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "6704-ZZ class, for example 6705ZZ 25x32x4"
+  },
+  {
+   "id": "6804",
+   "group": "ball_bearing",
+   "part": "6804",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 20,
+    "D": 32,
+    "B": 7
+   },
+   "mass": {
+    "value": 18,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 4000,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 2470,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "61804"
+  },
+  {
+   "id": "NB705",
+   "group": "ball_bearing",
+   "part": "NB705",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 25,
+    "D": 32,
+    "B": 4
+   },
+   "mass": {
+    "value": 7,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 1930,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 1650,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "6705-ZZ class, for example 6705ZZ 25x32x4"
+  },
+  {
+   "id": "6805",
+   "group": "ball_bearing",
+   "part": "6805",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 25,
+    "D": 37,
+    "B": 7
+   },
+   "mass": {
+    "value": 21,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 4500,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 3150,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "61805"
+  },
+  {
+   "id": "NB706",
+   "group": "ball_bearing",
+   "part": "NB706",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 30,
+    "D": 37,
+    "B": 4
+   },
+   "mass": {
+    "value": 8,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 2050,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 1950,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "6706-ZZ class, for example 6705ZZ 25x32x4"
+  },
+  {
+   "id": "6806",
+   "group": "ball_bearing",
+   "part": "6806",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 30,
+    "D": 42,
+    "B": 7
+   },
+   "mass": {
+    "value": 24,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 4700,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 3650,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "61806"
+  },
+  {
+   "id": "NB707",
+   "group": "ball_bearing",
+   "part": "NB707",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 35,
+    "D": 44,
+    "B": 5
+   },
+   "mass": {
+    "value": 15,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 2810,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 2760,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "6707-ZZ class, for example 6705ZZ 25x32x4"
+  },
+  {
+   "id": "6807",
+   "group": "ball_bearing",
+   "part": "6807",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 35,
+    "D": 47,
+    "B": 7
+   },
+   "mass": {
+    "value": 27,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 4900,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 4100,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "61807"
+  },
+  {
+   "id": "NB708",
+   "group": "ball_bearing",
+   "part": "NB708",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 40,
+    "D": 50,
+    "B": 6
+   },
+   "mass": {
+    "value": 22,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 3650,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 3600,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "6708-ZZ class, for example 6705ZZ 25x32x4"
+  },
+  {
+   "id": "6808",
+   "group": "ball_bearing",
+   "part": "6808",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 40,
+    "D": 52,
+    "B": 7
+   },
+   "mass": {
+    "value": 31,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 6350,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 5550,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "61808"
+  },
+  {
+   "id": "NB709",
+   "group": "ball_bearing",
+   "part": "NB709",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 45,
+    "D": 55,
+    "B": 6
+   },
+   "mass": {
+    "value": 24,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 3800,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 4050,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "6709-ZZ class, for example 6705ZZ 25x32x4"
+  },
+  {
+   "id": "6809",
+   "group": "ball_bearing",
+   "part": "6809",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 45,
+    "D": 58,
+    "B": 7
+   },
+   "mass": {
+    "value": 39,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 6600,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 6150,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "61809"
+  },
+  {
+   "id": "NB710",
+   "group": "ball_bearing",
+   "part": "NB710",
+   "maker": "NSK",
+   "dims_mm": {
+    "d": 50,
+    "D": 62,
+    "B": 6
+   },
+   "mass": {
+    "value": 33,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)",
+    "note": "catalogue rounds to 1 g"
+   },
+   "link": "https://www.nsk.com/products/ball-bearings/thin-section-ball-bearings",
+   "use": "rotor, carrier or sun support",
+   "rating": {
+    "C_N": {
+     "value": 5550,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    },
+    "C0_N": {
+     "value": 5750,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1153a.pdf (CAT. No. E1153a)"
+    }
+   },
+   "equivalent": "6710-ZZ class, for example 6705ZZ 25x32x4"
+  },
+  {
+   "id": "6700ZZ",
+   "group": "ball_bearing",
+   "part": "6700ZZ",
+   "maker": "AST Bearings",
+   "dims_mm": {
+    "d": 10,
+    "D": 15,
+    "B": 4
+   },
+   "mass": {
+    "value": 1.9,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.astbearings.com/catalog/thin_section_metric/6700ZZ"
+   },
+   "link": "https://www.astbearings.com/catalog/thin_section_metric/6700ZZ",
+   "use": "shielded version of the smallest size",
+   "rating": {
+    "C_N": {
+     "value": 855,
+     "unit": "N",
+     "kind": "published",
+     "source": "same page"
+    },
+    "C0_N": {
+     "value": 435,
+     "unit": "N",
+     "kind": "published",
+     "source": "same page"
+    }
+   }
+  },
+  {
+   "id": "6705ZZ",
+   "group": "ball_bearing",
+   "part": "6705ZZ",
+   "maker": "Lily Bearing and others",
+   "dims_mm": {
+    "d": 25,
+    "D": 32,
+    "B": 4
+   },
+   "mass": {
+    "value": 7.1,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.lily-bearing.com/products/6705zz"
+   },
+   "link": "https://www.lily-bearing.com/products/6705zz",
+   "use": "rotor, shielded",
+   "price": {
+    "1": {
+     "value": 4.37,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.lily-bearing.com/products/6705zz"
+    },
+    "1_us": {
+     "value": 21.54,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://bearingsdirect.com/6705-zz-ball-bearing-25x32x4-shielded-6705zz-61705-2z1"
+    }
+   }
+  },
+  {
+   "id": "61806",
+   "group": "ball_bearing",
+   "part": "61806-2RS1",
+   "maker": "SKF",
+   "dims_mm": {
+    "d": 30,
+    "D": 42,
+    "B": 7
+   },
+   "mass": {
+    "value": 22,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.skf.com/group/products/rolling-bearings/ball-bearings/deep-groove-ball-bearings/productid-61806-2RS1"
+   },
+   "link": "https://www.skf.com/group/products/rolling-bearings/ball-bearings/deep-groove-ball-bearings/productid-61806-2RS1",
+   "use": "rotor, sealed",
+   "price": {
+    "1": {
+     "value": 14.84,
+     "unit": "EUR",
+     "kind": "published",
+     "source": "https://www.eurobearing.de/en/shop/skf-61806-2rs1-kugellager-30x42x7-37726"
+    },
+    "50": {
+     "value": 13.36,
+     "unit": "EUR",
+     "kind": "published",
+     "source": "same page"
+    }
+   }
+  },
+  {
+   "id": "K3X5X7-TV",
+   "group": "planet_bearing",
+   "part": "K3X5X7-TV",
+   "maker": "INA (Schaeffler)",
+   "dims_mm": {
+    "Fw": 3,
+    "Ew": 5,
+    "Bc": 7
+   },
+   "mass": {
+    "value": 0.3,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+   },
+   "link": "https://medias.schaeffler.us/en/product/rotary/rolling-and-plain-bearings/roller-bearings/needle-roller-bearings/needle-roller-and-cage-assemblies/k4x7x7-tv/0-7/p/379952",
+   "use": "planet on a ground pin; the planet bore is the outer race so the gear must be case hard there",
+   "rating": {
+    "C_N": {
+     "value": 1540,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+    },
+    "C0_N": {
+     "value": 1290,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+    }
+   },
+   "notes": "TV cage is PA66: keep below 120 C."
+  },
+  {
+   "id": "K3X5X9-TV",
+   "group": "planet_bearing",
+   "part": "K3X5X9-TV",
+   "maker": "INA (Schaeffler)",
+   "dims_mm": {
+    "Fw": 3,
+    "Ew": 5,
+    "Bc": 9
+   },
+   "mass": {
+    "value": 0.4,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+   },
+   "link": "https://medias.schaeffler.us/en/product/rotary/rolling-and-plain-bearings/roller-bearings/needle-roller-bearings/needle-roller-and-cage-assemblies/k4x7x7-tv/0-7/p/379952",
+   "use": "planet on a ground pin; the planet bore is the outer race so the gear must be case hard there",
+   "rating": {
+    "C_N": {
+     "value": 1710,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+    },
+    "C0_N": {
+     "value": 1480,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+    }
+   },
+   "notes": "TV cage is PA66: keep below 120 C."
+  },
+  {
+   "id": "K3X6X7-TV",
+   "group": "planet_bearing",
+   "part": "K3X6X7-TV",
+   "maker": "INA (Schaeffler)",
+   "dims_mm": {
+    "Fw": 3,
+    "Ew": 6,
+    "Bc": 7
+   },
+   "mass": {
+    "value": 0.4,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+   },
+   "link": "https://medias.schaeffler.us/en/product/rotary/rolling-and-plain-bearings/roller-bearings/needle-roller-bearings/needle-roller-and-cage-assemblies/k4x7x7-tv/0-7/p/379952",
+   "use": "planet on a ground pin; the planet bore is the outer race so the gear must be case hard there",
+   "rating": {
+    "C_N": {
+     "value": 1430,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+    },
+    "C0_N": {
+     "value": 970,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+    }
+   },
+   "notes": "TV cage is PA66: keep below 120 C."
+  },
+  {
+   "id": "K4X7X7-TV",
+   "group": "planet_bearing",
+   "part": "K4X7X7-TV",
+   "maker": "INA (Schaeffler)",
+   "dims_mm": {
+    "Fw": 4,
+    "Ew": 7,
+    "Bc": 7
+   },
+   "mass": {
+    "value": 0.5,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+   },
+   "link": "https://medias.schaeffler.us/en/product/rotary/rolling-and-plain-bearings/roller-bearings/needle-roller-bearings/needle-roller-and-cage-assemblies/k4x7x7-tv/0-7/p/379952",
+   "use": "planet on a ground pin; the planet bore is the outer race so the gear must be case hard there",
+   "rating": {
+    "C_N": {
+     "value": 1740,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+    },
+    "C0_N": {
+     "value": 1270,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+    }
+   },
+   "notes": "TV cage is PA66: keep below 120 C."
+  },
+  {
+   "id": "K4X7X10-TV",
+   "group": "planet_bearing",
+   "part": "K4X7X10-TV",
+   "maker": "INA (Schaeffler)",
+   "dims_mm": {
+    "Fw": 4,
+    "Ew": 7,
+    "Bc": 10
+   },
+   "mass": {
+    "value": 0.7,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+   },
+   "link": "https://medias.schaeffler.us/en/product/rotary/rolling-and-plain-bearings/roller-bearings/needle-roller-bearings/needle-roller-and-cage-assemblies/k4x7x7-tv/0-7/p/379952",
+   "use": "planet on a ground pin; the planet bore is the outer race so the gear must be case hard there",
+   "rating": {
+    "C_N": {
+     "value": 2330,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+    },
+    "C0_N": {
+     "value": 1840,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+    }
+   },
+   "notes": "TV cage is PA66: keep below 120 C."
+  },
+  {
+   "id": "K5X8X8-TV",
+   "group": "planet_bearing",
+   "part": "K5X8X8-TV",
+   "maker": "INA (Schaeffler)",
+   "dims_mm": {
+    "Fw": 5,
+    "Ew": 8,
+    "Bc": 8
+   },
+   "mass": {
+    "value": 0.7,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+   },
+   "link": "https://medias.schaeffler.us/en/product/rotary/rolling-and-plain-bearings/roller-bearings/needle-roller-bearings/needle-roller-and-cage-assemblies/k4x7x7-tv/0-7/p/379952",
+   "use": "planet on a ground pin; the planet bore is the outer race so the gear must be case hard there",
+   "rating": {
+    "C_N": {
+     "value": 2350,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+    },
+    "C0_N": {
+     "value": 1920,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+    }
+   },
+   "notes": "TV cage is PA66: keep below 120 C."
+  },
+  {
+   "id": "K5X8X10-TV",
+   "group": "planet_bearing",
+   "part": "K5X8X10-TV",
+   "maker": "INA (Schaeffler)",
+   "dims_mm": {
+    "Fw": 5,
+    "Ew": 8,
+    "Bc": 10
+   },
+   "mass": {
+    "value": 0.9,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+   },
+   "link": "https://medias.schaeffler.us/en/product/rotary/rolling-and-plain-bearings/roller-bearings/needle-roller-bearings/needle-roller-and-cage-assemblies/k4x7x7-tv/0-7/p/379952",
+   "use": "planet on a ground pin; the planet bore is the outer race so the gear must be case hard there",
+   "rating": {
+    "C_N": {
+     "value": 3000,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+    },
+    "C0_N": {
+     "value": 2650,
+     "unit": "N",
+     "kind": "published",
+     "source": "https://www.tangbearing.com/filesdirectserver/itp1/6ea1c147d0ac193c/INA-Needle-roller-and-cage-assembliesz-z1159565035481.pdf (INA needle roller and cage table)"
+    }
+   },
+   "notes": "TV cage is PA66: keep below 120 C."
+  },
+  {
+   "id": "HK0306",
+   "group": "planet_bearing",
+   "part": "HK0306",
+   "maker": "JTEKT Koyo",
+   "dims_mm": {
+    "Fw": 3,
+    "D": 6.5,
+    "C": 6
+   },
+   "mass": {
+    "value": 1,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://koyo.jtekt.co.jp/en/products/detail?pno=HK0306 (rounded by maker)"
+   },
+   "link": "https://koyo.jtekt.co.jp/en/products/detail?pno=HK0306",
+   "use": "drawn cup pressed in the planet: 1.75 mm of radius, so only for planets with root over about 9 mm",
+   "rating": {
+    "C_N": {
+     "value": 1600,
+     "unit": "N",
+     "kind": "published",
+     "source": "same page"
+    },
+    "C0_N": {
+     "value": 1140,
+     "unit": "N",
+     "kind": "published",
+     "source": "same page"
+    }
+   }
+  },
+  {
+   "id": "HK0408",
+   "group": "planet_bearing",
+   "part": "HK0408",
+   "maker": "JTEKT Koyo",
+   "dims_mm": {
+    "Fw": 4,
+    "D": 8,
+    "C": 8
+   },
+   "mass": {
+    "value": 2,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://koyo.jtekt.co.jp/en/products/detail?pno=HK0408 (rounded by maker)"
+   },
+   "link": "https://koyo.jtekt.co.jp/en/products/detail?pno=HK0408",
+   "use": "drawn cup",
+   "rating": {
+    "C_N": {
+     "value": 1880,
+     "unit": "N",
+     "kind": "published",
+     "source": "same page"
+    },
+    "C0_N": {
+     "value": 1380,
+     "unit": "N",
+     "kind": "published",
+     "source": "same page"
+    }
+   }
+  },
+  {
+   "id": "AS5047P",
+   "group": "encoder",
+   "part": "AS5047P-ATSM",
+   "maker": "ams OSRAM / Infineon",
+   "dims_mm": {
+    "L": 5.0,
+    "W": 6.4,
+    "H": 1.1,
+    "package": "TSSOP-14"
+   },
+   "mass": {
+    "value": 0.08,
+    "unit": "g",
+    "kind": "computed",
+    "source": "body volume times 3.5 g/cm3, the density that ST's declaration gives for a 7x7x0.55 mm QFN (95 mg), body 5.0x4.4x1.0"
+   },
+   "link": "https://www.infineon.com/assets/row/public/documents/30/49/infineon-as5047p-datasheet-en.pdf",
+   "use": "rotor angle, magnet on the axis",
+   "price": {
+    "1": {
+     "value": 13.65,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.digikey.sg/en/products/detail/infineon-technologies/AS5047P-ATSM-TSSOP14/29758312"
+    },
+    "100": {
+     "value": 8.8128,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "500": {
+     "value": 4.73466,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "2500": {
+     "value": 4.0716,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    }
+   },
+   "rating": {
+    "field_mT": {
+     "value": [
+      35,
+      70
+     ],
+     "unit": "mT",
+     "kind": "published",
+     "source": "data sheet"
+    },
+    "INL_deg": {
+     "value": 0.8,
+     "unit": "deg",
+     "kind": "published",
+     "source": "data sheet, optimum placement"
+    },
+    "INL_displaced_deg": {
+     "value": 1.2,
+     "unit": "deg",
+     "kind": "published",
+     "source": "data sheet, 0.5 mm off centre, magnet 8 mm by 3 mm N35H at 2 mm"
+    }
+   },
+   "notes": "Needs the axis. A central wire tube takes the axis away, so with a hollow shaft use a side-shaft or off-axis part instead."
+  },
+  {
+   "id": "MA732",
+   "group": "encoder",
+   "part": "MA732GQ-Z",
+   "maker": "Monolithic Power Systems",
+   "dims_mm": {
+    "L": 3,
+    "W": 3,
+    "H": 0.9,
+    "package": "QFN-16"
+   },
+   "mass": {
+    "value": 0.028,
+    "unit": "g",
+    "kind": "computed",
+    "source": "body volume times 3.5 g/cm3, the density that ST's declaration gives for a 7x7x0.55 mm QFN (95 mg)"
+   },
+   "link": "https://www.monolithicpower.com/en/ma732.html",
+   "use": "rotor angle beside a ring magnet on the hollow shaft (side-shaft), zero position programmable",
+   "price": {
+    "1": {
+     "value": 4.54,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.digikey.com/en/products/detail/monolithic-power-systems-inc/MA732GQ-Z/15196210"
+    },
+    "100": {
+     "value": 3.4101,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "1000": {
+     "value": 3.04882,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "5000": {
+     "value": 2.85123,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    }
+   },
+   "rating": {
+    "field_mT": {
+     "value": 40,
+     "unit": "mT minimum",
+     "kind": "published",
+     "source": "data sheet"
+    },
+    "INL_deg": {
+     "value": 0.7,
+     "unit": "deg typical at 25 C",
+     "kind": "published",
+     "source": "data sheet"
+    },
+    "INL_side_shaft": {
+     "value": 2.0,
+     "unit": "deg",
+     "kind": "assumed",
+     "why": "side shaft needs the trim in the data sheet; error left after trim depends on the ring",
+     "low": 0.7,
+     "high": 4
+    }
+   }
+  },
+  {
+   "id": "IPS2550",
+   "group": "encoder",
+   "part": "IPS2550DE1R",
+   "maker": "Renesas",
+   "dims_mm": {
+    "L": 5.0,
+    "W": 4.4,
+    "H": 1.1,
+    "package": "TSSOP-16 with exposed pad"
+   },
+   "mass": {
+    "value": 0.08,
+    "unit": "g",
+    "kind": "computed",
+    "source": "body volume times 3.5 g/cm3, as for AS5047P and MT6835 in the same body"
+   },
+   "link": "https://www.renesas.com/en/document/dst/ips2550-datasheet",
+   "use": "output angle: reads the half-moon on the wire tube through coils etched on the board, one electrical turn for one turn of the knee",
+   "rating": {
+    "periods_a_turn": {
+     "value": "1 or more; 600,000 rpm at one period a turn",
+     "kind": "published",
+     "source": "https://www.renesas.com/en/document/dst/ips2550-datasheet page 1"
+    },
+    "accuracy_percent_of_a_period": {
+     "value": 0.1,
+     "unit": "% (0.36 deg at one period a turn)",
+     "kind": "published",
+     "source": "https://www.renesas.com/en/document/dst/ips2550-datasheet page 11"
+    },
+    "least_received_mVpp": {
+     "value": 8,
+     "unit": "mVpp, 1.8 V target, gain boost on",
+     "kind": "published",
+     "source": "https://www.renesas.com/en/document/dst/ips2550-datasheet page 14"
+    },
+    "supply": {
+     "value": "3.3 V +-0.3 or 5.0 V +-0.5; 12 to 14 mA in use",
+     "kind": "published",
+     "source": "https://www.renesas.com/en/document/dst/ips2550-datasheet pages 1 and 11"
+    },
+    "ambient_C": {
+     "value": "-40 to 160",
+     "kind": "published",
+     "source": "https://www.renesas.com/en/document/dst/ips2550-datasheet page 11"
+    }
+   },
+   "notes": "One set of receiving coils: it reads one track. It reads the drawn copper half-moon with the sending coil on two layers, and is right within 7 degrees only after the table of step J5: analysis/assembly/output_angle.json.",
+   "price": {
+    "1": {
+     "value": 7.7,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.digikey.com/en/products/detail/renesas-electronics-corporation/IPS2550DE1R/14672019 (DigiKey's list of angle sensors, read December 2026)"
+    },
+    "4000": {
+     "value": 3.96779,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.digikey.com/en/products/detail/renesas-electronics-corporation/IPS2550DE1R/14672019 (DigiKey's list of angle sensors, read December 2026)"
+    }
+   }
+  },
+  {
+   "id": "MT6835",
+   "group": "encoder",
+   "part": "MT6835GT-STD",
+   "maker": "MagnTek / Novosense",
+   "dims_mm": {
+    "L": 5,
+    "W": 6.4,
+    "H": 1.2,
+    "package": "TSSOP-16"
+   },
+   "mass": {
+    "value": 0.08,
+    "unit": "g",
+    "kind": "computed",
+    "source": "body volume times 3.5 g/cm3, the density that ST's declaration gives for a 7x7x0.55 mm QFN (95 mg)"
+   },
+   "link": "https://www.magntek.com.cn/upload/pdf/202407/MT6835_Rev.1.3.pdf",
+   "use": "rotor or output angle on the axis, self-calibrating",
+   "price": {
+    "1": {
+     "value": 4.6256,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.unikeyic.com/products/position-sensors/mt6835gt-std/1005583886.html"
+    }
+   },
+   "rating": {
+    "field_mT": {
+     "value": [
+      30,
+      1000
+     ],
+     "unit": "mT",
+     "kind": "published",
+     "source": "data sheet"
+    },
+    "INL_deg": {
+     "value": 1.0,
+     "unit": "deg max as shipped",
+     "kind": "published",
+     "source": "data sheet"
+    },
+    "INL_cal_deg": {
+     "value": 0.07,
+     "unit": "deg after the chip's own calibration at constant speed",
+     "kind": "published",
+     "source": "data sheet"
+    }
+   }
+  },
+  {
+   "id": "iC-MU150",
+   "group": "encoder",
+   "part": "iC-MU150 DFN16-5x5",
+   "maker": "iC-Haus",
+   "dims_mm": {
+    "L": 5,
+    "W": 5,
+    "H": 0.9,
+    "package": "DFN16"
+   },
+   "mass": {
+    "value": 0.079,
+    "unit": "g",
+    "kind": "computed",
+    "source": "body volume times 3.5 g/cm3, the density that ST's declaration gives for a 7x7x0.55 mm QFN (95 mg)"
+   },
+   "link": "https://de-shop.ichaus.com/ic-mu150-dfn16-5x5.html",
+   "use": "output angle off the axis, two-track (nonius) ring, absolute in one turn",
+   "price": {
+    "1": {
+     "value": 15.93,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.mouser.com/en/ProductDetail/iC-Haus/iC-MU150-DFN16-5x5?qs=TiOZkKH1s2T8tIC9nJ%252Bt3A%3D%3D"
+    },
+    "100": {
+     "value": 9.84,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "1000": {
+     "value": 8.92,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    }
+   },
+   "notes": "Ring must be bigger than the wire tube and smaller than the board bore."
+  },
+  {
+   "id": "ring_HUT128R32",
+   "group": "encoder",
+   "part": "789894 (HUT128R32)",
+   "maker": "Hutchinson",
+   "dims_mm": {
+    "d": 20,
+    "D": 24.5,
+    "H": 6
+   },
+   "mass": {
+    "value": 4.5,
+    "unit": "g",
+    "kind": "computed",
+    "source": "ring volume 943 mm3 times 4.8 g/cm3 (steel hub and bonded ferrite mix, assumed)"
+   },
+   "link": "https://industries.hutchinson.com/sites/industrie/files/documents/2026-11/Catalog_Nonius_Rings_Magnetic_Encoders_Hutchinson_2026.pdf",
+   "use": "radial nonius ring for iC-MU, 32 and 31 pole pairs, 0.40 mm air gap",
+   "notes": "Hutchinson claims below 0.04 deg. Heavy: a bonded track moulded on the rotor hub would be near 1 g."
+  },
+  {
+   "id": "mag_disc_6x2.5",
+   "group": "encoder",
+   "part": "BMN-35H 6x2.5 diametric",
+   "maker": "Bomatec",
+   "dims_mm": {
+    "D": 6,
+    "H": 2.5
+   },
+   "mass": {
+    "value": 0.543,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://api.bomatec.com/uploads/AS_5000_MD_6_H_A_Drawing_3ad2a33e47.pdf"
+   },
+   "link": "https://www.bomatec.com/en/products/magnets/sensormagnets",
+   "use": "for AS5047P or MT6835 when the axis is free",
+   "price": {
+    "1": {
+     "value": 0.8,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://radialmagnet.com/our-magnets/n35-nicuni-d6mmax2-5mm/ (6x2.5 N35, SKU 9042)"
+    },
+    "1000": {
+     "value": 0.56,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "5000": {
+     "value": 0.48,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    }
+   }
+  },
+  {
+   "id": "mag_ring_side",
+   "group": "encoder",
+   "part": "custom diametric ring 15.2 x 9.0 x 2.4 N48SH",
+   "maker": "Bomatec or similar, to drawing",
+   "dims_mm": {
+    "d": 9.0,
+    "D": 15.2,
+    "H": 2.4
+   },
+   "mass": {
+    "value": 2.13,
+    "unit": "g",
+    "kind": "computed",
+    "source": "cad/out/masses.json; 283 mm3 at 7.5 g/cm3"
+   },
+   "link": "https://www.bomatec.com/en/products/magnets/sensormagnets",
+   "use": "for MA732 at the side of a hollow shaft",
+   "part_status": "not on file as a stock part: made to drawing",
+   "rating": {
+    "field_at_the_chip_mT": {
+     "value": [
+      94,
+      34
+     ],
+     "unit": "mT, radial and tangential, 10.8 mm from the axis, 20 C",
+     "kind": "computed",
+     "source": "surface charges, steel left out; the MA732 asks 40 at least, so the tangential part is a little low (sheet Rev 1.1); the 12 x 9 x 3 ring listed before gave 38 and 16"
+    }
+   }
+  },
+  {
+   "id": "gauge_187UV",
+   "group": "torque_sensing",
+   "part": "CEA-06-187UVA-350/P2",
+   "maker": "Micro-Measurements",
+   "dims_mm": {
+    "L": 16.0,
+    "W": 9.9,
+    "t": 0.06
+   },
+   "mass": {
+    "value": 0.05,
+    "unit": "g",
+    "kind": "assumed",
+    "why": "polyimide foil and two solder tabs",
+    "low": 0.03,
+    "high": 0.1
+   },
+   "link": "https://docs.micro-measurements.com/?id=2555",
+   "use": "two gauges on the ring gear reaction wall or the output tube, 90 degree shear pair, full bridge",
+   "notes": "Matrix is 16.0 by 9.9 mm. The 062UV pattern is the small one: https://docs.micro-measurements.com/?id=2470"
+  },
+  {
+   "id": "ADS1220",
+   "group": "torque_sensing",
+   "part": "ADS1220IPWR",
+   "maker": "Texas Instruments",
+   "dims_mm": {
+    "L": 5,
+    "W": 6.4,
+    "H": 1.1,
+    "package": "TSSOP-16"
+   },
+   "mass": {
+    "value": 0.08,
+    "unit": "g",
+    "kind": "computed",
+    "source": "body volume times 3.5 g/cm3, the density that ST's declaration gives for a 7x7x0.55 mm QFN (95 mg)"
+   },
+   "link": "https://www.ti.com/product/ADS1220",
+   "use": "24 bit bridge amplifier and converter",
+   "price": {
+    "1": {
+     "value": 8.22,
+     "unit": "EUR",
+     "kind": "published",
+     "source": "https://www.digikey.it/en/products/detail/texas-instruments/ADS1220IPWR/4307638"
+    },
+    "100": {
+     "value": 5.4317,
+     "unit": "EUR",
+     "kind": "published",
+     "source": "same page"
+    },
+    "2500": {
+     "value": 4.80306,
+     "unit": "EUR",
+     "kind": "published",
+     "source": "same page"
+    }
+   }
+  },
+  {
+   "id": "current_torque",
+   "group": "torque_sensing",
+   "part": "no part: torque from motor current",
+   "maker": "-",
+   "dims_mm": {},
+   "mass": {
+    "value": 0,
+    "unit": "g",
+    "kind": "published",
+    "source": "no part"
+   },
+   "link": "",
+   "use": "Kt times current times ratio. Free, but gear friction hides inside it. The honest error is the gear loss both ways, about 5 to 10 percent of torque at speed and all of the breakaway torque at rest"
+  },
+  {
+   "id": "STM32G431",
+   "group": "drive",
+   "part": "STM32G431CBU6",
+   "maker": "STMicroelectronics",
+   "dims_mm": {
+    "L": 7,
+    "W": 7,
+    "H": 0.55,
+    "package": "UFQFPN48"
+   },
+   "mass": {
+    "value": 0.095,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.st.com/resource/en/material_declaration/md_a0b9-wspc-ufqfpn-wspc-7x7x0.55-wspc-48l-wspc-0.5-wspc-mm-wspc-pitch_62mi468xxxx.pdf"
+   },
+   "link": "https://estore.st.com/en/products/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus/stm32-mainstream-mcus/stm32g4-series/stm32g4x1/stm32g431cb.html",
+   "use": "control loop",
+   "price": {
+    "1": {
+     "value": 6.5,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.digikey.com/en/products/detail/stmicroelectronics/STM32G431CBU6/10231569"
+    },
+    "100": {
+     "value": 4.1533,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "1000": {
+     "value": 3.6,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.mouser.com/ProductDetail/STMicroelectronics/STM32G431CBU6?qs=T3oQrply3y%2B0hTuSHQ7oqA%3D%3D"
+    },
+    "10000": {
+     "value": 3.69,
+     "unit": "USD",
+     "kind": "published",
+     "source": "ST eStore, 10 thousand price"
+    }
+   }
+  },
+  {
+   "id": "DRV8353RS",
+   "group": "drive",
+   "part": "DRV8353RSRGZT",
+   "maker": "Texas Instruments",
+   "dims_mm": {
+    "L": 7,
+    "W": 7,
+    "H": 1.0,
+    "package": "VQFN-48"
+   },
+   "mass": {
+    "value": 0.17,
+    "unit": "g",
+    "kind": "computed",
+    "source": "body volume times 3.5 g/cm3, the density that ST's declaration gives for a 7x7x0.55 mm QFN (95 mg)"
+   },
+   "link": "https://www.ti.com/product/DRV8353",
+   "use": "gate driver, 100 V, three current amplifiers and a 350 mA buck inside",
+   "price": {
+    "1": {
+     "value": 7.79,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.digikey.com/en/products/detail/texas-instruments/DRV8353RSRGZT/9642041"
+    },
+    "100": {
+     "value": 5.0938,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "500": {
+     "value": 4.7221,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "1750": {
+     "value": 4.52926,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    }
+   }
+  },
+  {
+   "id": "BSC030N08NS5",
+   "group": "drive",
+   "part": "BSC030N08NS5ATMA1",
+   "maker": "Infineon",
+   "dims_mm": {
+    "L": 6.15,
+    "W": 5.15,
+    "H": 1.0,
+    "package": "PG-TDSON-8"
+   },
+   "mass": {
+    "value": 0.12,
+    "unit": "g",
+    "kind": "computed",
+    "source": "body 31.7 mm3 times 3.8 g/cm3, more copper than a QFN; distributor unit weights include tape and are not used"
+   },
+   "link": "https://www.infineon.com/part/BSC030N08NS5",
+   "use": "the first six switches, 80 V, 3.0 mOhm max; replaced by ISC016N08NM8",
+   "price": {
+    "1": {
+     "value": 3.2,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.digikey.com/en/products/detail/infineon-technologies/BSC030N08NS5ATMA1/5959898"
+    },
+    "100": {
+     "value": 1.4323,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "500": {
+     "value": 1.15838,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "5000": {
+     "value": 0.97132,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    }
+   },
+   "rating": {
+    "RDSon_mOhm": {
+     "value": 3.0,
+     "unit": "mOhm max at 10 V, 25 C",
+     "kind": "published",
+     "source": "data sheet"
+    },
+    "VDS": {
+     "value": 80,
+     "unit": "V",
+     "kind": "published",
+     "source": "data sheet"
+    }
+   }
+  },
+  {
+   "id": "IQE036N08",
+   "group": "drive",
+   "part": "IQE036N08NM6CGATMA1",
+   "maker": "Infineon",
+   "dims_mm": {
+    "L": 3.3,
+    "W": 3.3,
+    "H": 1.0,
+    "package": "PQFN 3.3 source-down, centre gate"
+   },
+   "mass": {
+    "value": 0.042,
+    "unit": "g",
+    "kind": "computed",
+    "source": "body volume times 3.8 g/cm3"
+   },
+   "link": "https://www.infineon.com/part/IQE036N08NM6CG",
+   "use": "six switches in a third of the board area",
+   "price": {
+    "1": {
+     "value": 5.24,
+     "unit": "SGD",
+     "kind": "published",
+     "source": "https://sg.element14.com/infineon/iqe036n08nm6cgatma1/mosfet-n-ch-80v-118a-ttfn/dp/4853956"
+    },
+    "1000": {
+     "value": 1.87,
+     "unit": "SGD",
+     "kind": "published",
+     "source": "same page"
+    }
+   },
+   "rating": {
+    "RDSon_mOhm": {
+     "value": 3.6,
+     "unit": "mOhm max",
+     "kind": "published",
+     "source": "data sheet"
+    },
+    "VDS": {
+     "value": 80,
+     "unit": "V",
+     "kind": "published",
+     "source": "data sheet"
+    }
+   }
+  },
+  {
+   "id": "DRV8316",
+   "group": "drive",
+   "part": "DRV8316RRGFR",
+   "maker": "Texas Instruments",
+   "dims_mm": {
+    "L": 7,
+    "W": 5,
+    "H": 1.0,
+    "package": "VQFN-40"
+   },
+   "mass": {
+    "value": 0.12,
+    "unit": "g",
+    "kind": "computed",
+    "source": "body volume times 3.5 g/cm3, the density that ST's declaration gives for a 7x7x0.55 mm QFN (95 mg)"
+   },
+   "link": "https://www.ti.com/product/DRV8316",
+   "use": "rejected",
+   "notes": "Rejected: 40 V absolute limit and 8 A peak. Not a part for a 48 V, 1 to 3 kW knee."
+  },
+  {
+   "id": "EPC2302",
+   "group": "drive",
+   "part": "EPC2302",
+   "maker": "Efficient Power Conversion",
+   "dims_mm": {
+    "L": 5,
+    "W": 3,
+    "H": 0.65
+   },
+   "mass": {
+    "value": 0.0313,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.mouser.com/en/ProductDetail/EPC/EPC2302?qs=6avfeC6zeS7dSOCkasbTvw%3D%3D (0.001104 oz)"
+   },
+   "link": "https://www.mouser.com/en/ProductDetail/EPC/EPC2302?qs=6avfeC6zeS7dSOCkasbTvw%3D%3D",
+   "use": "GaN option, lets switching go to 100 kHz and cuts bus capacitors"
+  },
+  {
+   "id": "CSS2H-2512",
+   "group": "drive",
+   "part": "CSS2H-2512R-L500F",
+   "maker": "Bourns",
+   "dims_mm": {
+    "L": 6.35,
+    "W": 3.18,
+    "H": 0.6
+   },
+   "mass": {
+    "value": 0.0405,
+    "unit": "g",
+    "kind": "published",
+    "source": "Mouser unit weight 0.001429 oz, https://www.mouser.com/en/ProductDetail/Bourns/CSS2H-2512R-L500F"
+   },
+   "link": "http://www.bourns.com/docs/product-datasheets/css2h-2512.pdf",
+   "use": "three phase shunts, 0.5 mOhm",
+   "price": {
+    "1": {
+     "value": 1.78,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.mouser.com/en/ProductDetail/Bourns/CSS2H-2512R-L500F?qs=Uem7cGQRk%2BoLN68cYmUllA%3D%3D"
+    },
+    "100": {
+     "value": 0.822,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "6000": {
+     "value": 0.498,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    }
+   }
+  },
+  {
+   "id": "GRM32",
+   "group": "drive",
+   "part": "GRM32EC72A106KE05L",
+   "maker": "Murata",
+   "dims_mm": {
+    "L": 3.2,
+    "W": 2.5,
+    "H": 2.5
+   },
+   "mass": {
+    "value": 0.1,
+    "unit": "g",
+    "kind": "published",
+    "source": "Mouser unit weight 0.003527 oz"
+   },
+   "link": "https://pim.murata.com/en-us/pim/details?partNum=GRM32EC72A106KE05%23",
+   "use": "bus capacitor 10 uF 100 V X7S 1210; 2.6 uF of the ten are left at 48 V (Murata's curve, analysis/assembly/bus_caps.py)",
+   "price": {
+    "1": {
+     "value": 2.08,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.mouser.com/ProductDetail/Murata-Electronics/GRM32EC72A106KE05L?qs=5aG0NVq1C4yOgpL0%2FICNsw%3D%3D"
+    },
+    "100": {
+     "value": 0.986,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "1000": {
+     "value": 0.546,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    }
+   },
+   "notes": "Murata's own sheet gives 110 mg typical (page 1), the shop's unit weight 100 mg. 25 pieces: 2.75 g against the 2.5 g counted."
+  },
+  {
+   "id": "SMBJ58A",
+   "group": "drive",
+   "part": "SMBJ58A",
+   "maker": "Vishay",
+   "dims_mm": {
+    "L": 4.5,
+    "W": 3.6,
+    "H": 2.3,
+    "package": "SMB (DO-214AA)"
+   },
+   "mass": {
+    "value": 0.1,
+    "unit": "g",
+    "kind": "assumed",
+    "why": "an SMB body of 4.5 x 3.6 x 2.3 mm; the sheet gives no weight that was read"
+   },
+   "link": "https://www.vishay.com/docs/88392/smbj.pdf",
+   "use": "takes short spikes from the cable. It cannot guard 80 V parts against a braking knee: analysis/assembly/surge.md. The guard is the trip at 64 V in the processor's own comparator",
+   "rating": {
+    "standoff_V": {
+     "value": 58,
+     "kind": "published",
+     "source": "https://www.vishay.com/docs/88392/smbj.pdf page 2"
+    },
+    "breakdown_V_at_1mA": {
+     "value": [
+      64.4,
+      71.2
+     ],
+     "kind": "published",
+     "source": "https://www.vishay.com/docs/88392/smbj.pdf page 2"
+    },
+    "clamp": {
+     "value": "93.6 V at 6.4 A, 10/1000 us",
+     "kind": "published",
+     "source": "https://www.vishay.com/docs/88392/smbj.pdf page 2"
+    },
+    "pulse_W": {
+     "value": 600,
+     "unit": "W, 10/1000 us",
+     "kind": "published",
+     "source": "https://www.vishay.com/docs/88392/smbj.pdf page 1"
+    }
+   },
+   "price_status": "not on file; paid inside small_parts"
+  },
+  {
+   "id": "TCAN3414",
+   "group": "drive",
+   "part": "TCAN3414DR",
+   "maker": "Texas Instruments",
+   "dims_mm": {
+    "L": 4.9,
+    "W": 6.0,
+    "H": 1.75,
+    "package": "SOIC-8"
+   },
+   "mass": {
+    "value": 0.08,
+    "unit": "g",
+    "kind": "assumed",
+    "why": "SOIC-8 is commonly given as 70 to 80 mg",
+    "low": 0.07,
+    "high": 0.09
+   },
+   "link": "https://eu.mouser.com/new/texas-instruments/ti-tcan341x-can-fd-transceivers/",
+   "use": "CAN FD",
+   "price": {
+    "1": {
+     "value": 1.51,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://hs-electronik.com/products/communication-interface-ics/can-transceiver/texas-instruments-tcan3414dr"
+    },
+    "100": {
+     "value": 1.0,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    }
+   }
+  },
+  {
+   "id": "SM04B-GHS",
+   "group": "connector",
+   "part": "SM04B-GHS-TB(LF)(SN)",
+   "maker": "JST",
+   "dims_mm": {
+    "L": 8.0,
+    "W": 4.05,
+    "H": 2.55
+   },
+   "mass": {
+    "value": 0.13,
+    "unit": "g",
+    "kind": "assumed",
+    "why": "PA body and five pins",
+    "low": 0.1,
+    "high": 0.2
+   },
+   "link": "https://www.mouser.com/ProductDetail/JST-Commercial/SM04B-GHS-TBLFSN",
+   "use": "gauge or encoder pigtail",
+   "price": {
+    "1": {
+     "value": 0.39,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.mouser.com/ProductDetail/JST-Commercial/SM04B-GHS-TBLFSN?qs=QpmGXVUTftGayLYZQBIuZw%3D%3D"
+    },
+    "1000": {
+     "value": 0.239,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    }
+   }
+  },
+  {
+   "id": "XT30PW22",
+   "group": "connector",
+   "part": "XT30PW(2+2)-M.G.B",
+   "maker": "Changzhou Amass",
+   "dims_mm": {
+    "note": "right angle board plug, two power pins 15 A continuous 30 A momentary, two signal pins 1 A"
+   },
+   "mass": {
+    "value": 1.6,
+    "unit": "g",
+    "kind": "assumed",
+    "why": "plain XT30PW-F is 1.24 g (https://www.3dxr.co.uk/products/amass-xt30pw-f-1-pcs); the 2+2 body is wider with two more pins",
+    "low": 1.2,
+    "high": 2.2,
+    "settle": "weigh one"
+   },
+   "link": "https://akizukidenshi.com/catalog/g/g132226",
+   "use": "bus and CAN on one plug; two for a daisy chain down the leg",
+   "price": {
+    "1": {
+     "value": 180,
+     "unit": "JPY",
+     "kind": "published",
+     "source": "https://akizukidenshi.com/catalog/g/g132226"
+    }
+   },
+   "rating": {
+    "current_A": {
+     "value": 20,
+     "unit": "A max at 85 K rise",
+     "kind": "published",
+     "source": "https://www.china-amass.com/public/upload/20240608/de5851c8aab643bce61911b73c16e601.pdf"
+    }
+   },
+   "notes": "100 mate cycles in the maker's sheet, contact resistance up to 1.5 mOhm by the current method. 20 A is the rating; what a short peak does to it is worked out in analysis/assembly/plug.json."
+  },
+  {
+   "id": "NTC",
+   "group": "drive",
+   "part": "NXFT15XH103FA2B100",
+   "maker": "Murata",
+   "dims_mm": {
+    "D": 1.2,
+    "L": 100
+   },
+   "mass": {
+    "value": 0.05,
+    "unit": "g",
+    "kind": "assumed",
+    "why": "lead type bead",
+    "low": 0.03,
+    "high": 0.1
+   },
+   "link": "https://pim.murata.com/en-us/pim/details/?partNum=NXFT15XH103FA2B100",
+   "use": "board and housing temperature",
+   "notes": "Rated to 125 C, below the 140 C copper limit: do not use it in the winding. NTC250 replaces it there; this one is good for the board."
+  },
+  {
+   "id": "G50x58x4",
+   "group": "seal",
+   "part": "G50X58X4",
+   "maker": "INA (Schaeffler)",
+   "dims_mm": {
+    "d": 50,
+    "D": 58,
+    "B": 4
+   },
+   "mass": {
+    "value": 4.5,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.acorn-ind.co.uk/p/ina/needle-roller-bearing-components/g50x58x4-c-ina"
+   },
+   "link": "https://www.acorn-ind.co.uk/p/ina/needle-roller-bearing-components/g50x58x4-c-ina",
+   "use": "output lip seal in front of the crossed roller bearing",
+   "price": {
+    "1": {
+     "value": 5.04,
+     "unit": "GBP",
+     "kind": "published",
+     "source": "same page"
+    },
+    "1_skf": {
+     "value": 8.22,
+     "unit": "EUR",
+     "kind": "published",
+     "source": "https://www.klium.com/en/skf-g-50x58x4-radial-shaft-seal-50-mm-x-58-mm-x-4-mm-7163"
+    }
+   },
+   "notes": "NBR, one lip. Drag at 50 mm is about 0.1 to 0.3 N m at the output: small against 140, large against transparency. SKF lists its twin at 10 g; the scale should decide."
+  },
+  {
+   "id": "V-50A",
+   "group": "seal",
+   "part": "V-50A",
+   "maker": "Lager-Techniek listing, NBR",
+   "dims_mm": {
+    "d": 50,
+    "section": "A"
+   },
+   "mass": {
+    "value": 17,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.lager-techniek.eu/en/v-ring/vring-v50a"
+   },
+   "link": "https://www.lager-techniek.eu/en/v-ring/vring-v50a",
+   "use": "rejected, too heavy and too tall",
+   "notes": "Listed for the record."
+  },
+  {
+   "id": "OR58x1",
+   "group": "seal",
+   "part": "OR-58X1-NBR70",
+   "maker": "Dichtomatik and others",
+   "dims_mm": {
+    "d": 58,
+    "cs": 1
+   },
+   "mass": {
+    "value": 0.17,
+    "unit": "g",
+    "kind": "computed",
+    "source": "torus volume 145.6 mm3 times 1.2 g/cm3"
+   },
+   "link": "https://www.123bearing.com/seals/seal/o-ring-seal/or-58x1-nbr70",
+   "use": "static joints of the housing, front and rear",
+   "price": {
+    "1": {
+     "value": 0.91,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    }
+   }
+  },
+  {
+   "id": "DIN471-3",
+   "group": "circlip",
+   "part": "DIN 471 3x0.4",
+   "maker": "standard part",
+   "dims_mm": {
+    "shaft": 3,
+    "s": 0.4
+   },
+   "mass": {
+    "value": 0.017,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf",
+   "use": "shaft ring"
+  },
+  {
+   "id": "DIN471-4",
+   "group": "circlip",
+   "part": "DIN 471 4x0.4",
+   "maker": "standard part",
+   "dims_mm": {
+    "shaft": 4,
+    "s": 0.4
+   },
+   "mass": {
+    "value": 0.022,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf",
+   "use": "shaft ring"
+  },
+  {
+   "id": "DIN471-5",
+   "group": "circlip",
+   "part": "DIN 471 5x0.6",
+   "maker": "standard part",
+   "dims_mm": {
+    "shaft": 5,
+    "s": 0.6
+   },
+   "mass": {
+    "value": 0.066,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf",
+   "use": "shaft ring"
+  },
+  {
+   "id": "DIN471-6",
+   "group": "circlip",
+   "part": "DIN 471 6x0.7",
+   "maker": "standard part",
+   "dims_mm": {
+    "shaft": 6,
+    "s": 0.7
+   },
+   "mass": {
+    "value": 0.084,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf",
+   "use": "shaft ring"
+  },
+  {
+   "id": "DIN471-8",
+   "group": "circlip",
+   "part": "DIN 471 8x0.8",
+   "maker": "standard part",
+   "dims_mm": {
+    "shaft": 8,
+    "s": 0.8
+   },
+   "mass": {
+    "value": 0.158,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf",
+   "use": "shaft ring"
+  },
+  {
+   "id": "DIN471-10",
+   "group": "circlip",
+   "part": "DIN 471 10x1.0",
+   "maker": "standard part",
+   "dims_mm": {
+    "shaft": 10,
+    "s": 1.0
+   },
+   "mass": {
+    "value": 0.34,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf",
+   "use": "shaft ring",
+   "notes": "Groove 9.6 mm, 1.1 wide, 0.6 mm of full shaft behind it; needs 17 mm clear to be opened over the shaft (https://www.fasteners.eu/standards/DIN/471/)."
+  },
+  {
+   "id": "DIN471-12",
+   "group": "circlip",
+   "part": "DIN 471 12x1.0",
+   "maker": "standard part",
+   "dims_mm": {
+    "shaft": 12,
+    "s": 1.0
+   },
+   "mass": {
+    "value": 0.5,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf",
+   "use": "shaft ring"
+  },
+  {
+   "id": "DIN471-15",
+   "group": "circlip",
+   "part": "DIN 471 15x1.0",
+   "maker": "standard part",
+   "dims_mm": {
+    "shaft": 15,
+    "s": 1.0
+   },
+   "mass": {
+    "value": 0.67,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf",
+   "use": "shaft ring"
+  },
+  {
+   "id": "DIN471-20",
+   "group": "circlip",
+   "part": "DIN 471 20x1.2",
+   "maker": "standard part",
+   "dims_mm": {
+    "shaft": 20,
+    "s": 1.2
+   },
+   "mass": {
+    "value": 1.3,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf",
+   "use": "shaft ring"
+  },
+  {
+   "id": "DIN471-25",
+   "group": "circlip",
+   "part": "DIN 471 25x1.2",
+   "maker": "standard part",
+   "dims_mm": {
+    "shaft": 25,
+    "s": 1.2
+   },
+   "mass": {
+    "value": 1.9,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf",
+   "use": "shaft ring"
+  },
+  {
+   "id": "DIN471-30",
+   "group": "circlip",
+   "part": "DIN 471 30x1.5",
+   "maker": "standard part",
+   "dims_mm": {
+    "shaft": 30,
+    "s": 1.5
+   },
+   "mass": {
+    "value": 3.31,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf",
+   "use": "shaft ring"
+  },
+  {
+   "id": "DIN471-50",
+   "group": "circlip",
+   "part": "DIN 471 50x2.0",
+   "maker": "standard part",
+   "dims_mm": {
+    "shaft": 50,
+    "s": 2.0
+   },
+   "mass": {
+    "value": 10.2,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircExt.pdf",
+   "use": "shaft ring"
+  },
+  {
+   "id": "DIN472-12",
+   "group": "circlip",
+   "part": "DIN 472 12x1.0",
+   "maker": "standard part",
+   "dims_mm": {
+    "bore": 12,
+    "s": 1.0
+   },
+   "mass": {
+    "value": 0.37,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircInt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircInt.pdf",
+   "use": "bore ring"
+  },
+  {
+   "id": "DIN472-16",
+   "group": "circlip",
+   "part": "DIN 472 16x1.0",
+   "maker": "standard part",
+   "dims_mm": {
+    "bore": 16,
+    "s": 1.0
+   },
+   "mass": {
+    "value": 0.6,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircInt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircInt.pdf",
+   "use": "bore ring"
+  },
+  {
+   "id": "DIN472-21",
+   "group": "circlip",
+   "part": "DIN 472 21x1.0",
+   "maker": "standard part",
+   "dims_mm": {
+    "bore": 21,
+    "s": 1.0
+   },
+   "mass": {
+    "value": 1.0,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircInt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircInt.pdf",
+   "use": "bore ring"
+  },
+  {
+   "id": "DIN472-28",
+   "group": "circlip",
+   "part": "DIN 472 28x1.2",
+   "maker": "standard part",
+   "dims_mm": {
+    "bore": 28,
+    "s": 1.2
+   },
+   "mass": {
+    "value": 1.8,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircInt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircInt.pdf",
+   "use": "bore ring"
+  },
+  {
+   "id": "DIN472-32",
+   "group": "circlip",
+   "part": "DIN 472 32x1.5",
+   "maker": "standard part",
+   "dims_mm": {
+    "bore": 32,
+    "s": 1.5
+   },
+   "mass": {
+    "value": 2.21,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircInt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircInt.pdf",
+   "use": "bore ring"
+  },
+  {
+   "id": "DIN472-37",
+   "group": "circlip",
+   "part": "DIN 472 37x1.5",
+   "maker": "standard part",
+   "dims_mm": {
+    "bore": 37,
+    "s": 1.5
+   },
+   "mass": {
+    "value": 3.74,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircInt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircInt.pdf",
+   "use": "bore ring"
+  },
+  {
+   "id": "DIN472-42",
+   "group": "circlip",
+   "part": "DIN 472 42x1.75",
+   "maker": "standard part",
+   "dims_mm": {
+    "bore": 42,
+    "s": 1.75
+   },
+   "mass": {
+    "value": 5.4,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircInt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircInt.pdf",
+   "use": "bore ring"
+  },
+  {
+   "id": "DIN472-62",
+   "group": "circlip",
+   "part": "DIN 472 62x2.0",
+   "maker": "standard part",
+   "dims_mm": {
+    "bore": 62,
+    "s": 2.0
+   },
+   "mass": {
+    "value": 11.2,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircInt.pdf"
+   },
+   "link": "https://www.westfieldfasteners.co.uk/Standards/Clip-CircInt.pdf",
+   "use": "bore ring"
+  },
+  {
+   "id": "SB62",
+   "group": "circlip",
+   "part": "wire snap ring SB 62x1.5",
+   "maker": "Paal",
+   "dims_mm": {
+    "bore": 62,
+    "s": 1.5
+   },
+   "mass": {
+    "value": 4.51,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.paal.de/wp-content/uploads/2026/12/Paal_Datenblaetter_Sprengringe_Nov_2026.pdf (0.451 kg per 100)"
+   },
+   "link": "https://www.paal.de/wp-content/uploads/2026/12/Paal_Datenblaetter_Sprengringe_Nov_2026.pdf",
+   "use": "holds a crossed roller outer ring in 6.7 g less than DIN 472",
+   "notes": "Needs a pry notch or it never comes out again."
+  },
+  {
+   "id": "NRB1.5x7.8",
+   "group": "needle",
+   "part": "NRB1,5X7,8-G2",
+   "maker": "INA (Schaeffler)",
+   "dims_mm": {
+    "d": 1.5,
+    "L": 7.8
+   },
+   "mass": {
+    "value": 0.108,
+    "unit": "g each",
+    "kind": "published",
+    "source": "https://media-pim.rubix.com/medias/technical_datasheet/20/77/1300000237720/TPI_008_DE_EN_69.pdf?v=241025163622+0200&attachment=true p.68 (0.108 kg per 1000)"
+   },
+   "link": "https://www.123bearing.com/accessories/balls-needles/needles/nrb-1.50x7.80-ina",
+   "use": "second-stage planets, loose full set",
+   "price": {
+    "1": {
+     "value": 0.87,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.123bearing.com/accessories/balls-needles/needles/nrb-1.50x7.80-ina"
+    },
+    "50": {
+     "value": 0.73,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.123bearing.com/accessories/balls-needles/needles/nrb-1.50x7.80-ina"
+    },
+    "100": {
+     "value": 0.59,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.123bearing.com/accessories/balls-needles/needles/nrb-1.50x7.80-ina"
+    },
+    "500": {
+     "value": 0.45,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.123bearing.com/accessories/balls-needles/needles/nrb-1.50x7.80-ina"
+    },
+    "1000": {
+     "value": 0.31,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.123bearing.com/accessories/balls-needles/needles/nrb-1.50x7.80-ina"
+    }
+   },
+   "notes": "Standard lengths at 1.5 mm are 5.8, 6.8, 7.8, 9.8, 11.8 and 13.8 mm (same sheet). Schaeffler sorts them in 2 micrometre groups: use one group in one planet."
+  },
+  {
+   "id": "NRB1.5x3.8",
+   "group": "needle",
+   "part": "NRB-1.50X3.80",
+   "maker": "no-name, listed by 123Bearing",
+   "dims_mm": {
+    "d": 1.5,
+    "L": 3.8
+   },
+   "mass": {
+    "value": 0.053,
+    "unit": "g each",
+    "kind": "computed",
+    "source": "6.7 mm3 times 7.85 g/cm3"
+   },
+   "link": "https://www.123bearing.com/accessories/balls-needles/needles/nrb-1.50x3.80",
+   "use": "first-stage planets, loose full set",
+   "price": {
+    "1": {
+     "value": 0.97,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.123bearing.com/accessories/balls-needles/needles/nrb-1.50x3.80"
+    }
+   },
+   "notes": "Not in Schaeffler's table, whose shortest is 5.8 mm. Tolerance 0 to -10 micrometres: sort before use, or order to length."
+  },
+  {
+   "id": "CM15-L1",
+   "group": "spring",
+   "part": "CM15-L1",
+   "maker": "Smalley",
+   "dims_mm": {
+    "bore": 15,
+    "clears_shaft": 11,
+    "free": 5.18,
+    "work": 2.57,
+    "turns": 3,
+    "wire": "0.25 x 1.47"
+   },
+   "mass": {
+    "value": 0.35,
+    "unit": "g",
+    "kind": "computed",
+    "source": "three turns of 0.25 x 1.47 mm at 13.4 mm mean, 7.85 g/cm3"
+   },
+   "link": "https://web.archive.org/web/20140501185659id_/https://www.smalley.com/sites/default/files/pdfs/CC2013-Wave%20Springs.pdf",
+   "use": "preload of the two rotor bearings: 24.7 N in the 2.60 mm of room",
+   "rating": {
+    "load_N": {
+     "value": 25,
+     "unit": "N at 2.57 mm",
+     "kind": "published",
+     "source": "Smalley catalogue CC2013, page 23 of the file, archived copy of May 2014: https://web.archive.org/web/20140501185659id_/https://www.smalley.com/sites/default/files/pdfs/CC2013-Wave%20Springs.pdf"
+    },
+    "rate_N_mm": {
+     "value": 9.58,
+     "unit": "N/mm",
+     "kind": "published",
+     "source": "Smalley catalogue CC2013, page 23 of the file, archived copy of May 2014: https://web.archive.org/web/20140501185659id_/https://www.smalley.com/sites/default/files/pdfs/CC2013-Wave%20Springs.pdf"
+    }
+   },
+   "notes": "Catalogue part, the lightest for a 15 mm bore found. Its stronger sisters do not fit: CM15-M1 (50 N) works at 3.43 mm, CM15-H1 (80 N) at 3.20. Price not on file; paid inside screws_seals_clips. The figures are from the 2013 catalogue; the maker's present pages could not be read, so ask whether it is still made."
+  },
+  {
+   "id": "WAVE15",
+   "group": "spring",
+   "part": "single-turn wave spring 14.8 x 12.6 x 0.22, three waves, to drawing",
+   "maker": "made to drawing",
+   "dims_mm": {
+    "D": 14.8,
+    "d": 12.6,
+    "t": 0.22,
+    "work": 1.2,
+    "free": 2.07
+   },
+   "mass": {
+    "value": 0.08,
+    "unit": "g",
+    "kind": "computed",
+    "source": "ring volume times 7.85 g/cm3"
+   },
+   "link": "https://www.smalley.com/sites/default/files/pdfs/Wave-Springs-CC2015.pdf",
+   "use": "NOT USED. It is 2.07 mm tall when free and the room is 2.60 mm: it would push nothing. Replaced by CM15-L1 (faults.md)",
+   "rating": {
+    "load_N": {
+     "value": 20,
+     "unit": "N at 1.2 mm",
+     "kind": "computed",
+     "source": "design load"
+    },
+    "rate_N_mm": {
+     "value": 23.1,
+     "unit": "N/mm",
+     "kind": "computed",
+     "source": "wave washer formula, wave factor 3.88 for three waves, from memory of the standard formula, not read from a page"
+    },
+    "stress_MPa": {
+     "value": 1347,
+     "unit": "MPa",
+     "kind": "computed",
+     "source": "same formula; 17-7 PH spring steel is commonly allowed about 1300 to 1600 static"
+    }
+   },
+   "part_status": "not on file as a stock part",
+   "notes": "Highly stressed. If a turn more fits, take CM15-L1."
+  },
+  {
+   "id": "DP4x10",
+   "group": "dowel",
+   "part": "ISO 8734 4 m6 x 10",
+   "maker": "standard part",
+   "dims_mm": {
+    "d": 4,
+    "L": 10
+   },
+   "mass": {
+    "value": 0.985,
+    "unit": "g each",
+    "kind": "published",
+    "source": "https://boltport.com/weights/iso-8734/ (0.985 kg per 1000)"
+   },
+   "link": "https://boltport.com/weights/iso-8734/",
+   "use": "shank torque pins"
+  },
+  {
+   "id": "ISO4762-M2",
+   "group": "screw",
+   "part": "ISO 4762 M2 class 12.9",
+   "maker": "standard part",
+   "dims_mm": {
+    "head_d": 3.8,
+    "head_h": 2.0,
+    "hex_key": 1.5
+   },
+   "mass": {
+    "by_length_g": {
+     "4": 0.175,
+     "5": 0.195,
+     "6": 0.215,
+     "8": 0.255,
+     "10": 0.295,
+     "12": 0.355,
+     "16": 0.415,
+     "20": 0.495
+    },
+    "kind": "published",
+    "unit": "g each",
+    "source": "https://www.kotadiafasteners.com/technical-data/weights-for-din-912"
+   },
+   "link": "https://www.kotadiafasteners.com/technical-data/weights-for-din-912",
+   "use": "housing and flange screws; the tool needs a straight 2.0 to 3.2 mm path to every head"
+  },
+  {
+   "id": "ISO4762-M2.5",
+   "group": "screw",
+   "part": "ISO 4762 M2.5 class 12.9",
+   "maker": "standard part",
+   "dims_mm": {
+    "head_d": 4.5,
+    "head_h": 2.5,
+    "hex_key": 2.0
+   },
+   "mass": {
+    "by_length_g": {
+     "4": 0.345,
+     "5": 0.375,
+     "6": 0.405,
+     "8": 0.465,
+     "10": 0.525,
+     "12": 0.585,
+     "16": 0.705,
+     "20": 0.825,
+     "25": 0.975
+    },
+    "kind": "published",
+    "unit": "g each",
+    "source": "https://www.kotadiafasteners.com/technical-data/weights-for-din-912"
+   },
+   "link": "https://www.kotadiafasteners.com/technical-data/weights-for-din-912",
+   "use": "housing and flange screws; the tool needs a straight 2.0 to 3.2 mm path to every head"
+  },
+  {
+   "id": "ISO4762-M3",
+   "group": "screw",
+   "part": "ISO 4762 M3 class 12.9",
+   "maker": "standard part",
+   "dims_mm": {
+    "head_d": 5.5,
+    "head_h": 3.0,
+    "hex_key": 2.5
+   },
+   "mass": {
+    "by_length_g": {
+     "5": 0.7,
+     "6": 0.7,
+     "8": 0.8,
+     "10": 0.9,
+     "12": 1.0,
+     "16": 1.2,
+     "20": 1.4,
+     "25": 1.6,
+     "30": 1.9
+    },
+    "kind": "published",
+    "unit": "g each",
+    "source": "https://www.kotadiafasteners.com/technical-data/weights-for-din-912"
+   },
+   "link": "https://www.kotadiafasteners.com/technical-data/weights-for-din-912",
+   "use": "housing and flange screws; the tool needs a straight 2.0 to 3.2 mm path to every head"
+  },
+  {
+   "id": "ISO14581-M2",
+   "group": "screw",
+   "part": "ISO 14581 M2 Torx",
+   "maker": "standard part",
+   "dims_mm": {},
+   "mass": {
+    "by_length_g": {
+     "4": 0.119,
+     "5": 0.137,
+     "6": 0.152,
+     "8": 0.193,
+     "10": 0.231
+    },
+    "kind": "published",
+    "unit": "g each",
+    "source": "https://horizonincindia.com/technical-datasheets/machine-screws/countersunk-head-machine-screws/iso-14581-torx-csk-screws/"
+   },
+   "link": "https://horizonincindia.com/technical-datasheets/machine-screws/countersunk-head-machine-screws/iso-14581-torx-csk-screws/",
+   "use": "countersunk, where a head would touch something; no shear register, so dowels must locate"
+  },
+  {
+   "id": "ISO14581-M2.5",
+   "group": "screw",
+   "part": "ISO 14581 M2.5 Torx",
+   "maker": "standard part",
+   "dims_mm": {},
+   "mass": {
+    "by_length_g": {
+     "4": 0.206,
+     "5": 0.236,
+     "6": 0.266,
+     "8": 0.326,
+     "10": 0.386,
+     "12": 0.446
+    },
+    "kind": "published",
+    "unit": "g each",
+    "source": "https://horizonincindia.com/technical-datasheets/machine-screws/countersunk-head-machine-screws/iso-14581-torx-csk-screws/"
+   },
+   "link": "https://horizonincindia.com/technical-datasheets/machine-screws/countersunk-head-machine-screws/iso-14581-torx-csk-screws/",
+   "use": "countersunk, where a head would touch something; no shear register, so dowels must locate"
+  },
+  {
+   "id": "ISO14581-M3",
+   "group": "screw",
+   "part": "ISO 14581 M3 Torx",
+   "maker": "standard part",
+   "dims_mm": {},
+   "mass": {
+    "by_length_g": {
+     "4": 0.29,
+     "5": 0.335,
+     "6": 0.379,
+     "8": 0.467,
+     "10": 0.555,
+     "12": 0.643
+    },
+    "kind": "published",
+    "unit": "g each",
+    "source": "https://horizonincindia.com/technical-datasheets/machine-screws/countersunk-head-machine-screws/iso-14581-torx-csk-screws/"
+   },
+   "link": "https://horizonincindia.com/technical-datasheets/machine-screws/countersunk-head-machine-screws/iso-14581-torx-csk-screws/",
+   "use": "countersunk, where a head would touch something; no shear register, so dowels must locate"
+  },
+  {
+   "id": "L638",
+   "group": "chemical",
+   "part": "LOCTITE 638",
+   "maker": "Henkel",
+   "density_g_cm3": {
+    "value": 1.1,
+    "unit": "g/cm3",
+    "kind": "published",
+    "source": "https://datasheets.tdx.henkel.com/LOCTITE-638-en_GL.pdf"
+   },
+   "link": "https://datasheets.tdx.henkel.com/LOCTITE-638-en_GL.pdf",
+   "use": "stator to housing, ring gear to cup, bearing seats",
+   "strength": {
+    "steel_MPa": {
+     "value": 29,
+     "unit": "MPa after 72 h",
+     "kind": "published",
+     "source": "https://datasheets.tdx.henkel.com/LOCTITE-638-en_GL.pdf"
+    },
+    "aluminium_MPa": {
+     "value": 17,
+     "unit": "MPa after 72 h",
+     "kind": "published",
+     "source": "https://datasheets.tdx.henkel.com/LOCTITE-638-en_GL.pdf"
+    },
+    "steel_15min_MPa": {
+     "value": 13.5,
+     "unit": "MPa after 15 min",
+     "kind": "published",
+     "source": "https://datasheets.tdx.henkel.com/LOCTITE-638-en_GL.pdf"
+    }
+   },
+   "glass_C": {
+    "value": 76,
+    "unit": "C",
+    "kind": "published",
+    "source": "https://datasheets.tdx.henkel.com/LOCTITE-638-en_GL.pdf"
+   },
+   "price": {
+    "50ml": {
+     "value": 40.99,
+     "unit": "EUR",
+     "kind": "published",
+     "source": "https://www.klium.be/en/loctite-638-fixing-adhesive-50-ml-bottle-1803365-155091"
+    }
+   },
+   "notes": "Glass point 76 C. A stator bond at 100 C is above it, so do not lean on it alone: use a shrink fit and let the bond fill."
+  },
+  {
+   "id": "L648",
+   "group": "chemical",
+   "part": "LOCTITE 648",
+   "maker": "Henkel",
+   "density_g_cm3": {
+    "value": 1.1,
+    "unit": "g/cm3",
+    "kind": "published",
+    "source": "https://datasheets.tdx.henkel.com/LOCTITE-648-en_GL.pdf"
+   },
+   "link": "https://datasheets.tdx.henkel.com/LOCTITE-648-en_GL.pdf",
+   "use": "hot joints: stator bond, magnet ring hub",
+   "strength": {
+    "steel_MPa": {
+     "value": 31,
+     "unit": "MPa after 72 h",
+     "kind": "published",
+     "source": "https://datasheets.tdx.henkel.com/LOCTITE-648-en_GL.pdf"
+    }
+   },
+   "glass_C": {
+    "value": 100,
+    "unit": "C",
+    "kind": "published",
+    "source": "https://datasheets.tdx.henkel.com/LOCTITE-648-en_GL.pdf"
+   },
+   "price": {
+    "50ml": {
+     "value": 64.81,
+     "unit": "GBP",
+     "kind": "published",
+     "source": "https://uk.farnell.com/loctite/648-50ml/adhesive-loctite-648-50ml/dp/7024514"
+    }
+   }
+  },
+  {
+   "id": "AA326",
+   "group": "chemical",
+   "part": "LOCTITE AA 326 with SF 7649",
+   "maker": "Henkel",
+   "density_g_cm3": {
+    "value": 1.05,
+    "unit": "g/cm3",
+    "kind": "published",
+    "source": "https://datasheets.tdx.henkel.com/LOCTITE-AA-326-en_GL.pdf"
+   },
+   "link": "https://datasheets.tdx.henkel.com/LOCTITE-AA-326-en_GL.pdf",
+   "use": "surface magnets on the rotor ring",
+   "strength": {
+    "lap_MPa": {
+     "value": 15.2,
+     "unit": "MPa steel lap shear, 24 h",
+     "kind": "published",
+     "source": "https://datasheets.tdx.henkel.com/LOCTITE-AA-326-en_GL.pdf"
+    }
+   },
+   "conductivity_W_mK": {
+    "value": 0.1,
+    "unit": "W/(m K)",
+    "kind": "published",
+    "source": "https://datasheets.tdx.henkel.com/LOCTITE-AA-326-en_GL.pdf"
+   },
+   "notes": "Soft (300 MPa modulus), so it takes the difference in expansion. Hot strength falls fast: read the curve in the sheet at rotor temperature before trusting it."
+  },
+  {
+   "id": "L243",
+   "group": "chemical",
+   "part": "LOCTITE 243",
+   "maker": "Henkel",
+   "density_g_cm3": {
+    "value": 1.08,
+    "unit": "g/cm3",
+    "kind": "published",
+    "source": "https://www.rudolphbros.com/customer/docs/skudocs/243-tds.pdf"
+   },
+   "link": "https://www.rudolphbros.com/customer/docs/skudocs/243-tds.pdf",
+   "use": "every steel screw into aluminium, one drop, about 5 mg for M2.5"
+  },
+  {
+   "id": "EP2000",
+   "group": "chemical",
+   "part": "CoolTherm EP-2000",
+   "maker": "Parker Lord",
+   "density_g_cm3": {
+    "value": 2.73,
+    "unit": "g/cm3 mixed",
+    "kind": "published",
+    "source": "https://ph.parker.com/us/en/product-list/cooltherm-ep-2000-thermally-conductive-epoxy-encapsulant (data sheet DS4323E)"
+   },
+   "link": "https://www.parker.com/content/dam/Parker-com/Literature/Assembly---Protection-Solutions-Division/Technical-Datasheets-(TDS)/Datasheet---CoolThermEP-2000(EnglishA4)_DS4323E.pdf",
+   "use": "end turns to housing, slot fill",
+   "conductivity_W_mK": {
+    "value": 1.9,
+    "unit": "W/(m K)",
+    "kind": "published",
+    "source": "DS4323E"
+   },
+   "glass_C": {
+    "value": 204,
+    "unit": "C",
+    "kind": "published",
+    "source": "DS4323E"
+   },
+   "cure": "2 h each at 120, 150, 180 and 210 C (DS4323E). That is over the limit of any NdFeB magnet, so the stator is potted before the rotor is anywhere near it.",
+   "notes": "Every cm3 costs 2.7 g."
+  },
+  {
+   "id": "S7253",
+   "group": "chemical",
+   "part": "Epic S7253 urethane",
+   "maker": "Epic Resins",
+   "density_g_cm3": {
+    "value": 1.4,
+    "unit": "g/cm3",
+    "kind": "computed",
+    "source": "11.5 to 11.8 lb per US gallon mixed"
+   },
+   "link": "https://vitrochem.com/wordpress/wp-content/uploads/2020/10/S7253_TDS.pdf",
+   "use": "light option for end turns and the board",
+   "conductivity_W_mK": {
+    "value": 0.575,
+    "unit": "W/(m K) (0.55 to 0.6)",
+    "kind": "published",
+    "source": "S7253 sheet"
+   },
+   "cure": "2 to 2.5 h at 65 C, or 48 to 54 h at 25 C",
+   "notes": "Continuous limit 125 C: below our copper limit."
+  },
+  {
+   "id": "BEM34",
+   "group": "chemical",
+   "part": "Kluberplex BEM 34-132",
+   "maker": "Kluber",
+   "density_g_cm3": {
+    "value": 0.9,
+    "unit": "g/cm3",
+    "kind": "published",
+    "source": "https://assets.rs-online.com/image/upload/v1744173602/Datasheets/79b1a92b3039c038eda716d46f9fbe4b.pdf"
+   },
+   "link": "https://assets.rs-online.com/image/upload/v1744173602/Datasheets/79b1a92b3039c038eda716d46f9fbe4b.pdf",
+   "use": "gears, needles and output bearing",
+   "range_C": {
+    "value": [
+     -35,
+     140
+    ],
+    "unit": "C",
+    "kind": "published",
+    "source": "same sheet"
+   },
+   "viscosity_40C": {
+    "value": 130,
+    "unit": "mm2/s",
+    "kind": "published",
+    "source": "same sheet"
+   },
+   "price": {
+    "1kg": {
+     "value": 301.79,
+     "unit": "EUR",
+     "kind": "published",
+     "source": "https://www.oilonline.store/kluber-kluberplex-bem-34-132"
+    },
+    "180kg": {
+     "value": 90.21,
+     "unit": "EUR per kg",
+     "kind": "published",
+     "source": "same page"
+    }
+   },
+   "fill": "gears: fill 25 to 35 percent of the free volume of each stage, smeared on every flank by hand; more only churns and leaks. For two stages in this envelope about 4 to 7 g. Assumed; the gear seat's free volume settles it."
+  },
+  {
+   "id": "X23",
+   "group": "chemical",
+   "part": "X-23-7783D",
+   "maker": "Shin-Etsu",
+   "density_g_cm3": {
+    "value": 2.6,
+    "unit": "g/cm3",
+    "kind": "assumed",
+    "why": "filled silicone grease",
+    "low": 2.5,
+    "high": 2.7
+   },
+   "link": "https://cdn.microsi.com/wp-content/uploads/2021/12/X23-7783D-TDS-June-2017.pdf",
+   "use": "switches to the rear cover, under 0.1 mm",
+   "conductivity_W_mK": {
+    "value": 6.0,
+    "unit": "W/(m K)",
+    "kind": "published",
+    "source": "maker's sheet"
+   }
+  },
+  {
+   "id": "TGF3600",
+   "group": "chemical",
+   "part": "BERGQUIST GAP FILLER TGF 3600",
+   "maker": "Henkel",
+   "density_g_cm3": {
+    "value": 3.0,
+    "unit": "g/cm3",
+    "kind": "published",
+    "source": "https://datasheets.tdx.henkel.com/BERGQUIST-GAP-FILLER-TGF-3600-en_GL.pdf"
+   },
+   "link": "https://datasheets.tdx.henkel.com/BERGQUIST-GAP-FILLER-TGF-3600-en_GL.pdf",
+   "use": "board to rear cover where the gap is 0.3 to 1 mm",
+   "conductivity_W_mK": {
+    "value": 3.6,
+    "unit": "W/(m K)",
+    "kind": "published",
+    "source": "same sheet"
+   }
+  },
+  {
+   "id": "Nomex410-5",
+   "group": "insulation",
+   "part": "Nomex 410, 0.13 mm (5 mil)",
+   "maker": "Arclin (was DuPont)",
+   "areal_g_m2": {
+    "value": 115,
+    "unit": "g/m2",
+    "kind": "published",
+    "source": "https://arclin.com/wp-content/uploads/2026/04/Arclin%E2%84%A2-Nomex%C2%AE-410-Technical-Datasheet-04-2026.pdf"
+   },
+   "conductivity_W_mK": {
+    "value": 0.123,
+    "unit": "W/(m K)",
+    "kind": "published",
+    "source": "same sheet"
+   },
+   "link": "https://arclin.com/wp-content/uploads/2026/04/Arclin%E2%84%A2-Nomex%C2%AE-410-Technical-Datasheet-04-2026.pdf",
+   "use": "slot liner",
+   "notes": "0.13 mm of this is worth about 1 mm of epoxy in the heat path. 0.05 mm is on the same sheet: 41 g/m2, 0.103 W/(m K)."
+  },
+  {
+   "id": "N48H",
+   "group": "material",
+   "part": "sintered NdFeB N48H",
+   "maker": "Arnold Magnetic Technologies (same grade from many)",
+   "density_g_cm3": {
+    "value": 7.6,
+    "unit": "g/cm3",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N48H-151021.pdf"
+   },
+   "link": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N48H-151021.pdf",
+   "use": "rotor magnets",
+   "Br_T": {
+    "value": 1.39,
+    "unit": "T nominal at 20 C",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N48H-151021.pdf"
+   },
+   "HcJ_min_kA_m": {
+    "value": 1273,
+    "unit": "kA/m at 20 C, minimum",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N48H-151021.pdf"
+   },
+   "HcB_kA_m": {
+    "value": 1046,
+    "unit": "kA/m nominal",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N48H-151021.pdf"
+   },
+   "alpha_Br_pct_K": {
+    "value": -0.12,
+    "unit": "%/K",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N48H-151021.pdf"
+   },
+   "beta_HcJ_pct_K": {
+    "value": -0.57,
+    "unit": "%/K",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N48H-151021.pdf"
+   }
+  },
+  {
+   "id": "N45SH",
+   "group": "material",
+   "part": "sintered NdFeB N45SH",
+   "maker": "Arnold Magnetic Technologies (same grade from many)",
+   "density_g_cm3": {
+    "value": 7.6,
+    "unit": "g/cm3",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N45SH-151021.pdf"
+   },
+   "link": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N45SH-151021.pdf",
+   "use": "rotor magnets",
+   "Br_T": {
+    "value": 1.35,
+    "unit": "T nominal at 20 C",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N45SH-151021.pdf"
+   },
+   "HcJ_min_kA_m": {
+    "value": 1592,
+    "unit": "kA/m at 20 C, minimum",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N45SH-151021.pdf"
+   },
+   "HcB_kA_m": {
+    "value": 1015,
+    "unit": "kA/m nominal",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N45SH-151021.pdf"
+   },
+   "alpha_Br_pct_K": {
+    "value": -0.12,
+    "unit": "%/K",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N45SH-151021.pdf"
+   },
+   "beta_HcJ_pct_K": {
+    "value": -0.55,
+    "unit": "%/K",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N45SH-151021.pdf"
+   },
+   "price": {
+    "arcs_under_1g_28000": {
+     "value": [
+      0.05,
+      0.19
+     ],
+     "unit": "USD each",
+     "kind": "published",
+     "source": "https://www.mainrichinternational.com/resources/articles/custom-neodymium-magnet-cost (quotations Oct to Dec 2026)"
+    },
+    "arcs_listing_100_to_100000": {
+     "value": [
+      [
+       100,
+       1.0,
+       3.0
+      ],
+      [
+       1000,
+       0.8,
+       2.5
+      ],
+      [
+       5000,
+       0.6,
+       2.0
+      ],
+      [
+       10000,
+       0.4,
+       1.5
+      ],
+      [
+       100000,
+       0.2,
+       1.0
+      ]
+     ],
+     "unit": "pieces, low and high USD each; two listings, size not stated",
+     "kind": "published",
+     "source": "https://dawa-magnet.en.made-in-china.com/product/HvnJDtZAVlUP/China-N30sh-N45sh-Neodymium-Arc-Magnets-Custom-Segment-Magnet-for-Motors.html and https://dawa-magnet.en.made-in-china.com/product/wSAQkcXykHYO/China-Competitive-Neodymium-Grade-N45sh-Arc-Segment-Magnets-for-Motor.html"
+    },
+    "arcs_1000": {
+     "value": [
+      0.56,
+      15.56
+     ],
+     "unit": "USD each",
+     "kind": "published",
+     "source": "same page"
+    },
+    "arcs_20_to_100": {
+     "value": [
+      1.5,
+      24.43
+     ],
+     "unit": "USD each",
+     "kind": "published",
+     "source": "same page"
+    },
+    "blank_45SH_CNY_kg": {
+     "value": [
+      306,
+      326
+     ],
+     "unit": "CNY/kg",
+     "kind": "published",
+     "source": "SMM weekly review, 3 December 2026, https://news.metal.com/newscontent/7Q7GMZAS75VVIMA4RAHA6NOGJT2OGFY7NLX6S3Y-pr-nd-chain-edges-up-narrowly-dysprosium-series-retreats-from-highs-smm-rare-earth-weekly-review"
+    }
+   }
+  },
+  {
+   "id": "N48SH",
+   "group": "material",
+   "part": "sintered NdFeB N48SH",
+   "maker": "Arnold Magnetic Technologies (same grade from many)",
+   "density_g_cm3": {
+    "value": 7.6,
+    "unit": "g/cm3",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N48SH-151021.pdf"
+   },
+   "link": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N48SH-151021.pdf",
+   "use": "rotor magnets",
+   "Br_T": {
+    "value": 1.39,
+    "unit": "T nominal at 20 C",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N48SH-151021.pdf"
+   },
+   "HcJ_min_kA_m": {
+    "value": 1512,
+    "unit": "kA/m at 20 C, minimum",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N48SH-151021.pdf"
+   },
+   "HcB_kA_m": {
+    "value": 1039,
+    "unit": "kA/m nominal",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N48SH-151021.pdf"
+   },
+   "alpha_Br_pct_K": {
+    "value": -0.12,
+    "unit": "%/K",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N48SH-151021.pdf"
+   },
+   "beta_HcJ_pct_K": {
+    "value": -0.57,
+    "unit": "%/K",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N48SH-151021.pdf"
+   }
+  },
+  {
+   "id": "N42UH",
+   "group": "material",
+   "part": "sintered NdFeB N42UH",
+   "maker": "Arnold Magnetic Technologies (same grade from many)",
+   "density_g_cm3": {
+    "value": 7.6,
+    "unit": "g/cm3",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N42UH-151021.pdf"
+   },
+   "link": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N42UH-151021.pdf",
+   "use": "rotor magnets",
+   "Br_T": {
+    "value": 1.31,
+    "unit": "T nominal at 20 C",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N42UH-151021.pdf"
+   },
+   "HcJ_min_kA_m": {
+    "value": 1990,
+    "unit": "kA/m at 20 C, minimum",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N42UH-151021.pdf"
+   },
+   "HcB_kA_m": {
+    "value": 991,
+    "unit": "kA/m nominal",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N42UH-151021.pdf"
+   },
+   "alpha_Br_pct_K": {
+    "value": -0.12,
+    "unit": "%/K",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N42UH-151021.pdf"
+   },
+   "beta_HcJ_pct_K": {
+    "value": -0.51,
+    "unit": "%/K",
+    "kind": "published",
+    "source": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N42UH-151021.pdf"
+   }
+  },
+  {
+   "id": "NO20",
+   "group": "material",
+   "part": "NO20-1350N, 0.20 mm",
+   "maker": "Tata Steel (Cogent Hi-Lite)",
+   "density_g_cm3": {
+    "value": 7.65,
+    "unit": "g/cm3",
+    "kind": "published",
+    "source": "https://www.tatasteeluk.com/sites/default/files/tata-steel-hi-lite-electrical-steel-no20-1350n-datasheet-en.pdf"
+   },
+   "link": "https://www.tatasteeluk.com/sites/default/files/tata-steel-hi-lite-electrical-steel-no20-1350n-datasheet-en.pdf",
+   "use": "stator",
+   "loss_1T_400Hz": {
+    "value": 12.1,
+    "unit": "W/kg typical, 13.5 max",
+    "kind": "published",
+    "source": "same sheet"
+   },
+   "J_10000": {
+    "value": 1.81,
+    "unit": "T typical at 10000 A/m",
+    "kind": "published",
+    "source": "same sheet"
+   }
+  },
+  {
+   "id": "VACODUR49",
+   "group": "material",
+   "part": "VACODUR 49 strip",
+   "maker": "Vacuumschmelze",
+   "density_g_cm3": {
+    "value": 8.12,
+    "unit": "g/cm3",
+    "kind": "published",
+    "source": "https://vacuumschmelze.com/03_Documents/Brochures/Datasheet%20VACODUR%2049.pdf"
+   },
+   "link": "https://vacuumschmelze.com/03_Documents/Brochures/Datasheet%20VACODUR%2049.pdf",
+   "use": "stator, if 0.5 T more is worth the money",
+   "Js_T": {
+    "value": 2.3,
+    "unit": "T",
+    "kind": "published",
+    "source": "same sheet"
+   },
+   "notes": "Price not on file: no public price found. Must be annealed after cutting. Strip 0.05 to 1 mm."
+  },
+  {
+   "id": "18CrNiMo7-6",
+   "group": "material",
+   "part": "18CrNiMo7-6 (1.6587)",
+   "maker": "any gear steel stockist",
+   "density_g_cm3": {
+    "value": 7.85,
+    "unit": "g/cm3",
+    "kind": "assumed",
+    "why": "handbook"
+   },
+   "link": "https://chanpin.gongchang.com/show/906586436/",
+   "use": "sun and planets, case hardened 58 to 62 HRC and ground",
+   "price": {
+    "kg": {
+     "value": 8.2,
+     "unit": "CNY/kg",
+     "kind": "published",
+     "source": "https://chanpin.gongchang.com/show/906586436/ (8200 CNY per tonne)"
+    }
+   }
+  },
+  {
+   "id": "7075-T6",
+   "group": "material",
+   "part": "EN AW-7075 T6 bar",
+   "maker": "any",
+   "density_g_cm3": {
+    "value": 2.81,
+    "unit": "g/cm3",
+    "kind": "assumed",
+    "why": "handbook"
+   },
+   "link": "https://alternametals.com/aluminium-round-bar-7075",
+   "use": "housing, carriers, flange",
+   "price": {
+    "lb": {
+     "value": [
+      11.44,
+      12.2
+     ],
+     "unit": "USD/lb retail 7075-T651 round bar",
+     "kind": "published",
+     "source": "https://www.materialpricebook.com/prices/aluminum/7075/round-bar"
+    }
+   }
+  },
+  {
+   "id": "MW24H200",
+   "group": "wire",
+   "part": "24H200P",
+   "maker": "Remington Industries",
+   "dims_mm": {
+    "bare": 0.511,
+    "over_enamel": 0.559,
+    "spool_ft": 790
+   },
+   "mass": {
+    "value": 453.6,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.remingtonindustries.com/magnet-wire/magnet-wire-200c-24-awg-polyamideimide-8-spool-sizes/",
+    "note": "1.0 lb of wire on the spool; a knee takes about 90 g"
+   },
+   "link": "https://www.remingtonindustries.com/magnet-wire/magnet-wire-200c-24-awg-polyamideimide-8-spool-sizes/",
+   "use": "motor winding, three in hand",
+   "price": {
+    "1": {
+     "value": 41.99,
+     "unit": "USD a 1 lb spool",
+     "kind": "published",
+     "source": "https://www.zoro.com/remington-industries-magnet-wire-mw-35-c-24-awg-natural-24h200p/i/G801911328/"
+    }
+   },
+   "rating": {
+    "class_C": {
+     "value": 200,
+     "unit": "C, NEMA MW 35-C, polyester with polyamideimide overcoat, heavy build",
+     "kind": "published",
+     "source": "https://www.remingtonindustries.com/magnet-wire/magnet-wire-200c-24-awg-polyamideimide-8-spool-sizes/"
+    }
+   },
+   "notes": "0.0220 inch over the enamel on the seller's page. 0.511 mm bare is the AWG table value. No single build wire of 24 AWG at 200 C found in stock."
+  },
+  {
+   "id": "NTC250",
+   "group": "drive",
+   "part": "TT2-10KC8-3",
+   "maker": "TEWA Sensors",
+   "dims_mm": {
+    "D": 1.3,
+    "L": 2.2,
+    "lead_d": 0.2,
+    "lead_L": 63,
+    "tol": "bead +-0.2 across, +-0.4 long"
+   },
+   "mass": {
+    "value": 0.04,
+    "unit": "g",
+    "kind": "computed",
+    "source": "bead ellipsoid 1.95 mm3 at 3.2 g/cm3 plus two 63 mm Dumet wires of 0.2 mm at 8.3 g/cm3"
+   },
+   "link": "https://www.tme.eu/Document/40025d5815664eadc4279f08821a29ba/TT2-10KC8-3.pdf",
+   "use": "three in the end turns: the winding sensor that lives above the copper limit",
+   "price": {
+    "1": {
+     "value": 2.56,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.digikey.com/en/products/detail/tewa-sensors-llc/TT2-10KC8-3/8549123"
+    },
+    "100": {
+     "value": 1.88,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.digikey.com/en/products/detail/tewa-sensors-llc/TT2-10KC8-3/8549123"
+    },
+    "1000": {
+     "value": 1.66,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.digikey.com/en/products/detail/tewa-sensors-llc/TT2-10KC8-3/8549123"
+    },
+    "5000": {
+     "value": 1.55,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.digikey.com/en/products/detail/tewa-sensors-llc/TT2-10KC8-3/8549123"
+    }
+   },
+   "rating": {
+    "temp_C": {
+     "value": [
+      -40,
+      250
+     ],
+     "unit": "C",
+     "kind": "published",
+     "source": "https://www.tme.eu/Document/40025d5815664eadc4279f08821a29ba/TT2-10KC8-3.pdf"
+    },
+    "R25_ohm": {
+     "value": 10000,
+     "unit": "ohm, 1%",
+     "kind": "published",
+     "source": "https://www.tme.eu/Document/40025d5815664eadc4279f08821a29ba/TT2-10KC8-3.pdf"
+    },
+    "B25_85_K": {
+     "value": 3435,
+     "unit": "K, 1%",
+     "kind": "published",
+     "source": "https://www.tme.eu/Document/40025d5815664eadc4279f08821a29ba/TT2-10KC8-3.pdf"
+    },
+    "time_constant_s": {
+     "value": [
+      3.5,
+      6.5
+     ],
+     "unit": "s in still air",
+     "kind": "published",
+     "source": "https://www.tme.eu/Document/40025d5815664eadc4279f08821a29ba/TT2-10KC8-3.pdf"
+    }
+   },
+   "notes": "Bare leads: sleeve both with polyimide to the board. The lag inside resin is not on file; at 10 K/s of copper even 1 s of lag is 10 K, so the drive must also count I2t."
+  },
+  {
+   "id": "XT60PW",
+   "group": "connector",
+   "part": "XT60PW-M30.G.Y",
+   "maker": "Changzhou Amass",
+   "dims_mm": {
+    "L": 15.5,
+    "W": 18.2,
+    "H": 8.4,
+    "pitch": 7.2,
+    "note": "right angle board plug, two power pins, no signal pins"
+   },
+   "mass": {
+    "value": 3.99,
+    "unit": "g",
+    "kind": "published",
+    "source": "https://www.tme.eu/eg/en/details/xt60pw-m/dc-power-connectors/amass/ (gross weight as listed; 4.04 and 4.11 on two older copies of the page)"
+   },
+   "link": "https://www.shoptronica.com/ficheros/XT60PW.pdf",
+   "use": "bus plug if the XT30 is judged too small: 3.4 mm taller, 2.4 g heavier each, and CAN then needs its own plug",
+   "price": {
+    "1": {
+     "value": 1.05,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.tme.eu/eg/en/details/xt60pw-m/dc-power-connectors/amass/"
+    },
+    "100": {
+     "value": 0.87,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.tme.eu/eg/en/details/xt60pw-m/dc-power-connectors/amass/"
+    },
+    "500": {
+     "value": 0.77,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.tme.eu/eg/en/details/xt60pw-m/dc-power-connectors/amass/"
+    },
+    "2000": {
+     "value": 0.67,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.tme.eu/eg/en/details/xt60pw-m/dc-power-connectors/amass/"
+    }
+   },
+   "rating": {
+    "current_A": {
+     "value": 35,
+     "unit": "A max at 85 K rise",
+     "kind": "published",
+     "source": "https://www.china-amass.net/xt60pw-m-product/ and the 2026 catalogue https://www.china-amass.com/public/upload/20260207/7fa24f5a6f35ec66c7a115c07a34ab06.pdf"
+    },
+    "current_old_sheet_A": {
+     "value": [
+      45,
+      60
+     ],
+     "unit": "A rated and peak in sheet V1.2, no temperature rise given",
+     "kind": "published",
+     "source": "https://www.shoptronica.com/ficheros/XT60PW.pdf"
+    },
+    "burst_A": {
+     "value": 60,
+     "unit": "A for 1 minute under 60 K, cable plug with 12 AWG",
+     "kind": "published",
+     "source": "https://docs.holybro.com/power-module-and-pdb/power-module/connector-and-wire-rating"
+    }
+   },
+   "notes": "The maker cut its own figure from 45 A to 35 A between sheets. Use 35."
+  },
+  {
+   "id": "SGT-1D",
+   "group": "torque_sensing",
+   "part": "SGT-1D/350-SY11",
+   "maker": "Omega",
+   "dims_mm": {
+    "L": 7.0,
+    "W": 5.1,
+    "grid_L": 1.4,
+    "grid_W": 1.5,
+    "note": "two 45 degree grids of opposite hand on one carrier"
+   },
+   "mass": {
+    "value": 0.04,
+    "unit": "g",
+    "kind": "assumed",
+    "why": "polyimide carrier 7 x 5.1 x 0.06 mm and ribbon leads",
+    "low": 0.02,
+    "high": 0.08,
+    "settle": "weigh one"
+   },
+   "link": "https://assets.omega.com/pdf/test-and-measurement-equipment/strain-gauges/SGT_Shear_Gages.pdf",
+   "use": "half bridge for shear on the ring gear's sleeve, six of them",
+   "price": {
+    "1": {
+     "value": 10.2,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.omega.com/pptst/sgt_shear_gages.html (51.00 USD for five; an archived copy of the page)"
+    }
+   },
+   "rating": {
+    "R_ohm": {
+     "value": 350,
+     "unit": "ohm",
+     "kind": "published",
+     "source": "https://assets.omega.com/pdf/test-and-measurement-equipment/strain-gauges/SGT_Shear_Gages.pdf"
+    },
+    "max_V": {
+     "value": 5.5,
+     "unit": "V rms",
+     "kind": "published",
+     "source": "https://assets.omega.com/pdf/test-and-measurement-equipment/strain-gauges/SGT_Shear_Gages.pdf"
+    }
+   },
+   "notes": "The smallest pair of shear grids found on one carrier. It needs 5.1 mm along the axis; a sleeve slot of 3 mm is too short for it. HBK's 1-XY21-1.5/350 is 7.4 x 4.5 mm."
+  },
+  {
+   "id": "XY21-1.5",
+   "group": "torque_sensing",
+   "part": "1-XY21-1.5/350",
+   "maker": "HBK",
+   "dims_mm": {
+    "L": 7.4,
+    "W": 4.5,
+    "grid_L": 1.5,
+    "grid_W": 2.2,
+    "note": "V pair, 45 degrees either side of the axis"
+   },
+   "mass": {
+    "value": 0.04,
+    "unit": "g",
+    "kind": "assumed",
+    "why": "as SGT-1D",
+    "low": 0.02,
+    "high": 0.08
+   },
+   "link": "https://www.hbkworld.com/en/products/transducers/strain/experimental-testing/y-series/xy1-2-4",
+   "use": "shorter along the axis than SGT-1D, same job",
+   "rating": {
+    "R_ohm": {
+     "value": 350,
+     "unit": "ohm",
+     "kind": "published",
+     "source": "https://www.hbkworld.com/en/products/transducers/strain/experimental-testing/y-series/xy1-2-4"
+    },
+    "temp_max_C": {
+     "value": 200,
+     "unit": "C",
+     "kind": "published",
+     "source": "https://www.hbkworld.com/en/products/transducers/strain/experimental-testing/y-series/xy1-2-4"
+    }
+   },
+   "notes": "Price not on file. The 120 ohm 1-XY21-0.6/120 is 7.5 x 4.0 mm: the shortest found, at three times the current."
+  },
+  {
+   "id": "DP3x8",
+   "group": "fastener",
+   "part": "ISO 8734 dowel 3 m6 x 8",
+   "maker": "any",
+   "dims_mm": {
+    "d": 3,
+    "L": 8,
+    "tol": "m6"
+   },
+   "mass": {
+    "value": 0.441,
+    "unit": "g",
+    "kind": "computed",
+    "source": "pi/4 x 3^2 x 8 mm3 at 7.8 g/cm3"
+   },
+   "link": "https://boltport.com/weights/iso-8734/",
+   "use": "four in the thigh flange: they carry the knee's torque"
+  },
+  {
+   "id": "BSZ075N08NS5",
+   "group": "drive",
+   "part": "BSZ075N08NS5ATMA1",
+   "maker": "Infineon",
+   "dims_mm": {
+    "L": 3.3,
+    "W": 3.3,
+    "H": 1.0,
+    "package": "PG-TSDSON-8"
+   },
+   "mass": {
+    "value": 0.041,
+    "unit": "g",
+    "kind": "computed",
+    "source": "body 10.9 mm3 at 3.8 g/cm3, as for BSC030N08NS5"
+   },
+   "link": "https://www.infineon.com/part/BSZ075N08NS5",
+   "use": "joins the motor wires to ground when the battery is gone, one per phase",
+   "price": {
+    "1": {
+     "value": 0.489,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.newark.com/infineon/bsz075n08ns5atma1/mosfet-n-ch-80v-40a-150deg-c-69w/dp/12AC9456 (the copy read shows one price for every quantity: ask again)"
+    },
+    "100": {
+     "value": 0.489,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    }
+   },
+   "rating": {
+    "RDSon_mOhm": {
+     "value": 7.5,
+     "unit": "mOhm max at 10 V, 25 C; 10.2 at 6 V",
+     "kind": "published",
+     "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsz075n08ns5-datasheet-en.pdf"
+    },
+    "VDS": {
+     "value": 80,
+     "unit": "V",
+     "kind": "published",
+     "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsz075n08ns5-datasheet-en.pdf"
+    },
+    "IGSS_nA": {
+     "value": 100,
+     "unit": "nA max at 20 V, 25 C",
+     "kind": "published",
+     "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsz075n08ns5-datasheet-en.pdf"
+    },
+    "Qoss_nC": {
+     "value": 29,
+     "unit": "nC typical at 40 V",
+     "kind": "published",
+     "source": "https://www.mouser.com/datasheet/2/196/Infineon_BSZ075N08NS5_DataSheet_v02_03_EN-531319.pdf"
+    }
+   }
+  },
+  {
+   "id": "ISC016N08NM8",
+   "group": "drive",
+   "part": "ISC016N08NM8ATMA1",
+   "maker": "Infineon",
+   "dims_mm": {
+    "L": 6.15,
+    "W": 5.15,
+    "H": 1.0,
+    "package": "PG-TDSON-8, same pads as BSC030N08NS5"
+   },
+   "mass": {
+    "value": 0.12,
+    "unit": "g",
+    "kind": "computed",
+    "source": "body 31.7 mm3 at 3.8 g/cm3, as for BSC030N08NS5"
+   },
+   "link": "https://www.infineon.com/part/ISC016N08NM8",
+   "use": "twelve bridge switches, two in parallel per position",
+   "price": {
+    "1": {
+     "value": 4.06,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.digikey.com/en/products/detail/infineon-technologies/ISC016N08NM8ATMA1/29177106"
+    },
+    "10": {
+     "value": 2.659,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "100": {
+     "value": 1.8628,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "500": {
+     "value": 1.5424,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "5000": {
+     "value": 1.26012,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    }
+   },
+   "rating": {
+    "RDSon_mOhm": {
+     "value": 1.64,
+     "unit": "mOhm max at 10 V, 25 C; 1.46 typical; 1.54 max at 15 V",
+     "kind": "published",
+     "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-isc016n08nm8-datasheet-en.pdf"
+    },
+    "VDS": {
+     "value": 80,
+     "unit": "V",
+     "kind": "published",
+     "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-isc016n08nm8-datasheet-en.pdf"
+    },
+    "RthJC_K_W": {
+     "value": 0.57,
+     "unit": "K/W max, bottom; 0.38 typical",
+     "kind": "published",
+     "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-isc016n08nm8-datasheet-en.pdf"
+    },
+    "Qg_nC": {
+     "value": 99,
+     "unit": "nC max at 10 V; 76 typical",
+     "kind": "published",
+     "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-isc016n08nm8-datasheet-en.pdf"
+    }
+   },
+   "notes": "3,085 in stock when read, factory lead time 52 weeks. Same pads, also 80 V: IAUCN08S7N013ATMA1 (1.30 mOhm max, 0.69 K/W, 2.28 USD at 100, none in stock, https://www.digikey.com/en/products/detail/infineon-technologies/IAUCN08S7N013ATMA1/22157778) and ISC014N08NM6ATMA1 (1.45 mOhm max, 0.59 K/W, 3.30 USD at 100, none in stock, 52 weeks). onsemi NTMFWS1D5N08XT1G (1.43 mOhm max, 0.77 K/W, 1.97 USD at 100, 1,205 in stock) has its own footprint drawing: check it before mixing."
+  },
+  {
+   "id": "BSS138",
+   "group": "drive",
+   "part": "BSS138",
+   "maker": "onsemi",
+   "dims_mm": {
+    "L": 2.9,
+    "W": 2.4,
+    "H": 1.1,
+    "package": "SOT-23"
+   },
+   "mass": {
+    "value": 0.008,
+    "unit": "g",
+    "kind": "assumed",
+    "why": "SOT-23 is commonly given as 8 mg",
+    "low": 0.007,
+    "high": 0.01
+   },
+   "link": "https://www.onsemi.com/pdf/datasheet/bss138-d.pdf",
+   "use": "holds the brake's gate line down while the driver is alive",
+   "price": {
+    "1": {
+     "value": 0.39,
+     "unit": "USD",
+     "kind": "published",
+     "source": "https://www.digikey.com/en/products/detail/onsemi/BSS138/244294 (archived copy)"
+    },
+    "100": {
+     "value": 0.1674,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "1000": {
+     "value": 0.0749,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    },
+    "3000": {
+     "value": 0.0651,
+     "unit": "USD",
+     "kind": "published",
+     "source": "same page"
+    }
+   }
+  },
+  {
+   "id": "BAS116",
+   "group": "drive",
+   "part": "BAS116",
+   "maker": "Nexperia",
+   "dims_mm": {
+    "L": 2.9,
+    "W": 2.4,
+    "H": 1.1,
+    "package": "SOT-23"
+   },
+   "mass": {
+    "value": 0.008,
+    "unit": "g",
+    "kind": "assumed",
+    "why": "SOT-23",
+    "low": 0.007,
+    "high": 0.01
+   },
+   "link": "https://assets.nexperia.com/documents/data-sheet/BAS116.pdf",
+   "use": "lets the brake's stored voltage in and not out: 80 nA at 150 C at most",
+   "price": {
+    "100": {
+     "value": 0.05,
+     "unit": "USD",
+     "kind": "assumed",
+     "why": "price not on file; a small diode",
+     "low": 0.02,
+     "high": 0.15,
+     "settle": "ask a distributor"
+    }
+   }
+  }
+ ],
+ "warnings": [
+  "Distributor unit weights include reel and tape for small parts and are wrong by up to six times (Mouser lists 507 mg for a 120 mg MOSFET), so package masses here are body volume times a density taken from ST's published declaration.",
+  "The THK and IKO 5 mm crossed roller rings have no seals and come with clearance, not preload.",
+  "XT30 is rated for 100 mate cycles and about 20 A."
+ ]
+}

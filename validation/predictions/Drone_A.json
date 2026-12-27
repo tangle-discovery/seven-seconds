@@ -1,0 +1,138 @@
+{
+ "group": "Drone 36s40p",
+ "results": {
+  "kM": {
+   "predicted": 0.48890996547004917,
+   "low": 0.4286556411413199,
+   "high": 0.5297038576759123,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "kT": {
+   "predicted": 0.1608462412821858,
+   "low": 0.15000865013757747,
+   "high": 0.16679386836629134,
+   "target": 0.14817166046912364,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "R_LL": {
+   "predicted": 0.14442170668757517,
+   "low": 0.11659802282233252,
+   "high": 0.18361006674122704,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "L_LL": {
+   "predicted": 0.00017338532218713227,
+   "low": 0.00012498454412206608,
+   "high": 0.00016726384921843818,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "T_at_Ipk": {
+   "predicted": 7.169664523917695,
+   "low": 6.892130679188976,
+   "high": 7.65988537295671,
+   "target": 6.5,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "J_kgcm2": {
+   "predicted": 2.184292976498194,
+   "low": 2.0878343609591927,
+   "high": 2.253348602080385,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "mass_g": {
+   "predicted": 422.7446960057798,
+   "low": 407.68979263590865,
+   "high": 434.6223525092369,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "cogging_pp": {
+   "predicted": 0.10291017423834917,
+   "low": 0.0,
+   "high": 0.0,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "sat_ratio": {
+   "predicted": 0.8791843709288137,
+   "low": 0.8925909553568495,
+   "high": 0.9300024845120712,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "turns_eff": {
+   "predicted": 6,
+   "low": 6.0,
+   "high": 6.0,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "B_tooth": {
+   "predicted": 1.5028711290905612,
+   "low": 1.2814320628005698,
+   "high": 1.6144088611198821,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "copper_g": {
+   "predicted": 95.4712969402138,
+   "low": 79.47223523394072,
+   "high": 121.67322773690537,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "magnet_g": {
+   "predicted": 61.6210062423186,
+   "low": 55.49981863353109,
+   "high": 65.19175920411647,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "TI": {
+   "I_A": [
+    8.0,
+    13.3,
+    20.3,
+    27.8,
+    37.5,
+    50.7
+   ],
+   "outside_Nm": [
+    1.28,
+    2.09,
+    3.1,
+    4.18,
+    5.26,
+    6.5
+   ],
+   "ours_Nm": [
+    1.2718541442434774,
+    2.1034908969831014,
+    3.201879060978831,
+    4.224509798367138,
+    5.535306165829287,
+    7.169664523917695
+   ]
+  }
+ },
+ "note": "amperes and EMF are per delta winding by the research note (convention not printed). Resistance 73.7 / 62 mOhm: line or phase not stated, so not scored. The paper's own FE is 15 % above its own torque bench",
+ "thermal_error": null,
+ "seconds": 28.3
+}

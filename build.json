@@ -1,0 +1,2532 @@
+{
+ "_about": "How the knee goes together. Written by analysis/assembly/build.py from the steps in that file, design/knee.json and cad/out/. Nobody has built this machine: every hand time is judged, every force is computed, and what is published says so.",
+ "written": "2026-12-24T06:57Z",
+ "design_version": 7,
+ "rotor_tool": {
+  "pull": {
+   "side_N_per_mm": 445.0,
+   "side_when_touching_N": 186.0,
+   "axial_N": 22.2,
+   "stroke_mm": 17.1,
+   "source": "analysis/assembly/pull.json",
+   "kind": "computed"
+  },
+  "rod": {
+   "diameter_mm": 6.5,
+   "span_mm": 69.0,
+   "material": "316 stainless, ground (non-magnetic, and shielded by the rotor's own iron)",
+   "stiffness_N_per_mm": 2471,
+   "against_magnets": 5.6,
+   "start_offset_mm": 0.13,
+   "offset_held_mm": 0.159,
+   "side_force_N": 71,
+   "bending_MPa": 45,
+   "kind": "computed",
+   "source": "beam held at both ends, load in the middle; stiffness must beat the magnets or the rotor snaps over. Cantilevered from the rear plate alone it would be 0.3 times the magnets, so the front bridge is not optional"
+  },
+  "shims": {
+   "count": 4,
+   "thick_mm": 0.28,
+   "wide_mm": 8,
+   "long_mm": 41,
+   "material": "PET film",
+   "limit_offset_mm": 0.12,
+   "side_force_at_limit_N": 53,
+   "pull_out_N": 13,
+   "kind": "computed",
+   "source": "friction 0.25 assumed"
+  },
+  "screw": {
+   "thread": "M12 x 1 on the puller's tube, hand nut on the bridge",
+   "turns": 17.1,
+   "nut_torque_Nm": 0.08,
+   "kind": "computed",
+   "source": "nut factor 0.2 assumed; the magnets pull the rotor in, the screw only holds it back"
+  },
+  "parts": [
+   "rear plate on the cover rim, held by the six cover screw holes, on three feet; its middle hole of 17.56 mm lets the circlip pliers in",
+   "ground rod through the sun bore",
+   "front bridge on three legs, its spigot in the housing bore at the joint face",
+   "puller: a tube on the rod with four off-centre feet that pass the web holes and hook behind the spokes after 20 degrees of turn",
+   "hand nut on the tube's M12 x 1 thread",
+   "four PET strips",
+   "tube punch 17.5 mm across, its nose 10.2 x 14.7 mm: the rear bearing waits on it and is pushed by both rings at once",
+   "plastic sleeve 9.9 x 6.5 mm that keeps the waiting bearing in the middle of the rod",
+   "forked block 14 mm high for under the punch"
+  ],
+  "drawn": "analysis/assembly/tool.glb",
+  "mass_g": {
+   "tool_rear_plate": 124.7,
+   "tool_punch": 20.8,
+   "tool_sleeve": 0.2,
+   "tool_fork": 18.6,
+   "tool_rod": 27.7,
+   "tool_bridge": 151.1,
+   "tool_puller": 109.7,
+   "tool_nut": 14.0,
+   "tool_strip_1": 0.1,
+   "tool_strip_2": 0.1,
+   "tool_strip_3": 0.1,
+   "tool_strip_4": 0.1
+  },
+  "path_tests": [
+   {
+    "test": "rotor with puller out over 17.1 mm, against bridge, rod, strips, stator, housing",
+    "as_wanted": true
+   },
+   {
+    "test": "puller drawn off the rotor without turning: the feet must hold",
+    "as_wanted": true
+   },
+   {
+    "test": "puller turned back and drawn off: the feet must pass the web holes",
+    "as_wanted": true
+   },
+   {
+    "test": "four strips drawn out to the front through the bridge's slots, rotor home",
+    "as_wanted": true
+   },
+   {
+    "test": "bridge lifted off",
+    "as_wanted": true
+   },
+   {
+    "test": "the rear bearing waits on the punch's nose and does not fall through",
+    "as_wanted": true
+   },
+   {
+    "test": "rear bearing driven home by the punch, 14 mm, over the shaft's end",
+    "as_wanted": true
+   },
+   {
+    "test": "sleeve pushed back into the punch: room for the shaft's end",
+    "as_wanted": true
+   },
+   {
+    "test": "circlip, opened to 17 mm by its pliers, through the rear plate with the rod still in",
+    "as_wanted": true
+   }
+  ]
+ },
+ "hard_ring_route": {
+  "what": "The 103 inside teeth of ring 2, module 0.6, are finished after the ring is carburised and quenched, because the quench bends a thin ring.",
+  "kind": "published where a link stands; nobody has been asked for a price",
+  "first_choice": "Grind the flanks gap by gap after the quench and stay clear of the roots. One shop lists it: internal profile grinding from module 0.5 to 8, bores 40 to 400 mm, DIN 5 to 6, hardened rings, from one piece, 12 to 20 days. It lists 20CrMnTi, not our steel: ask whether they would grind ours.",
+  "first_choice_source": "https://hxcnc.com/product/internal-ring-gears/",
+  "second_choice": "Hard skiving with a carbide cutter, quicker for many rings. Machines take module 0.3 upward and cutters exist far below 0.6, but no shop on file says in writing that it skives a carburised ring this fine.",
+  "second_choice_sources": [
+   "https://www.dvs-technology.com/en/pittler/pittler-machinery/pskive",
+   "https://tool.diametal.com/en/robotics-application-gear-cutting-tools"
+  ],
+  "not_this": "Not wire cut after the quench. On 4340 steel wire cutting took the fatigue limit from about 900 to about 300 MPa, and shot peening brought it back to about 1,000. Another steel and no case, so a warning and not our number.",
+  "not_this_source": "https://ir.canterbury.ac.nz/server/api/core/bitstreams/b15040bb-cd63-45a0-8a44-b968d1f61ebc/content",
+  "if_neither_can_be_bought": "Honing or lapping only polishes: it cannot take out a ring bent by hundredths of a millimetre. A nitrided ring can always be bought, and is too weak for the full torque; what it would carry stands in shop_note.",
+  "shop_note": "analysis/gear/ring2_note.md"
+ },
+ "winding": {
+  "way_first": "loose teeth, by hand",
+  "way_at_100": "loose teeth, by hand",
+  "way_at_10000": "loose teeth, by machine",
+  "fill_asked": 0.445,
+  "gap_between_coils_mm": 0.24,
+  "gap_a_needle_needs_mm": [
+   2.0,
+   2.2
+  ],
+  "slot_mouth_mm": 2.56,
+  "strand_over_enamel_mm": 0.56,
+  "kind": "computed",
+  "source": "needle rule, 3.5 to 4 wire diameters between coils and a fill of about 0.4: https://www.researchgate.net/publication/224062332_Manufacturing_Methods_of_Stator_Cores_with_Concentrated_Windings; enamel from the seller's page, analysis/assembly/stator_split.json",
+  "says": "A needle winder cannot make this coil: it needs 2.0 to 2.2 mm between neighbours and 0.24 mm is there. One knee and a hundred: loose teeth, by hand. Ten thousand: loose teeth, by machine. Wind one tooth of a scrap stack before anything else is ordered: the fill is a promise until a coil is on the table.",
+  "order_round_the_stator": [
+   "A+",
+   "A-",
+   "C-",
+   "C+",
+   "B+",
+   "B-",
+   "A-",
+   "A+",
+   "C+",
+   "C-",
+   "B-",
+   "B+",
+   "A+",
+   "A-",
+   "C-",
+   "C+",
+   "B+",
+   "B-",
+   "A-",
+   "A+",
+   "C+",
+   "C-",
+   "B-",
+   "B+"
+  ],
+  "coils_in_a_phase": "8, in 2 path(s)",
+  "winding_factor": 0.933,
+  "order_means": "one coil a tooth, counted clockwise from the front; + is wound clockwise seen from the bore, - the other way; swap two motor wires if it turns backwards",
+  "core": "24 single teeth",
+  "wound_in": "12 groups of neighbouring teeth of one phase, 24 ends to join",
+  "why": "analysis/assembly/stator_split.json"
+ },
+ "needles_loose": {
+  "planet1": 39,
+  "planet2": 69
+ },
+ "press_fits": {
+  "stator_in_housing": {
+   "diameter_mm": 77.25,
+   "fit": "H7/s6",
+   "interference_um": [
+    29,
+    78
+   ],
+   "pressure_MPa": [
+    0.7,
+    1.9
+   ],
+   "push_N": [
+    312,
+    838
+   ],
+   "hoop_MPa": 53,
+   "heat_K": 71,
+   "room_at_100K_um": 103,
+   "kind": "computed",
+   "source": "ISO 286-2 limits, thick ring formula, friction 0.12 assumed (dry steel 0.1 to 0.2)",
+   "interference_at_80C_um": [
+    -22,
+    27
+   ],
+   "hot": "at the loose end the grip is gone at 80 C and the glue carries the motor's torque, which needs under 0.1 MPa"
+  },
+  "ring2_in_housing": {
+   "diameter_mm": 67.7,
+   "fit": "F7/h6",
+   "interference_um": [
+    -79,
+    -30
+   ],
+   "pressure_MPa": [
+    0.0,
+    0.0
+   ],
+   "push_N": [
+    0,
+    0
+   ],
+   "hoop_MPa": 0,
+   "heat_K": 13,
+   "room_at_100K_um": 188,
+   "kind": "computed",
+   "source": "ISO 286-2 limits, thick ring formula, friction 0.12 assumed (dry steel 0.1 to 0.2)"
+  },
+  "ring2_lug_in_slot": {
+   "width_mm": 5.0,
+   "fit": "H7/g6",
+   "play_um": [
+    4,
+    24
+   ],
+   "kind": "computed",
+   "source": "ISO 286-2 limits",
+   "play_at_the_output_arcmin": [
+    0.4,
+    2.4
+   ],
+   "says": "Unfilled, the play in the lugs is backlash at the output. The glue in the lugs takes it up; steel carries the torque."
+  },
+  "sun_tail_in_journal": {
+   "diameter_mm": 8.0,
+   "fit": "H7/h6",
+   "interference_um": [
+    -24,
+    0
+   ],
+   "pressure_MPa": [
+    0.0,
+    0.0
+   ],
+   "push_N": [
+    0,
+    0
+   ],
+   "hoop_MPa": 0,
+   "heat_K": 543,
+   "room_at_100K_um": 9,
+   "kind": "computed",
+   "source": "ISO 286-2 limits, thick ring formula, friction 0.12 assumed (dry steel 0.1 to 0.2)"
+  },
+  "planet2_pin_in_carrier": {
+   "diameter_mm": 13.0,
+   "fit": "H7/s6",
+   "interference_um": [
+    10,
+    39
+   ],
+   "pressure_MPa": [
+    10.4,
+    40.6
+   ],
+   "push_N": [
+    265,
+    1034
+   ],
+   "hoop_MPa": 169,
+   "heat_K": 293,
+   "room_at_100K_um": -9,
+   "kind": "computed",
+   "source": "ISO 286-2 limits, thick ring formula, friction 0.12 assumed (dry steel 0.1 to 0.2)"
+  },
+  "planet1_pin_in_carrier": {
+   "diameter_mm": 6.5,
+   "fit": "H7/r6",
+   "interference_um": [
+    4,
+    28
+   ],
+   "pressure_MPa": [
+    24.9,
+    174.2
+   ],
+   "push_N": [
+    171,
+    1195
+   ],
+   "hoop_MPa": 458,
+   "heat_K": 1043,
+   "room_at_100K_um": -21,
+   "kind": "computed",
+   "source": "ISO 286-2 limits, thick ring formula, friction 0.12 assumed (dry steel 0.1 to 0.2)"
+  }
+ },
+ "glue_lines": [
+  {
+   "joint": "ring 1 in its 7075 cup",
+   "torque_Nm": 34.2,
+   "stress_MPa": 1.73,
+   "loctite_648_at_80C_MPa": 14.0,
+   "times_over": 8.1,
+   "at": "1.5 times the peak",
+   "kind": "computed",
+   "source": "stress from cad/out/joints.json; strength from https://datasheets.tdx.henkel.com/LOCTITE-648-en_GL.pdf, hot curve times the value on aluminium pins after 72 h. One static pull: the sheet gives no fatigue figure"
+  },
+  {
+   "joint": "sun 1 tail in the rotor journal",
+   "torque_Nm": 8.12,
+   "stress_MPa": 3.84,
+   "loctite_648_at_80C_MPa": 14.0,
+   "times_over": 3.7,
+   "at": "1.5 times the peak",
+   "kind": "computed",
+   "source": "stress from cad/out/joints.json; strength from https://datasheets.tdx.henkel.com/LOCTITE-648-en_GL.pdf, hot curve times the value on aluminium pins after 72 h. One static pull: the sheet gives no fatigue figure"
+  }
+ ],
+ "screws": {
+  "M2": {
+   "size": "M2",
+   "preload_N": 826,
+   "torque_Nm": 0.33,
+   "kind": "computed",
+   "source": "60% of proof load of class 10.9, countersunk socket head taken at 80%, nut factor 0.2, all assumed; settle with five screws to failure in a scrap housing"
+  },
+  "M2.5": {
+   "size": "M2.5",
+   "preload_N": 1351,
+   "torque_Nm": 0.68,
+   "kind": "computed",
+   "source": "60% of proof load of class 10.9, countersunk socket head taken at 80%, nut factor 0.2, all assumed; settle with five screws to failure in a scrap housing"
+  },
+  "M3": {
+   "size": "M3",
+   "preload_N": 2004,
+   "torque_Nm": 1.2,
+   "kind": "computed",
+   "source": "60% of proof load of class 10.9, countersunk socket head taken at 80%, nut factor 0.2, all assumed; settle with five screws to failure in a scrap housing"
+  }
+ },
+ "steps": [
+  {
+   "id": "S1",
+   "module": "stator",
+   "do": "Check the 24 bonded teeth: faces clean, no burr. Fold a slot liner round each and clip on its two end caps.",
+   "parts": [
+    "stator_core",
+    "stator_insulation"
+   ],
+   "after": [],
+   "hands_min_first": {
+    "value": 48.0,
+    "low": 30.0,
+    "high": 80.0
+   },
+   "hands_min_at_100": {
+    "value": 10,
+    "low": 6,
+    "high": 18
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "a fifth of the hand time for loose teeth in knee/cost.py"
+   },
+   "wait_source": null,
+   "tools": "tweezers, flat stone, micrometer over the two faces",
+   "watch": "A torn liner is a short to the housing later. A burr on a face opens the bore: 0.01 mm on every tooth is 0.08 mm on the ring.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "Fold a paper liner round every tooth. A torn one is a short later.",
+   "say_number_from": ""
+  },
+  {
+   "id": "S2",
+   "module": "stator",
+   "do": "Wind the 24 teeth on a hand-guided winder, 14 turns of 3 x 0.511 mm wire side by side in rows, neighbours of one phase in one go, in the order given under winding. Leave the ends long.",
+   "parts": [
+    "coil"
+   ],
+   "after": [
+    "S1"
+   ],
+   "hands_min_first": {
+    "value": 34,
+    "low": 17,
+    "high": 67
+   },
+   "hands_min_at_100": {
+    "value": 14,
+    "low": 7,
+    "high": 40
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "0.1 min a turn, knee/cost.py. A machine takes 20 s for two pieces: see wind_seg_s there"
+   },
+   "wait_source": null,
+   "tools": "hand-guided winder, spindle clamp for the tooth, wire tension weight",
+   "watch": "Rows, not a heap: 42 wires fit in plain rows and 42 are wanted. Neighbouring coils end up 0.24 mm apart, so one proud turn and the ring does not close.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "14 turns on each tooth, in rows. One proud turn blocks its neighbour.",
+   "say_number_from": "design/knee.json"
+  },
+  {
+   "id": "SR",
+   "module": "stator",
+   "do": "Stand the 24 teeth round a 61.03 mm mandrel in winding order, put the steel band round them and tighten until every joint is shut.",
+   "parts": [],
+   "after": [
+    "S2"
+   ],
+   "hands_min_first": {
+    "value": 36.0,
+    "low": 22.5,
+    "high": 60.0
+   },
+   "hands_min_at_100": {
+    "value": 8,
+    "low": 5,
+    "high": 15
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "part of the hand time for loose teeth in knee/cost.py"
+   },
+   "wait_source": null,
+   "tools": "61.03 mm mandrel with a release coat good for more than 210 C, steel band over two turns of PTFE tape, lamp behind the joints, 0.02 mm feeler",
+   "watch": "Tape under the band, everywhere: resin creeps between the teeth and would glue the band on. Not wax: the bake goes to 210 C; ask the seller of the release coat for its limit. The band stays on until the resin has set. A joint that takes the 0.02 mm feeler has dirt in it.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "Stand 24 teeth round the mandrel. Tighten the band until no light shows through.",
+   "say_number_from": "design/knee.json"
+  },
+  {
+   "id": "S3",
+   "module": "stator",
+   "do": "Join the phase crossovers and the star with silver braze, sleeve them, tie them down on the end turns. Lay three glass temperature sensors (250 C type) between the end turns, each between two neighbouring coils of one phase, one a phase, leads in polyimide sleeve.",
+   "parts": [
+    "jumper_u",
+    "jumper_v",
+    "jumper_w",
+    "star_ring",
+    "phase_lead",
+    "winding_sensor_1",
+    "winding_sensor_2",
+    "winding_sensor_3"
+   ],
+   "after": [
+    "SR"
+   ],
+   "hands_min_first": {
+    "value": 120.0,
+    "low": 75.0,
+    "high": 200.0
+   },
+   "hands_min_at_100": {
+    "value": 25,
+    "low": 15,
+    "high": 45
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "part of the hand work in knee/cost.py: half of 240 min for loose teeth, three quarters of 150 for a whole core"
+   },
+   "wait_source": null,
+   "tools": "resistance tongs, silver braze, wet felt on the coil, polyimide sleeve, lacing cord",
+   "watch": "No soft solder here: lead solder melts near 183 C and lead free near 217, and the resin bakes at 210. The crossovers must stay inside the bore of the housing ledge: gauge with a ring before resin.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "Join the coil ends, sleeve them, tie them. The three heat sensors hide here.",
+   "say_number_from": ""
+  },
+  {
+   "id": "S4",
+   "module": "stator",
+   "do": "Measure: three resistances within 2%, surge test, 500 V from copper to iron.",
+   "parts": [],
+   "after": [
+    "S3"
+   ],
+   "hands_min_first": {
+    "value": 15,
+    "low": 10,
+    "high": 25
+   },
+   "hands_min_at_100": {
+    "value": 3,
+    "low": 2,
+    "high": 6
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "milliohm meter, surge tester",
+   "watch": "Last chance to rewind a tooth. After resin the stator is scrap.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "500 volts from copper to iron. Nothing should happen.",
+   "say_number_from": ""
+  },
+  {
+   "id": "S5",
+   "module": "stator",
+   "do": "Pot the winding: stand the ring of teeth on its coated mandrel, a silicone cup on each end, everything at 60 C. Draw CoolTherm EP-2000 in from below under vacuum, let the air back in, top up, then bake. Weigh before and after: 21 g more, or there are holes. The band stays on: the resin makes one ring of the teeth.",
+   "parts": [
+    "varnish"
+   ],
+   "after": [
+    "S4"
+   ],
+   "hands_min_first": {
+    "value": 40,
+    "low": 25,
+    "high": 70
+   },
+   "hands_min_at_100": {
+    "value": 12,
+    "low": 6,
+    "high": 25
+   },
+   "wait_min": 540,
+   "wait_is": "resin: 2 h each at 120, 150, 180 and 210 C, about 1 h to heat and cool",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": {
+    "kind": "published",
+    "source": "CoolTherm EP-2000 sheet DS4323E, in analysis/buyable.json; the hour to heat and cool is assumed"
+   },
+   "tools": "vacuum pot, two silicone cups, oven, scale, the mandrel and taped band of step SR",
+   "watch": "Baked before it meets the housing: 6082-T6 softens above about 180 C, and a magnet of this grade must never see 210 C.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "21 grams of resin creep in under vacuum, then bake for 9 hours.",
+   "say_number_from": "analysis/assembly/resin.json"
+  },
+  {
+   "id": "S6",
+   "module": "stator",
+   "do": "Take the band and its tape off. Clean the outside of the stack to bare metal, gauge the bore with a 60.9 mm plug, repeat the 500 V test. Measure the outside in six places and take a housing whose bore is 0.05 to 0.08 mm smaller.",
+   "parts": [],
+   "after": [
+    "S5"
+   ],
+   "hands_min_first": {
+    "value": 20,
+    "low": 10,
+    "high": 30
+   },
+   "hands_min_at_100": {
+    "value": 4,
+    "low": 3,
+    "high": 8
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "scraper, plug gauge, micrometer",
+   "watch": "A drop of resin in the bore is the first thing the rotor will hit.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "A 60.9 mm plug must fall through the bore by itself.",
+   "say_number_from": "cad/layout.py"
+  },
+  {
+   "id": "H1",
+   "module": "stator",
+   "do": "Heat the empty motor housing to 120 C, wipe Loctite 648 on the stack, drop the stack in from the front until it sits on the ledge, turned so the six leads meet the three windows. At 100 K the bore is 103 um bigger than the largest stack.",
+   "parts": [
+    "motor_housing",
+    "adhesive"
+   ],
+   "after": [
+    "S6"
+   ],
+   "hands_min_first": {
+    "value": 15,
+    "low": 10,
+    "high": 25
+   },
+   "hands_min_at_100": {
+    "value": 4,
+    "low": 3,
+    "high": 8
+   },
+   "wait_min": 60,
+   "wait_is": "cool to room temperature",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": {
+    "kind": "assumed",
+    "source": "cooling and handling"
+   },
+   "tools": "oven, gloves, depth stop",
+   "watch": "Leads through the windows first. Once cold it needs up to 1 kN to move, so there is no second try.",
+   "way_in": "front",
+   "feature_it_needs": "0.5 mm x 20 degree lead-in on the bore",
+   "say": "Housing at 120 degrees, stack cold: it drops in. Then the housing shrinks tight.",
+   "say_number_from": "press_fits"
+  },
+  {
+   "id": "H2",
+   "module": "stator",
+   "do": "Clock the stator bore from the two bearing seats: 0.05 mm at most.",
+   "parts": [],
+   "after": [
+    "H1"
+   ],
+   "hands_min_first": {
+    "value": 15,
+    "low": 10,
+    "high": 25
+   },
+   "hands_min_at_100": {
+    "value": 3,
+    "low": 2,
+    "high": 5
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "mandrel in the bearing seats, dial",
+   "watch": "Every 0.1 mm here is 44 N of steady side pull on the two small bearings.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "The needle may move 0.05 mm. More, and the rotor will scrape.",
+   "say_number_from": ""
+  },
+  {
+   "id": "H3",
+   "module": "stator",
+   "do": "Drop the wave spring (CM15-L1, three turns) on its shoulder in the front bearing seat.",
+   "parts": [
+    "preload_spring"
+   ],
+   "after": [
+    "H2"
+   ],
+   "hands_min_first": {
+    "value": 2,
+    "low": 1,
+    "high": 3
+   },
+   "hands_min_at_100": {
+    "value": 0.5,
+    "low": 0.3,
+    "high": 1
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "tweezers, grease to hold it",
+   "watch": "Forgotten springs are found at the end of line, by noise.",
+   "way_in": "front",
+   "feature_it_needs": "",
+   "say": "Drop in the wave spring. Forget it and you hear it later.",
+   "say_number_from": ""
+  },
+  {
+   "id": "R1",
+   "module": "rotor",
+   "do": "Glue the first sun's tail into the rotor journal with Loctite 648. It slides by hand (H7/h6, 0 to 24 um of play for the glue) until the tooth ends sit on the hub. Then check the teeth against the journal: 0.01 mm at most.",
+   "parts": [
+    "rotor_cup",
+    "sun1",
+    "adhesive"
+   ],
+   "after": [],
+   "hands_min_first": {
+    "value": 15,
+    "low": 8,
+    "high": 25
+   },
+   "hands_min_at_100": {
+    "value": 3,
+    "low": 2,
+    "high": 5
+   },
+   "wait_min": 15,
+   "wait_is": "648 to handling strength",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": {
+    "kind": "published",
+    "source": "https://datasheets.tdx.henkel.com/LOCTITE-648-en_GL.pdf: 13.5 MPa after 15 min"
+   },
+   "tools": "stop sleeve, dial on two V blocks",
+   "watch": "Before the magnets: a press, a hammer or heat near them is how they break or fade. Glue only on the front half of the tail, or it ends up in the bore the guide rod needs.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "The sun slides in by hand. In 15 minutes the glue has it.",
+   "say_number_from": "the glue's sheet, wait_source"
+  },
+  {
+   "id": "R2",
+   "module": "rotor",
+   "do": "Glue the 14 north magnets into every second place of a plastic comb (1.20 mm teeth), Loctite AA 326 on the magnet, activator SF 7649 on the cup. After 15 min the 14 south magnets go into the places between.",
+   "parts": [
+    "magnet",
+    "adhesive"
+   ],
+   "after": [
+    "R1"
+   ],
+   "hands_min_first": {
+    "value": 34.0,
+    "low": 20,
+    "high": 60
+   },
+   "hands_min_at_100": {
+    "value": 14.0,
+    "low": 8,
+    "high": 22
+   },
+   "wait_min": 1440,
+   "wait_is": "AA 326 to full strength at 23 C",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": {
+    "kind": "published",
+    "source": "https://datasheets.tdx.henkel.com/LOCTITE-AA-326-en_GL.pdf: assemble within 15 min of the activator, 24 to 72 h to full strength"
+   },
+   "tools": "printed comb and end stop, plastic tweezers, pole marker pen, viewing film",
+   "watch": "Neighbours of opposite pole jump sideways together and chip: that is what the comb is for. Wear glasses. Mark every magnet's pole on the outside with a pen before you start.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "14 magnets first, every second place. Neighbours jump at each other and chip.",
+   "say_number_from": "design/knee.json"
+  },
+  {
+   "id": "R3",
+   "module": "rotor",
+   "do": "Check pole order with viewing film, wipe squeeze-out, measure the outside: 60.23 mm, 0.05 mm at most out of round. Then a rolling magnet test: push each one with 50 N.",
+   "parts": [],
+   "after": [
+    "R2"
+   ],
+   "hands_min_first": {
+    "value": 10,
+    "low": 6,
+    "high": 20
+   },
+   "hands_min_at_100": {
+    "value": 2,
+    "low": 1,
+    "high": 4
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "viewing film, V blocks and dial, push gauge",
+   "watch": "One reversed magnet still turns. It costs torque and shows as a growl.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "Push every magnet with 50 newtons now, not at 4,900 turns a minute.",
+   "say_number_from": "design/spec.json, design/knee.json"
+  },
+  {
+   "id": "R4",
+   "module": "rotor",
+   "do": "Balance the rotor on its journal, taking metal from the web.",
+   "parts": [],
+   "after": [
+    "R3"
+   ],
+   "hands_min_first": {
+    "value": 15,
+    "low": 8,
+    "high": 30
+   },
+   "hands_min_at_100": {
+    "value": 4,
+    "low": 2,
+    "high": 8
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "balancer, 3 mm drill",
+   "watch": "Drill chips stick to the magnets: tape them first, clean with putty after.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "Drill a little from the web until it stops shaking.",
+   "say_number_from": ""
+  },
+  {
+   "id": "R5",
+   "module": "rotor",
+   "do": "Push the front bearing onto the journal from the rear against its shoulder, by its inner ring.",
+   "parts": [
+    "rotor_bearing_front"
+   ],
+   "after": [
+    "R4"
+   ],
+   "hands_min_first": {
+    "value": 4,
+    "low": 2,
+    "high": 6
+   },
+   "hands_min_at_100": {
+    "value": 1,
+    "low": 0.5,
+    "high": 2
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "tube punch on the inner ring only",
+   "watch": "Pushing by the outer ring dents the races, and a dented race is a noise for life.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "Push the bearing by its inner ring only. Its balls must feel nothing.",
+   "say_number_from": ""
+  },
+  {
+   "id": "GA",
+   "module": "gears",
+   "do": "Glue six shear gauges on the webs of the second ring gear's sleeve, two grids each, wire them as one bridge with three grids in a row in every arm, coat them, lay the flat lead into the lug slot.",
+   "parts": [
+    "torque_gauge",
+    "gauge_leads",
+    "adhesive"
+   ],
+   "after": [],
+   "hands_min_first": {
+    "value": 190,
+    "low": 115,
+    "high": 380
+   },
+   "hands_min_at_100": {
+    "value": 38,
+    "low": 23,
+    "high": 76
+   },
+   "wait_min": 120,
+   "wait_is": "gauge adhesive, two hours warm",
+   "time_source": {
+    "kind": "assumed",
+    "source": "150 min for four gauges, judged by walking the step, and 20 for each one more"
+   },
+   "wait_source": {
+    "kind": "assumed",
+    "source": "typical hot curing gauge adhesive; read it off the sheet of the one bought, which is not on file"
+   },
+   "tools": "microscope, clamp with silicone pad, 0.2 mm solder, ohmmeter to 1 Gohm",
+   "watch": "Ring gear bare, abraded, clean. A gauge that creeps cannot be calibrated.",
+   "way_in": "bench",
+   "feature_it_needs": "5.1 mm of plain sleeve along the axis for a real gauge (SGT-1D in analysis/buyable.json), 4.5 with 1-XY21-1.5/350",
+   "say": "Six gauges on thin webs. They will feel what the knee carries.",
+   "say_number_from": ""
+  },
+  {
+   "id": "G1",
+   "module": "gears",
+   "do": "Press the four thigh dowels into the bare housing. Then slide the second ring gear in from the rear by hand, six lugs in their slots, Loctite 648 on the lug flanks only, until it sits on the front shoulder.",
+   "parts": [
+    "gear_housing",
+    "ring2",
+    "thigh_dowel",
+    "adhesive"
+   ],
+   "after": [
+    "GA"
+   ],
+   "hands_min_first": {
+    "value": 15,
+    "low": 9,
+    "high": 25
+   },
+   "hands_min_at_100": {
+    "value": 4,
+    "low": 2,
+    "high": 7
+   },
+   "wait_min": 15,
+   "wait_is": "648 to handling strength",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": {
+    "kind": "published",
+    "source": "https://datasheets.tdx.henkel.com/LOCTITE-648-en_GL.pdf: 13.5 MPa after 15 min"
+   },
+   "tools": "lug guide pins, needle tip, lead held up with tape",
+   "watch": "Before it goes in, look at the shop's report: out of round after hardening, roots untouched, case left on the flanks (analysis/gear/ring2_note.md). Grease on the seat comes after, from the front edge, or it kills the glue 2 mm away. The glue only fills 4 to 24 um of play, worth up to 2.4 arcmin at the output; the steel lugs carry the torque.",
+   "way_in": "rear",
+   "feature_it_needs": "slots reamed to H7, no hard anodise in them",
+   "say": "The big ring gear slides in by hand. Six lugs hold it.",
+   "say_number_from": ""
+  },
+  {
+   "id": "G1c",
+   "module": "gears",
+   "do": "Leave the glue in the lugs, the first ring gear and the sun to harden. Other work goes on.",
+   "parts": [],
+   "after": [
+    "G1",
+    "G9"
+   ],
+   "hands_min_first": {
+    "value": 0,
+    "low": 0,
+    "high": 0
+   },
+   "hands_min_at_100": {
+    "value": 0,
+    "low": 0,
+    "high": 0
+   },
+   "wait_min": 1440,
+   "wait_is": "Loctite 648 to about 85% of full strength at 22 C; full strength is 72 h",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": {
+    "kind": "published",
+    "source": "https://datasheets.tdx.henkel.com/LOCTITE-648-en_GL.pdf, cure curve"
+   },
+   "tools": "",
+   "watch": "No weight, no drive and no run-in on the gears before this is over: the 25 N.m of step G12 go through this glue.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "Leave the glue alone for 24 hours.",
+   "say_number_from": "the glue's sheet, wait_source"
+  },
+  {
+   "id": "G2",
+   "module": "gears",
+   "do": "Lay 23 needles into each second-stage planet with stiff grease, slide the planet and its two washers into the carrier window, push the hollow pin through from the rear with Loctite 638 on its two ends only, stake it.",
+   "parts": [
+    "planet2",
+    "needles2",
+    "washer2",
+    "pin2",
+    "carrier2",
+    "adhesive",
+    "grease"
+   ],
+   "after": [],
+   "hands_min_first": {
+    "value": 45,
+    "low": 30,
+    "high": 80
+   },
+   "hands_min_at_100": {
+    "value": 12,
+    "low": 8,
+    "high": 20
+   },
+   "wait_min": 15,
+   "wait_is": "638 to handling strength",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": {
+    "kind": "published",
+    "source": "https://datasheets.tdx.henkel.com/LOCTITE-638-en_GL.pdf: 13.5 MPa after 15 min"
+   },
+   "tools": "arbor press, needle comb, 638 on a needle tip",
+   "watch": "The front pin bore is blind, so no dummy pin can leave: the needles stand by grease and by filling the ring. Count them: 69. Any 638 on a needle locks the planet.",
+   "way_in": "bench",
+   "feature_it_needs": "1 mm x 15 degree nose on the pin, vent hole in the floor of the bore",
+   "say": "23 loose needles in each planet. Only grease holds them until the pin comes.",
+   "say_number_from": "cad/layout.py"
+  },
+  {
+   "id": "G3",
+   "module": "gears",
+   "do": "Warm the gear housing to 70 C, drop the crossed roller bearing into its front, outer ring on its shoulder. Seat 61 N6: up to 33 um tight when cold, 34 K opens it with 15 um to spare.",
+   "parts": [
+    "output_bearing_outer",
+    "output_bearing_inner",
+    "output_bearing_rollers"
+   ],
+   "after": [
+    "G1"
+   ],
+   "hands_min_first": {
+    "value": 4,
+    "low": 2,
+    "high": 6
+   },
+   "hands_min_at_100": {
+    "value": 1,
+    "low": 0.5,
+    "high": 2
+   },
+   "wait_min": 20,
+   "wait_is": "cool",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": {
+    "kind": "assumed",
+    "source": "cooling and handling"
+   },
+   "tools": "oven, gloves",
+   "watch": "Drop, do not press: a press through the rollers marks the races. The hub is a loose fit (50 f6), so the flange clamp, not the fit, holds the inner ring.",
+   "way_in": "front",
+   "feature_it_needs": "",
+   "say": "Housing at 70 degrees: the bearing drops in. Cold, you would have to press.",
+   "say_number_from": "press_fits"
+  },
+  {
+   "id": "G4",
+   "module": "gears",
+   "do": "From the rear, bring carrier two with its planets through the second ring gear, rocking it until all three planets find their teeth, and on until its hub is through the inner ring.",
+   "parts": [
+    "grease"
+   ],
+   "after": [
+    "G2",
+    "G3"
+   ],
+   "hands_min_first": {
+    "value": 10,
+    "low": 5,
+    "high": 20
+   },
+   "hands_min_at_100": {
+    "value": 2,
+    "low": 1,
+    "high": 4
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "hands",
+   "watch": "Tooth counts share out evenly between planets, so any tooth will do: no marks to match. Never force it.",
+   "way_in": "rear",
+   "feature_it_needs": "",
+   "say": "Rock it gently until all three planets find their teeth. Never force it.",
+   "say_number_from": ""
+  },
+  {
+   "id": "G5a",
+   "module": "gears",
+   "do": "Set the output flange on dry, press down with 50 N, read the gap between flange and hub at three places. Take the shim that is 0.01 to 0.03 mm thinner than the gap: the flange must land on the bearing ring first.",
+   "parts": [
+    "flange_shim"
+   ],
+   "after": [
+    "G4"
+   ],
+   "hands_min_first": {
+    "value": 12,
+    "low": 7,
+    "high": 20
+   },
+   "hands_min_at_100": {
+    "value": 3,
+    "low": 2,
+    "high": 5
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "feeler gauges, shims of 0.08 to 0.20 mm in steps of 0.02",
+   "watch": "Ring width runs 0 to 0.12 mm under 5 mm from the maker. Without the shim the ring is loose, or the flange is bent.",
+   "way_in": "front",
+   "feature_it_needs": "",
+   "say": "Measure the gap, pick the shim. Hundredths of a millimetre decide this one.",
+   "say_number_from": ""
+  },
+  {
+   "id": "G5",
+   "module": "gears",
+   "do": "Fit shim and output flange from the front with its three M2.5 screws, 0.68 N.m, one drop of Loctite 243 each.",
+   "parts": [
+    "output_flange",
+    "flange_screw",
+    "adhesive"
+   ],
+   "after": [
+    "G5a"
+   ],
+   "hands_min_first": {
+    "value": 6,
+    "low": 4,
+    "high": 10
+   },
+   "hands_min_at_100": {
+    "value": 1.5,
+    "low": 1,
+    "high": 3
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "T8 driver",
+   "watch": "These only hold it together. The shank screws make the joint on the robot.",
+   "way_in": "front",
+   "feature_it_needs": "",
+   "say": "Three small screws, 0.7 newton metres. The leg's own screws do the real work.",
+   "say_number_from": "screws"
+  },
+  {
+   "id": "G6",
+   "module": "gears",
+   "do": "Slide the lip seal and the keeper on over the flange, then the 12 keeper screws, 0.33 N.m, crosswise in two rounds. Feel for a gap between keeper and housing all round: it must be there.",
+   "parts": [
+    "output_seal",
+    "bearing_keeper",
+    "keeper_screw",
+    "adhesive"
+   ],
+   "after": [
+    "G5"
+   ],
+   "hands_min_first": {
+    "value": 15,
+    "low": 10,
+    "high": 25
+   },
+   "hands_min_at_100": {
+    "value": 4,
+    "low": 2,
+    "high": 6
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "T6 driver, plastic cone over the flange edge, 0.03 mm feeler",
+   "watch": "Flange first, keeper after: the lip then trails over the edge instead of folding under it. No gap means the keeper sits on the housing and the bearing's outer ring can creep.",
+   "way_in": "front",
+   "feature_it_needs": "0.5 mm x 20 degree edge on the flange",
+   "say": "Twelve screws, crosswise. The ring must press on the bearing, not the housing.",
+   "say_number_from": ""
+  },
+  {
+   "id": "G7s",
+   "module": "gears",
+   "do": "Plug the second sun into the toothed bore of the front carrier plate, Loctite 648 on its rear half, three laser tacks behind. Check the teeth against the plate: 0.02 mm.",
+   "parts": [
+    "sun2",
+    "carrier1_front",
+    "adhesive"
+   ],
+   "after": [],
+   "hands_min_first": {
+    "value": 15,
+    "low": 9,
+    "high": 25
+   },
+   "hands_min_at_100": {
+    "value": 3,
+    "low": 2,
+    "high": 6
+   },
+   "wait_min": 15,
+   "wait_is": "648 to handling strength",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": {
+    "kind": "published",
+    "source": "https://datasheets.tdx.henkel.com/LOCTITE-648-en_GL.pdf: 13.5 MPa after 15 min"
+   },
+   "tools": "laser welder, V block, dial",
+   "watch": "Tacks go on the rear face only: the front face is where the thrust ring runs.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "Plug in the second sun, glue it, tack it. Its teeth must run true.",
+   "say_number_from": ""
+  },
+  {
+   "id": "G7",
+   "module": "gears",
+   "do": "Press the three first-stage pins into carrier one, 13 needles and two washers and a planet on each, close with the rear plate.",
+   "parts": [
+    "carrier1_rear",
+    "planet1",
+    "needles1",
+    "washer1",
+    "pin1",
+    "grease"
+   ],
+   "after": [
+    "G7s"
+   ],
+   "hands_min_first": {
+    "value": 35,
+    "low": 20,
+    "high": 60
+   },
+   "hands_min_at_100": {
+    "value": 9,
+    "low": 6,
+    "high": 15
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "small arbor press, tweezers",
+   "watch": "39 needles of 2.0 mm. Weigh the pot before and after: the count must be right.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "13 needles, two washers and a planet on each pin. Count the needles twice.",
+   "say_number_from": "cad/layout.py"
+  },
+  {
+   "id": "G8",
+   "module": "gears",
+   "do": "Three laser welds on the tenons of carrier one.",
+   "parts": [],
+   "after": [
+    "G7"
+   ],
+   "hands_min_first": {
+    "value": 10,
+    "low": 5,
+    "high": 20
+   },
+   "hands_min_at_100": {
+    "value": 1.5,
+    "low": 1,
+    "high": 3
+   },
+   "wait_min": 5,
+   "wait_is": "cool",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": {
+    "kind": "assumed",
+    "source": "cooling and handling"
+   },
+   "tools": "laser welder, copper heat sink",
+   "watch": "Tenons were masked from carburising, or the weld cracks. Keep spatter off the needles: tape over the planets.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "Three small welds. Tape over the planets first, or sparks get in.",
+   "say_number_from": ""
+  },
+  {
+   "id": "G9",
+   "module": "gears",
+   "do": "Glue the first ring gear into its aluminium cup with Loctite 648 over the whole seat, a full wet ring, wiped behind. Then the grease shield into the rear of the ring gear.",
+   "parts": [
+    "ring1",
+    "ring1_cup",
+    "grease_shield",
+    "adhesive"
+   ],
+   "after": [],
+   "hands_min_first": {
+    "value": 10,
+    "low": 6,
+    "high": 16
+   },
+   "hands_min_at_100": {
+    "value": 3,
+    "low": 2,
+    "high": 5
+   },
+   "wait_min": 15,
+   "wait_is": "648 to handling strength",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": {
+    "kind": "published",
+    "source": "https://datasheets.tdx.henkel.com/LOCTITE-648-en_GL.pdf: 13.5 MPa after 15 min"
+   },
+   "tools": "fingers, turntable, lint-free wipe",
+   "watch": "This glue line does carry torque: see glue_lines. Both sides bare metal, no anodise, activator SF 7649 on the aluminium.",
+   "way_in": "rear",
+   "feature_it_needs": "",
+   "say": "Glue the small ring gear into its cup. This glue carries the torque.",
+   "say_number_from": "glue_lines"
+  },
+  {
+   "id": "G10",
+   "module": "gears",
+   "do": "Grease stage two, put the thrust ring on the sun neck, slide carrier one in from the rear until the second sun is home between the three planets.",
+   "parts": [
+    "thrust_ring",
+    "grease"
+   ],
+   "after": [
+    "G4",
+    "G8",
+    "G6"
+   ],
+   "hands_min_first": {
+    "value": 6,
+    "low": 3,
+    "high": 12
+   },
+   "hands_min_at_100": {
+    "value": 1.5,
+    "low": 1,
+    "high": 3
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "syringe with a scale under it",
+   "watch": "Turn the output flange a little while pushing: the teeth fall in.",
+   "way_in": "rear",
+   "feature_it_needs": "0.3 mm x 30 degree edge on the sun's leading tooth ends",
+   "say": "Slide the first stage in. Wiggle the output and the teeth fall together.",
+   "say_number_from": ""
+  },
+  {
+   "id": "G11",
+   "module": "gears",
+   "do": "Grease stage one (2.4 g for both stages together), slide the first ring gear's cup over its planets, its lugs into the slots, six M2 screws into the housing between the lugs, 0.33 N.m.",
+   "parts": [
+    "ring1_screw",
+    "grease",
+    "adhesive"
+   ],
+   "after": [
+    "G9",
+    "G10"
+   ],
+   "hands_min_first": {
+    "value": 10,
+    "low": 6,
+    "high": 18
+   },
+   "hands_min_at_100": {
+    "value": 3,
+    "low": 2,
+    "high": 5
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "T6 driver from the rear, syringe, scale",
+   "watch": "Too much grease costs watts and pushes out at the lip.",
+   "way_in": "rear",
+   "feature_it_needs": "",
+   "say": "2.4 grams of grease for both stages. More only makes heat.",
+   "say_number_from": "cad/out/masses.json"
+  },
+  {
+   "id": "G12",
+   "module": "gears",
+   "do": "Read the torque bridge at zero and with a known weight on a 0.5 m arm, both ways. Turn the output by hand through one full turn, then drive the first planets with a dummy sun at 200 rpm for 10 min each way. Read drag and backlash.",
+   "parts": [],
+   "after": [
+    "G11",
+    "G1c"
+   ],
+   "hands_min_first": {
+    "value": 25,
+    "low": 15,
+    "high": 40
+   },
+   "hands_min_at_100": {
+    "value": 4,
+    "low": 2,
+    "high": 8
+   },
+   "wait_min": 20,
+   "wait_is": "run-in",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": {
+    "kind": "assumed",
+    "source": "10 min each way"
+   },
+   "tools": "dummy sun on a drill spindle, torque gauge, arm and 5 kg weight",
+   "watch": "A tight spot once a turn is a dent on a tooth. Find it now: the box still opens with six screws.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "Turn it by hand. A tight spot once a turn is a dented tooth.",
+   "say_number_from": ""
+  },
+  {
+   "id": "B1",
+   "module": "electronics",
+   "do": "Solder the board parts by machine, inspect, load the test program, spin a dummy motor. Then lift the supply slowly to 66 V: at 64 V, give or take 1.3, the three low switches must close by themselves. Hold the processor in reset: they must be closed too.",
+   "parts": [
+    "board",
+    "mosfet",
+    "shunt",
+    "capacitor",
+    "gate_driver",
+    "microcontroller",
+    "can_transceiver",
+    "encoder_chip_motor",
+    "encoder_chip_output",
+    "inductor",
+    "small_parts",
+    "bus_plug",
+    "bus_plug_pins",
+    "solder",
+    "torque_chip",
+    "brake_switch"
+   ],
+   "after": [],
+   "hands_min_first": {
+    "value": 60,
+    "low": 30,
+    "high": 120
+   },
+   "hands_min_at_100": {
+    "value": 6,
+    "low": 3,
+    "high": 10
+   },
+   "wait_min": 15,
+   "wait_is": "reflow and cooling",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": {
+    "kind": "assumed",
+    "source": "cooling and handling"
+   },
+   "tools": "reflow oven, bench supply to 70 V, scope, dummy motor",
+   "watch": "Turn the supply up from zero. Plugged into a live lead the empty capacitors can swing to 142 V (analysis/assembly/surge.md). Two layers of copper this thick pull heat: preheat before touching the bus plug.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "Solder the board, load the test program, let it spin a dummy motor.",
+   "say_number_from": ""
+  },
+  {
+   "id": "M1",
+   "module": "join",
+   "do": "Screw the rear plate to the cover rim and stand the housing on its three feet, open end up. Put the punch into the plate's hole from below, the rod through it, then the rear bearing with its plastic sleeve over the rod: it waits on the punch's nose, 14 mm below its seat. Hang the four PET strips (0.28 mm) in the bore, bent over the front edge.",
+   "parts": [
+    "rotor_bearing_rear"
+   ],
+   "after": [
+    "H3",
+    "R5"
+   ],
+   "hands_min_first": {
+    "value": 10,
+    "low": 6,
+    "high": 20
+   },
+   "hands_min_at_100": {
+    "value": 3,
+    "low": 2,
+    "high": 5
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "rear plate, punch, rod, sleeve, strips",
+   "watch": "The plate's hole is wider than the bearing: without the punch under it the bearing falls through. Rear bearing on the rod now, or the whole thing comes apart again later. Clear the bench of steel: at 5 mm the rotor takes a screwdriver out of your hand.",
+   "way_in": "rear",
+   "feature_it_needs": "rim and six screw holes at the rear",
+   "say": "Rod up, strips in. Clear away every screwdriver: this rotor grabs steel.",
+   "say_number_from": ""
+  },
+  {
+   "id": "M2",
+   "module": "join",
+   "do": "Put the puller's four feet through the web holes and turn it until they hook behind the spokes. Slide the rotor over the rod, seat the bridge in the front bore. Turn the hand nut: 17 mm, 17 turns. The magnets pull it in with 22 N; the screw only holds it back. The rod keeps it within 0.16 mm of centre, where the side pull is 71 N.",
+   "parts": [],
+   "after": [
+    "M1"
+   ],
+   "hands_min_first": {
+    "value": 12,
+    "low": 8,
+    "high": 25
+   },
+   "hands_min_at_100": {
+    "value": 3,
+    "low": 2,
+    "high": 5
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "front bridge, puller, hand nut, rod",
+   "watch": "Never by hand. Free, it slams over with 186 N and chips a magnet or crushes a finger. If the nut turns hard, a strip has folded: go back.",
+   "way_in": "front",
+   "feature_it_needs": "rotor web holes of 6 mm or more, bore edge chamfer, sun bore 6.6 H7 at both ends",
+   "say": "Turn the nut. 16 mm from home the magnets take it: 22 newtons.",
+   "say_number_from": "analysis/assembly/pull.json, analysis/assembly/tool.json"
+  },
+  {
+   "id": "M3",
+   "module": "join",
+   "do": "The last 4 mm: the front bearing enters its seat and compresses the spring. Then slide the forked block under the punch and press the housing down until the plate's feet stand again: 14 mm, and the rear bearing is home over the shaft end.",
+   "parts": [],
+   "after": [
+    "M2"
+   ],
+   "hands_min_first": {
+    "value": 5,
+    "low": 3,
+    "high": 10
+   },
+   "hands_min_at_100": {
+    "value": 1.5,
+    "low": 1,
+    "high": 3
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "tube punch in the rear plate, forked block, hand press",
+   "watch": "Both rings at once. The spring pushes back with about 25 N.",
+   "way_in": "rear",
+   "feature_it_needs": "0.5 mm x 20 degree lead-in on the front seat, 0.5 x 15 on the shaft end",
+   "say": "The last millimetres: the spring pushes back. Push both bearing rings at once.",
+   "say_number_from": ""
+  },
+  {
+   "id": "M4",
+   "module": "join",
+   "do": "Take off bridge and hooks, pull the four strips out to the front (13 N each at worst), draw the rod, take off the rear plate. Turn the rotor by hand.",
+   "parts": [],
+   "after": [
+    "M3",
+    "M5"
+   ],
+   "hands_min_first": {
+    "value": 6,
+    "low": 4,
+    "high": 10
+   },
+   "hands_min_at_100": {
+    "value": 1.5,
+    "low": 1,
+    "high": 3
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "flat pliers",
+   "watch": "It should cog and never scrape. A scrape means a strip or a crumb is still in there.",
+   "way_in": "front",
+   "feature_it_needs": "",
+   "say": "Pull out the four strips. Without them it slams sideways with 190 newtons.",
+   "say_number_from": "analysis/assembly/pull.json"
+  },
+  {
+   "id": "M5",
+   "module": "join",
+   "do": "Lay the unit on its side, draw the punch and the sleeve out to the rear. Put the thin washer on the bearing's inner ring, then spring the circlip into the shaft groove through the plate's 17.56 mm hole.",
+   "parts": [
+    "shaft_circlip"
+   ],
+   "after": [
+    "M3"
+   ],
+   "hands_min_first": {
+    "value": 3,
+    "low": 2,
+    "high": 6
+   },
+   "hands_min_at_100": {
+    "value": 0.7,
+    "low": 0.4,
+    "high": 1.5
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "circlip pliers for 10 mm shafts, straight tips, 25 mm reach",
+   "watch": "Washer first: without it the circlip's ears grind on the bearing's standing outer ring. All this before the strips and the rod come out: until the ring is on, nothing stops the shaft going forward.",
+   "way_in": "rear",
+   "feature_it_needs": "17 mm clear round the groove (DIN 471), 0.45 mm of full shaft behind it (the ring carries about 25 N)",
+   "say": "Snap the ring into its groove. Now the shaft cannot leave.",
+   "say_number_from": ""
+  },
+  {
+   "id": "M6",
+   "module": "join",
+   "do": "Spin the rotor at 1,000 rpm with a drill on the sun and read the three back voltages on a scope: equal, 120 degrees apart. Write down volts per rad/s.",
+   "parts": [],
+   "after": [
+    "M4"
+   ],
+   "hands_min_first": {
+    "value": 10,
+    "low": 6,
+    "high": 20
+   },
+   "hands_min_at_100": {
+    "value": 2,
+    "low": 1,
+    "high": 4
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "drill with a rubber collet, scope",
+   "watch": "This is the motor's birth certificate: magnets, turns and gap in one number.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "Spin it with a drill. Three equal voltages mean every magnet sits right.",
+   "say_number_from": ""
+  },
+  {
+   "id": "M7",
+   "module": "join",
+   "do": "Glue the motor encoder ring on the shaft end, Loctite 638, then the tube guide on the bulkhead.",
+   "parts": [
+    "encoder_magnet_motor",
+    "tube_guide",
+    "adhesive"
+   ],
+   "after": [
+    "M6"
+   ],
+   "hands_min_first": {
+    "value": 6,
+    "low": 4,
+    "high": 10
+   },
+   "hands_min_at_100": {
+    "value": 1.5,
+    "low": 1,
+    "high": 3
+   },
+   "wait_min": 15,
+   "wait_is": "638 to handling strength",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": {
+    "kind": "published",
+    "source": "https://datasheets.tdx.henkel.com/LOCTITE-638-en_GL.pdf: 13.5 MPa after 15 min"
+   },
+   "tools": "centring cap",
+   "watch": "No angle to match: the calibration run finds it. A ring that sits crooked cannot be calibrated away as easily: 0.1 mm at most.",
+   "way_in": "rear",
+   "feature_it_needs": "",
+   "say": "Glue the small sensing magnet on the shaft end. Straight matters, angle does not.",
+   "say_number_from": ""
+  },
+  {
+   "id": "J1",
+   "module": "join",
+   "do": "Pull a nylon thread through the stator groove (2.1 x 0.95 mm), tie the flat gauge lead to it: at most 1.5 wide and 0.6 thick. Bead of sealant round the joint, bring the gear unit down on the motor, turning the output flange a little until the first sun drops between its planets. Eight M2 screws from outside, 0.33 N.m.",
+   "parts": [
+    "joint_screw",
+    "adhesive"
+   ],
+   "after": [
+    "M7",
+    "G12"
+   ],
+   "hands_min_first": {
+    "value": 12,
+    "low": 8,
+    "high": 20
+   },
+   "hands_min_at_100": {
+    "value": 3,
+    "low": 2,
+    "high": 5
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "T6 driver, ground rod 6.0 mm through flange, sun and tube guide (the 6.5 mm rod of the rotor tool passes the sun and not these two)",
+   "watch": "The sun reaches the planets 4.2 mm before home, the spigot reaches the bore 5.1 mm before home: in between only the rod guides it. Draw the gauge lead through as the gap closes: slack in the joint is a cut lead. The steel ring gear feels the magnets in the last millimetres: keep fingers out of the joint.",
+   "way_in": "front",
+   "feature_it_needs": "two pry notches in the joint for taking it apart; groove for the gauge lead 1.0 x 1.5 mm, edge rounded 0.5 mm at the joint face",
+   "say": "Lower the gears onto the motor. Turn the flange until the sun drops in.",
+   "say_number_from": ""
+  },
+  {
+   "id": "J2",
+   "module": "join",
+   "do": "Push the wire tube through from the front until its collar sits in the flange, one drop of Loctite 222.",
+   "parts": [
+    "wire_tube",
+    "adhesive"
+   ],
+   "after": [
+    "J1"
+   ],
+   "hands_min_first": {
+    "value": 4,
+    "low": 2,
+    "high": 7
+   },
+   "hands_min_at_100": {
+    "value": 1,
+    "low": 0.5,
+    "high": 2
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "5 mm rod",
+   "watch": "Wipe the front end: glue inside the tube cuts the wires later. 222 lets go by hand, so the tube can come out for repairs.",
+   "way_in": "front",
+   "feature_it_needs": "",
+   "say": "Push the wire tube through the middle. It turns with the shin.",
+   "say_number_from": ""
+  },
+  {
+   "id": "J3",
+   "module": "join",
+   "do": "Lay the gap pad on the bulkhead over the arc where the switches' vias end, look for burrs and solder beads first (48 V on one side, housing on the other), thread the six leads and the gauge lead through the board, plugs first through their windows, four screws, 0.33 N.m, then solder the leads and cut them flush.",
+   "parts": [
+    "gap_pad",
+    "board_screw",
+    "solder"
+   ],
+   "after": [
+    "J2",
+    "B1",
+    "H1"
+   ],
+   "hands_min_first": {
+    "value": 18,
+    "low": 12,
+    "high": 30
+   },
+   "hands_min_at_100": {
+    "value": 5,
+    "low": 3,
+    "high": 7
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "1.5 mm hex, iron with a chisel tip, flush cutter",
+   "watch": "Cut ends count: six in, six out. One loose lead end on a 48 V board is a fire. The two sensor pairs and the bridge lead go on last.",
+   "way_in": "rear",
+   "feature_it_needs": "plug windows open to the rear edge",
+   "say": "Six wires through the board, solder, cut flush. Count the ends: six.",
+   "say_number_from": ""
+  },
+  {
+   "id": "J3t",
+   "module": "join",
+   "do": "Slide the output encoder's target, a glass disc with a copper half-moon, onto the tube end with Loctite 222, set its gap to the board with a 1.3 mm plastic feeler, the same all round.",
+   "parts": [
+    "encoder_target",
+    "adhesive"
+   ],
+   "after": [
+    "J3"
+   ],
+   "hands_min_first": {
+    "value": 4,
+    "low": 2,
+    "high": 8
+   },
+   "hands_min_at_100": {
+    "value": 1.2,
+    "low": 0.7,
+    "high": 2.5
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "plastic feeler of the gap's thickness",
+   "watch": "It turns with the tube 1 mm from soldered parts: turn the output once by hand and listen. 0.1 mm of wobble at the rim is 6 degrees of error until the table of step J5 takes it out (analysis/assembly/output_angle.json).",
+   "way_in": "rear",
+   "feature_it_needs": "",
+   "say": "Slide the half moon onto the tube. The board feels where it points.",
+   "say_number_from": ""
+  },
+  {
+   "id": "J4",
+   "module": "join",
+   "do": "Pull the ankle wires through the tube from the front, solder them on their four pads, tie them at the saddle, close the front end of the tube with the split grommet.",
+   "parts": [
+    "wire_power_plus",
+    "wire_power_minus",
+    "wire_can_high",
+    "wire_can_low",
+    "grommet",
+    "solder"
+   ],
+   "after": [
+    "J3t"
+   ],
+   "hands_min_first": {
+    "value": 14,
+    "low": 9,
+    "high": 23
+   },
+   "hands_min_at_100": {
+    "value": 3.5,
+    "low": 2,
+    "high": 6
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "pull wire, iron",
+   "watch": "Leave the loop loose under the dome: the tube turns with the output and the wires twist. Tie at one end only.",
+   "way_in": "rear",
+   "feature_it_needs": "",
+   "say": "Pull the ankle's wires through. Leave slack: they twist with every step.",
+   "say_number_from": ""
+  },
+  {
+   "id": "J5",
+   "module": "join",
+   "do": "Power on: turn the supply up from zero to 48 V, 1 A. First pull the supply and turn the output by hand: it must drag (the three brake switches, analysis/assembly/brake.md). Then calibrate: resistance and inductance, motor encoder against the winding, both encoders against each other over one output turn, both ways, and keep that as the table of the output angle; cogging map.",
+   "parts": [],
+   "after": [
+    "J4"
+   ],
+   "hands_min_first": {
+    "value": 20,
+    "low": 10,
+    "high": 40
+   },
+   "hands_min_at_100": {
+    "value": 4,
+    "low": 2,
+    "high": 8
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "published",
+    "source": "the shape of the run (resistance and inductance, then a slow turn each way against the encoder, motor free of load): https://docs.odriverobotics.com/v/0.5.6/getting-started.html; the minutes are assumed"
+   },
+   "wait_source": null,
+   "tools": "bench supply, laptop",
+   "watch": "The output must hang free: gravity or a spring on it spoils the offset. After the table the output angle must be right within 7 degrees everywhere, or the knee can wake up one motor turn off.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "Pull the plug and turn the knee: it must drag. Then teach it zero.",
+   "say_number_from": "analysis/assembly/brake.md"
+  },
+  {
+   "id": "J6",
+   "module": "join",
+   "do": "Gaskets round the two plugs, bead of sealant, cover on, six M2 screws from outside, 0.33 N.m. Stick the vent on. The last screw of the machine is one of these: straight in from the side, nothing in the way.",
+   "parts": [
+    "rear_cover",
+    "cover_screw",
+    "vent",
+    "plug_gasket",
+    "adhesive"
+   ],
+   "after": [
+    "J5"
+   ],
+   "hands_min_first": {
+    "value": 8,
+    "low": 5,
+    "high": 15
+   },
+   "hands_min_at_100": {
+    "value": 2,
+    "low": 1,
+    "high": 4
+   },
+   "wait_min": 30,
+   "wait_is": "sealant skin",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": {
+    "kind": "assumed",
+    "source": "skin time of a neutral silicone; read it off the tube bought"
+   },
+   "tools": "T6 driver",
+   "watch": "Look once more for wires over the rim.",
+   "way_in": "rear",
+   "feature_it_needs": "",
+   "say": "Cover on, six screws. The last one goes in straight from the side.",
+   "say_number_from": "analysis/assembly/path_check.json"
+  },
+  {
+   "id": "J7",
+   "module": "join",
+   "do": "Press in the shank dowels, stamp the number, weigh.",
+   "parts": [
+    "shank_dowel"
+   ],
+   "after": [
+    "J6"
+   ],
+   "hands_min_first": {
+    "value": 5,
+    "low": 3,
+    "high": 10
+   },
+   "hands_min_at_100": {
+    "value": 1.5,
+    "low": 1,
+    "high": 3
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "judged by walking the step; settle with a stopwatch on the first three machines"
+   },
+   "wait_source": null,
+   "tools": "arbor press on the output flange, never on the housing",
+   "watch": "Pressing through the housing sends the force through the crossed rollers.",
+   "way_in": "front",
+   "feature_it_needs": "",
+   "say": "Press in the pins, stamp the number, weigh it.",
+   "say_number_from": ""
+  },
+  {
+   "id": "J8",
+   "module": "test",
+   "do": "End of line: no-load drag, torque per amp at three points, 140 N.m for two seconds against a brake with the winding sensors read, the torque bridge against the brake's own flange at five points, backlash, output wobble, leak check at 0.1 bar.",
+   "parts": [],
+   "after": [
+    "J7",
+    "G1c"
+   ],
+   "hands_min_first": {
+    "value": 40,
+    "low": 20,
+    "high": 90
+   },
+   "hands_min_at_100": {
+    "value": 10,
+    "low": 4,
+    "high": 20
+   },
+   "wait_min": 0,
+   "wait_is": "",
+   "time_source": {
+    "kind": "assumed",
+    "source": "knee/cost.py test_min for the hundredth machine"
+   },
+   "wait_source": null,
+   "tools": "brake with torque flange, dial, air",
+   "watch": "First machine only: stop at 30, 70, 100 and 120 N.m and look at everything before 140.",
+   "way_in": "bench",
+   "feature_it_needs": "",
+   "say": "140 newton metres for two seconds, against a brake. Now it is a knee.",
+   "say_number_from": "design/spec.json"
+  }
+ ],
+ "next_after_the_magnet_glue": {
+  "what_if": "the 24 h glue waits, magnets and gear glue, run on units made a day ahead",
+  "critical_path_h": 19.4,
+  "critical_path": [
+   "S1",
+   "S2",
+   "SR",
+   "S3",
+   "S4",
+   "S5",
+   "S6",
+   "H1",
+   "H2",
+   "H3",
+   "M1",
+   "M2",
+   "M3",
+   "M5",
+   "M4",
+   "M6",
+   "M7",
+   "J1",
+   "J2",
+   "J3",
+   "J3t",
+   "J4",
+   "J5",
+   "J6",
+   "J7",
+   "J8"
+  ]
+ },
+ "runs_side_by_side": {
+  "stator": [
+   "S1",
+   "S2",
+   "SR",
+   "S3",
+   "S4",
+   "S5",
+   "S6",
+   "H1",
+   "H2",
+   "H3"
+  ],
+  "rotor": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "gears": [
+   "GA",
+   "G1",
+   "G1c",
+   "G2",
+   "G3",
+   "G4",
+   "G5a",
+   "G5",
+   "G6",
+   "G7s",
+   "G7",
+   "G8",
+   "G9",
+   "G10",
+   "G11",
+   "G12"
+  ],
+  "electronics": [
+   "B1"
+  ]
+ },
+ "first_machine": {
+  "critical_path": [
+   "GA",
+   "G1",
+   "G1c",
+   "G12",
+   "J1",
+   "J2",
+   "J3",
+   "J3t",
+   "J4",
+   "J5",
+   "J6",
+   "J7",
+   "J8"
+  ],
+  "critical_path_h": 33.0,
+  "of_which_waiting_h": 27.1,
+  "hands_on_h": 17.8,
+  "hands_on_h_range": [
+   10.6,
+   32.5
+  ],
+  "one_person_h": 33.7,
+  "one_person_order": [
+   "GA",
+   "R1",
+   "G9",
+   "S1",
+   "R2",
+   "S2",
+   "G1",
+   "SR",
+   "G1c",
+   "S3",
+   "S4",
+   "S5",
+   "G2",
+   "G7s",
+   "G3",
+   "B1",
+   "G7",
+   "G4",
+   "G5a",
+   "G5",
+   "G6",
+   "G8",
+   "G10",
+   "G11",
+   "S6",
+   "H1",
+   "H2",
+   "H3",
+   "R3",
+   "R4",
+   "R5",
+   "M1",
+   "M2",
+   "M3",
+   "M5",
+   "M4",
+   "M6",
+   "M7",
+   "G12",
+   "J1",
+   "J2",
+   "J3",
+   "J3t",
+   "J4",
+   "J5",
+   "J6",
+   "J7",
+   "J8"
+  ],
+  "slack_min": {
+   "S1": 813.0,
+   "S2": 813.0,
+   "SR": 813.0,
+   "S3": 813.0,
+   "S4": 813.0,
+   "S5": 813.0,
+   "S6": 813.0,
+   "H1": 813.0,
+   "H2": 813.0,
+   "H3": 813.0,
+   "R1": 225.0,
+   "R2": 225.0,
+   "R3": 225.0,
+   "R4": 225.0,
+   "R5": 225.0,
+   "GA": 0,
+   "G1": 0,
+   "G1c": 0,
+   "G2": 1661,
+   "G3": 1357,
+   "G4": 1357,
+   "G5a": 1357,
+   "G5": 1357,
+   "G6": 1357,
+   "G7s": 1684,
+   "G7": 1684,
+   "G8": 1684,
+   "G9": 315,
+   "G10": 1357,
+   "G11": 1357,
+   "G12": 0,
+   "B1": 1766,
+   "M1": 225.0,
+   "M2": 225.0,
+   "M3": 225.0,
+   "M4": 225.0,
+   "M5": 225.0,
+   "M6": 225.0,
+   "M7": 225.0,
+   "J1": 0,
+   "J2": 0,
+   "J3": 0,
+   "J3t": 0,
+   "J4": 0,
+   "J5": 0,
+   "J6": 0,
+   "J7": 0,
+   "J8": 0
+  },
+  "start_min": {
+   "S1": 0.0,
+   "S2": 48.0,
+   "SR": 82.0,
+   "S3": 118.0,
+   "S4": 238.0,
+   "S5": 253.0,
+   "S6": 833.0,
+   "H1": 853.0,
+   "H2": 928.0,
+   "H3": 943.0,
+   "R1": 0,
+   "R2": 30.0,
+   "R3": 1504.0,
+   "R4": 1514.0,
+   "R5": 1529.0,
+   "GA": 0,
+   "G1": 310,
+   "G1c": 340,
+   "G2": 0,
+   "G3": 340,
+   "G4": 364,
+   "G5a": 374,
+   "G5": 386,
+   "G6": 392,
+   "G7s": 0,
+   "G7": 30,
+   "G8": 65,
+   "G9": 0,
+   "G10": 407,
+   "G11": 413,
+   "G12": 1780,
+   "B1": 0,
+   "M1": 1533.0,
+   "M2": 1543.0,
+   "M3": 1555.0,
+   "M4": 1563.0,
+   "M5": 1560.0,
+   "M6": 1569.0,
+   "M7": 1579.0,
+   "J1": 1825,
+   "J2": 1837,
+   "J3": 1841,
+   "J3t": 1859,
+   "J4": 1863,
+   "J5": 1877,
+   "J6": 1897,
+   "J7": 1935,
+   "J8": 1940
+  }
+ },
+ "each_of_100": {
+  "critical_path": [
+   "GA",
+   "G1",
+   "G1c",
+   "G12",
+   "J1",
+   "J2",
+   "J3",
+   "J3t",
+   "J4",
+   "J5",
+   "J6",
+   "J7",
+   "J8"
+  ],
+  "critical_path_h": 28.4,
+  "of_which_waiting_h": 27.1,
+  "hands_on_h": 4.1,
+  "hands_on_h_range": [
+   2.4,
+   7.9
+  ],
+  "one_person_h": 28.4,
+  "one_person_order": [
+   "GA",
+   "R1",
+   "G9",
+   "S1",
+   "S2",
+   "R2",
+   "SR",
+   "S3",
+   "S4",
+   "S5",
+   "G2",
+   "G7s",
+   "B1",
+   "G1",
+   "G7",
+   "G8",
+   "G1c",
+   "G3",
+   "G4",
+   "G5a",
+   "G5",
+   "G6",
+   "G10",
+   "G11",
+   "S6",
+   "H1",
+   "H2",
+   "H3",
+   "R3",
+   "R4",
+   "R5",
+   "M1",
+   "M2",
+   "M3",
+   "M5",
+   "M4",
+   "M6",
+   "M7",
+   "G12",
+   "J1",
+   "J2",
+   "J3",
+   "J3t",
+   "J4",
+   "J5",
+   "J6",
+   "J7",
+   "J8"
+  ],
+  "slack_min": {
+   "S1": 929.3,
+   "S2": 929.3,
+   "SR": 929.3,
+   "S3": 929.3,
+   "S4": 929.3,
+   "S5": 929.3,
+   "S6": 929.3,
+   "H1": 929.3,
+   "H2": 929.3,
+   "H3": 929.3,
+   "R1": 133.8,
+   "R2": 133.8,
+   "R3": 133.8,
+   "R4": 133.8,
+   "R5": 133.8,
+   "GA": 0.0,
+   "G1": 0.0,
+   "G1c": 0.0,
+   "G2": 1575.0,
+   "G3": 1404.0,
+   "G4": 1404.0,
+   "G5a": 1404.0,
+   "G5": 1404.0,
+   "G6": 1404.0,
+   "G7s": 1579.0,
+   "G7": 1579.0,
+   "G8": 1579.0,
+   "G9": 159.0,
+   "G10": 1404.0,
+   "G11": 1404.0,
+   "G12": 0.0,
+   "B1": 1624.0,
+   "M1": 133.8,
+   "M2": 133.8,
+   "M3": 133.8,
+   "M4": 133.8,
+   "M5": 133.8,
+   "M6": 133.8,
+   "M7": 133.8,
+   "J1": 0.0,
+   "J2": 0.0,
+   "J3": 0.0,
+   "J3t": 0.0,
+   "J4": 0.0,
+   "J5": 0.0,
+   "J6": 0.0,
+   "J7": 0.0,
+   "J8": 0.0
+  },
+  "start_min": {
+   "S1": 0,
+   "S2": 10,
+   "SR": 24,
+   "S3": 32,
+   "S4": 57,
+   "S5": 60,
+   "S6": 612,
+   "H1": 616,
+   "H2": 680,
+   "H3": 683.0,
+   "R1": 0,
+   "R2": 18.0,
+   "R3": 1472.0,
+   "R4": 1474.0,
+   "R5": 1478.0,
+   "GA": 0,
+   "G1": 158,
+   "G1c": 177,
+   "G2": 0,
+   "G3": 177,
+   "G4": 198,
+   "G5a": 200,
+   "G5": 203.0,
+   "G6": 204.5,
+   "G7s": 0,
+   "G7": 18,
+   "G8": 27.0,
+   "G9": 0,
+   "G10": 208.5,
+   "G11": 210.0,
+   "G12": 1617,
+   "B1": 0,
+   "M1": 1479.0,
+   "M2": 1482.0,
+   "M3": 1485.0,
+   "M4": 1487.2,
+   "M5": 1486.5,
+   "M6": 1488.7,
+   "M7": 1490.7,
+   "J1": 1641,
+   "J2": 1644,
+   "J3": 1645,
+   "J3t": 1650.0,
+   "J4": 1651.2,
+   "J5": 1654.7,
+   "J6": 1658.7,
+   "J7": 1690.7,
+   "J8": 1692.2
+  }
+ },
+ "outside_check": {
+  "published": "20 minutes of work a joint before automation, 90 s after, 85 percent automated, over 96 percent right first time",
+  "source": "https://www.nbd.com.cn/articles/2026-04-07/4328132.html",
+  "by_the_charts": {
+   "pieces": 242,
+   "piece_min": 30.1,
+   "other_min": 13.6,
+   "total_min": 44,
+   "needles_min": 11.0,
+   "source": "https://www.ijeat.org/wp-content/uploads/papers/v9i2/B4942129219.pdf (tables 1 and 4, charts printed as pictures; digits read by eye)",
+   "kind": "computed",
+   "reading": "a trained hand with everything laid out, no checking, no waiting and no rework; our own judged time for each of 100 should lie above it"
+  },
+  "ours_at_100_without_winding_magnets_board_and_test_min": 141,
+  "reading": "ours is a bench, theirs a line with sub-units arriving finished; the ratio is the price of not having the line"
+ },
+ "magnetising": {
+  "choice": "magnets arrive magnetised at 1 and 100; at 10,000 the finished rotor is magnetised in one shot, still before it meets the stator",
+  "why": "A pulse through the stator teeth would saturate them and throw the winding about, so magnetising after final assembly is out. A 28 pole fixture for the bare rotor pays only over many rotors: its price is not on file. The field is known: over 20 kOe for N30SH and over 25 kOe for N30UH, and the same report prefers to glue unmagnetised magnets and magnetise the finished rotor (https://www.osti.gov/servlets/purl/940187, p. 40); ours is N48SH, not in that report. Either way the rotor enters the stator magnetised, so the tool is needed at every quantity."
+ },
+ "prove_before_the_first_machine": [
+  "First ring gear glued into a scrap cup, 80 C oven, torque to failure: must hold 3 times its torque, then 100,000 cycles. Same for the sun's tail. The hot figure in glue_lines is read off a maker's curve and the sheet has no fatigue figure.",
+  "One gauge on a scrap ring gear, through the oven to 80 C and back: how far does its zero walk.",
+  "Five M2 and five M2.5 screws to failure in scrap 7075: sets the tightening torque.",
+  "The rod, bridge and strips with a rotor and a bare stator core: does the nut turn freely all the way in.",
+  "One wound tooth, potted and cut open: how full are the slots."
+ ],
+ "taking_it_apart": [
+  "cover, encoder target (222, by hand), board (six leads, gauge lead and sensors to unsolder), wire tube pushed out to the front",
+  "eight joint screws, blade in the two notches, gear unit off, gauge lead drawn back with a thread tied to it",
+  "rear plate, rod and four strips in",
+  "hooks through the web, bridge on, take up the nut, circlip off through the plate's hole, wind the rotor out"
+ ],
+ "faults": []
+}

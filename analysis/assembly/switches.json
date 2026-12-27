@@ -1,0 +1,591 @@
+{
+ "_about": "Twelve bridge switches on the knee's board. analysis/assembly/switches.py. Sums on data sheets, the drawing and a heat solve; nothing was built.",
+ "kind": "computed",
+ "design_version": 3,
+ "made_from": "1b4f1c7c53b66b73",
+ "part": "Infineon ISC016N08NM8ATMA1",
+ "sheet": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-isc016n08nm8-datasheet-en.pdf",
+ "for_motion": {
+  "switch_mOhm": 0.82,
+  "switch_hot": 1.49,
+  "switching_mOhm": 1.11,
+  "switch_to_housing": 1.33,
+  "switch_J_per_K": 4.8
+ },
+ "inputs": {
+  "current_A": {
+   "typical": 90.0,
+   "worst": 90.0,
+   "unit": "A",
+   "kind": "chosen",
+   "source": "peak phase current of the search's front, 72 to 91 A (lead's question)"
+  },
+  "pwm_Hz": {
+   "typical": 20000.0,
+   "worst": 20000.0,
+   "unit": "Hz",
+   "kind": "chosen",
+   "source": "as in the thermal model"
+  },
+  "bus_V": {
+   "typical": 48,
+   "worst": 54.6,
+   "unit": "V",
+   "kind": "chosen",
+   "source": "design/spec.json; full 13-cell battery at 4.2 V a cell as worst, assumed"
+  },
+  "R_mOhm": {
+   "typical": 1.64,
+   "worst": 1.75,
+   "unit": "mOhm",
+   "kind": "published",
+   "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-isc016n08nm8-datasheet-en.pdf: 1.64 most at 10 V and 25 C (1.46 typical), 1.87 at 8 V; the driver gives 9 to 12.5 V, so 1.75 at 9 V is read between"
+  },
+  "R_hot": {
+   "typical": 1.49,
+   "worst": 1.7,
+   "unit": "-",
+   "kind": "published",
+   "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-isc016n08nm8-datasheet-en.pdf diagram 9: 1.49 at 100 C, 1.70 at 125 C"
+  },
+  "Rjc": {
+   "typical": 0.38,
+   "worst": 0.57,
+   "unit": "K/W",
+   "kind": "published",
+   "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-isc016n08nm8-datasheet-en.pdf table 3, bottom"
+  },
+  "Qsw_nC": {
+   "typical": 27.0,
+   "worst": 32.0,
+   "unit": "nC",
+   "kind": "published",
+   "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-isc016n08nm8-datasheet-en.pdf table 6; worst scaled with the gate-to-drain charge 19 over 15, rounded down, assumed"
+  },
+  "Qg_nC": {
+   "typical": 76.0,
+   "worst": 99.0,
+   "unit": "nC",
+   "kind": "published",
+   "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-isc016n08nm8-datasheet-en.pdf table 6, 0 to 10 V"
+  },
+  "Qoss_nC": {
+   "typical": 147.0,
+   "worst": 191.0,
+   "unit": "nC",
+   "kind": "published",
+   "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-isc016n08nm8-datasheet-en.pdf"
+  },
+  "Qrr_nC": {
+   "typical": 209.0,
+   "worst": 418.0,
+   "unit": "nC",
+   "kind": "published",
+   "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-isc016n08nm8-datasheet-en.pdf at 500 A/us; faster edges give more"
+  },
+  "Vsd": {
+   "typical": 0.84,
+   "worst": 1.0,
+   "unit": "V",
+   "kind": "published",
+   "source": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-isc016n08nm8-datasheet-en.pdf"
+  },
+  "source_mA": {
+   "typical": 700.0,
+   "worst": 450.0,
+   "unit": "mA",
+   "kind": "chosen",
+   "source": "https://www.ti.com/lit/ds/symlink/drv8353.pdf: settable 50 to 1000 mA, sink twice that; the setting is ours, to be proved against ringing on a real board"
+  },
+  "dead_ns": {
+   "typical": 100.0,
+   "worst": 200.0,
+   "unit": "ns",
+   "kind": "chosen",
+   "source": "https://www.ti.com/lit/ds/symlink/drv8353.pdf settings"
+  },
+  "uneven": {
+   "typical": 1.26,
+   "worst": 1.88,
+   "unit": "-",
+   "kind": "published",
+   "source": "https://community.infineon.com/gfawx74859/attachments/gfawx74859/mosfetsisic/8653/1/899.pdf page 14: heat of the hotter of two in parallel against an even pair, 50 A, 10 kHz: +26 % when the thresholds differ by 0.5 V (one lot), +88 % at 1.6 V. Our sheet allows 1.0 V, so 1.88 is hard on us"
+  },
+  "drill_mm": {
+   "typical": 0.3,
+   "worst": 0.3,
+   "unit": "mm",
+   "kind": "published",
+   "source": "https://jlcpcb.com/capabilities/pcb-capabilities: filled and capped 0.15 to 0.55 mm"
+  },
+  "plating_um": {
+   "typical": 25.0,
+   "worst": 18.0,
+   "unit": "um",
+   "kind": "assumed",
+   "source": "https://passive-components.eu/pcb-thermal-management-vias-tim-and-heat-sinks/ uses 17.5; 25 is the usual order"
+  },
+  "pitch_mm": {
+   "typical": 0.6,
+   "worst": 0.7,
+   "unit": "mm",
+   "kind": "chosen",
+   "source": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-applicationnote-600v-coolmos-c7-gold-toll-applicationnotes-en.pdf: 0.5 to 1 mm"
+  },
+  "k_cu": {
+   "typical": 390.0,
+   "worst": 380.0,
+   "unit": "W/m/K",
+   "kind": "published",
+   "source": "https://passive-components.eu/pcb-thermal-management-vias-tim-and-heat-sinks/"
+  },
+  "k_fr4": {
+   "typical": 0.35,
+   "worst": 0.25,
+   "unit": "W/m/K",
+   "kind": "published",
+   "source": "https://passive-components.eu/pcb-thermal-management-vias-tim-and-heat-sinks/ 0.25"
+  },
+  "copper_cover": {
+   "typical": 0.6,
+   "worst": 0.35,
+   "unit": "-",
+   "kind": "assumed",
+   "source": "share of each copper layer left for spreading heat after the nets are cut apart; no layout exists"
+  },
+  "k_pad": {
+   "typical": 3.6,
+   "worst": 3.0,
+   "unit": "W/m/K",
+   "kind": "published",
+   "source": "https://datasheets.tdx.henkel.com/BERGQUIST-GAP-FILLER-TGF-3600-en_GL.pdf; worst allows for the skin at both faces"
+  },
+  "pad_mm": {
+   "typical": null,
+   "worst": null,
+   "unit": "mm",
+   "kind": "assumed",
+   "source": "the drawing's gap; worst adds 0.2 mm for a bowed board, assumed"
+  },
+  "k_bulkhead": {
+   "typical": 170.0,
+   "worst": 160.0,
+   "unit": "W/m/K",
+   "kind": "published",
+   "source": "EN AW-6082-T6"
+  },
+  "housing_C": {
+   "typical": 38.0,
+   "worst": 60.0,
+   "unit": "C",
+   "kind": "computed",
+   "source": "analysis/thermal/results.json, warm from walking at 25 C air; worst a 40 C day, assumed"
+  },
+  "end_turns_C": {
+   "typical": 38.0,
+   "worst": 140.0,
+   "unit": "C",
+   "kind": "published",
+   "source": "copper as warm as the housing, or at its limit all the time"
+  },
+  "shunt_mOhm": {
+   "typical": 0.5,
+   "worst": 0.5,
+   "unit": "mOhm",
+   "kind": "published",
+   "source": "http://www.bourns.com/docs/product-datasheets/css2h-2512.pdf, 6 W; it carries the current half of the time"
+  },
+  "copper_mOhm": {
+   "typical": 0.12,
+   "worst": 0.25,
+   "unit": "mOhm",
+   "kind": "assumed",
+   "source": "board copper from the shunt to the motor wire: 15 to 30 mm long, 10 mm wide, 4 layers of 70 um; no layout exists"
+  },
+  "limit_C": {
+   "typical": 125.0,
+   "worst": 125.0,
+   "unit": "C",
+   "kind": "assumed",
+   "source": "solder and board, as in knee/thermal.py"
+  }
+ },
+ "fit": {
+  "radius_mm": 25.3,
+  "angles_deg": [
+   13.0,
+   27.0,
+   41.0,
+   55.0,
+   69.0,
+   83.0,
+   97.0,
+   111.0,
+   125.0,
+   139.0,
+   153.0,
+   167.0
+  ],
+  "first_to_last_deg": 167,
+  "parts_checked": 101,
+  "overlaps": [],
+  "over_the_encoder_coils": [],
+  "outside_the_board": [],
+  "least_gap_mm": 0.25,
+  "least_gap_between": [
+   "mosfet",
+   "capacitor"
+  ],
+  "wire_pad_to_screw_head_mm": 1.06,
+  "board_face_mm2": 3965,
+  "left_after_plugs_screws_and_encoder_coils_mm2": 3177,
+  "parts_mm2": 919,
+  "parts_with_their_gaps_mm2": 1045,
+  "filled": 0.33
+ },
+ "order_round_the_arc": "upper, lower, upper, lower in each leg",
+ "cases": [
+  {
+   "case": "twelve ISC016N08NM8",
+   "switches": 12,
+   "current_A": 90.0,
+   "leg_W": {
+    "upper": 10.93,
+    "lower": 5.93,
+    "shunt": 2.02,
+    "conduction": 9.9,
+    "edges": 5.0,
+    "charge_and_dead_time": 0.99,
+    "copper": 0.97,
+    "total": 18.88
+   },
+   "hottest_switch_W": 6.88,
+   "solder_C_after": {
+    "2": 64.0,
+    "5": 72.0,
+    "10": 78.1,
+    "20": 82.7
+   },
+   "solder_C_for_ever": 84.7,
+   "chip_C_after_10_s": 80.8,
+   "seconds_to_limit": null,
+   "limit_C": 125.0,
+   "for_motion": {
+    "switch_mOhm": 0.82,
+    "switch_hot": 1.49,
+    "switching_mOhm": 1.11,
+    "switch_to_housing": 1.33,
+    "switch_J_per_K": 4.8
+   }
+  },
+  {
+   "case": "twelve ISC016N08NM8, everything against us at once",
+   "switches": 12,
+   "current_A": 90.0,
+   "leg_W": {
+    "upper": 18.55,
+    "lower": 8.06,
+    "shunt": 2.02,
+    "conduction": 12.05,
+    "edges": 10.48,
+    "charge_and_dead_time": 2.05,
+    "copper": 2.02,
+    "total": 28.63
+   },
+   "hottest_switch_W": 17.43,
+   "solder_C_after": {
+    "2": 147.6,
+    "5": 167.3,
+    "10": 181.2,
+    "20": 192.1
+   },
+   "solder_C_for_ever": 198.2,
+   "chip_C_after_10_s": 191.1,
+   "seconds_to_limit": 1.0,
+   "limit_C": 125.0,
+   "for_motion": {
+    "switch_mOhm": 0.88,
+    "switch_hot": 1.7,
+    "switching_mOhm": 2.05,
+    "switch_to_housing": 0.88,
+    "switch_J_per_K": 3.2
+   }
+  },
+  {
+   "case": "the same, the hot leg held on instead of switching",
+   "switches": 12,
+   "current_A": 90.0,
+   "leg_W": {
+    "upper": 14.07,
+    "lower": 0.0,
+    "shunt": 0.0,
+    "conduction": 12.05,
+    "edges": 0.0,
+    "charge_and_dead_time": 0.0,
+    "copper": 2.02,
+    "total": 14.07
+   },
+   "hottest_switch_W": 7.46,
+   "solder_C_after": {
+    "2": 95.5,
+    "5": 104.7,
+    "10": 112.9,
+    "20": 120.1
+   },
+   "solder_C_for_ever": 124.5,
+   "chip_C_after_10_s": 117.2,
+   "seconds_to_limit": null,
+   "limit_C": 125.0,
+   "for_motion": {
+    "switch_mOhm": 0.88,
+    "switch_hot": 1.7,
+    "switching_mOhm": 0.25,
+    "switch_to_housing": 0.66,
+    "switch_J_per_K": 2.4
+   }
+  },
+  {
+   "case": "six ISC016N08NM8",
+   "switches": 6,
+   "current_A": 90.0,
+   "leg_W": {
+    "upper": 13.2,
+    "lower": 10.7,
+    "shunt": 2.02,
+    "conduction": 19.79,
+    "edges": 2.5,
+    "charge_and_dead_time": 0.64,
+    "copper": 0.97,
+    "total": 25.93
+   },
+   "hottest_switch_W": 13.2,
+   "solder_C_after": {
+    "2": 81.1,
+    "5": 92.6,
+    "10": 101.5,
+    "20": 108.1
+   },
+   "solder_C_for_ever": 111.1,
+   "chip_C_after_10_s": 106.5,
+   "seconds_to_limit": null,
+   "limit_C": 125.0,
+   "for_motion": {
+    "switch_mOhm": 1.64,
+    "switch_hot": 1.49,
+    "switching_mOhm": 0.76,
+    "switch_to_housing": 1.06,
+    "switch_J_per_K": 2.8
+   }
+  },
+  {
+   "case": "six ISC016N08NM8, everything against us at once",
+   "switches": 6,
+   "current_A": 90.0,
+   "leg_W": {
+    "upper": 19.0,
+    "lower": 13.75,
+    "shunt": 2.02,
+    "conduction": 24.1,
+    "edges": 5.24,
+    "charge_and_dead_time": 1.39,
+    "copper": 2.02,
+    "total": 34.77
+   },
+   "hottest_switch_W": 19.0,
+   "solder_C_after": {
+    "2": 152.1,
+    "5": 175.2,
+    "10": 192.6,
+    "20": 206.6
+   },
+   "solder_C_for_ever": 214.9,
+   "chip_C_after_10_s": 203.4,
+   "seconds_to_limit": 0.8,
+   "limit_C": 125.0,
+   "for_motion": {
+    "switch_mOhm": 1.75,
+    "switch_hot": 1.7,
+    "switching_mOhm": 1.32,
+    "switch_to_housing": 0.68,
+    "switch_J_per_K": 1.7
+   }
+  },
+  {
+   "case": "six BSC030N08NS5 as first drawn",
+   "switches": 6,
+   "current_A": 90.0,
+   "leg_W": {
+    "upper": 21.41,
+    "lower": 18.91,
+    "shunt": 2.02,
+    "conduction": 36.21,
+    "edges": 2.5,
+    "charge_and_dead_time": 0.64,
+    "copper": 0.97,
+    "total": 42.35
+   },
+   "hottest_switch_W": 21.41,
+   "solder_C_after": {
+    "2": 107.5,
+    "5": 126.0,
+    "10": 140.3,
+    "20": 150.7
+   },
+   "solder_C_for_ever": 155.6,
+   "chip_C_after_10_s": 148.4,
+   "seconds_to_limit": 4.8,
+   "limit_C": 125.0,
+   "for_motion": {
+    "switch_mOhm": 3.0,
+    "switch_hot": 1.49,
+    "switching_mOhm": 0.76,
+    "switch_to_housing": 1.08,
+    "switch_J_per_K": 2.8
+   }
+  },
+  {
+   "case": "six BSC030N08NS5 as first drawn, everything against us at once",
+   "switches": 6,
+   "current_A": 90.0,
+   "leg_W": {
+    "upper": 27.6,
+    "lower": 22.36,
+    "shunt": 2.02,
+    "conduction": 41.31,
+    "edges": 5.24,
+    "charge_and_dead_time": 1.39,
+    "copper": 2.02,
+    "total": 51.99
+   },
+   "hottest_switch_W": 27.6,
+   "solder_C_after": {
+    "2": 193.6,
+    "5": 227.3,
+    "10": 252.8,
+    "20": 273.2
+   },
+   "solder_C_for_ever": 285.2,
+   "chip_C_after_10_s": 268.5,
+   "seconds_to_limit": 0.4,
+   "limit_C": 125.0,
+   "for_motion": {
+    "switch_mOhm": 3.0,
+    "switch_hot": 1.7,
+    "switching_mOhm": 1.32,
+    "switch_to_housing": 0.7,
+    "switch_J_per_K": 1.7
+   }
+  }
+ ],
+ "chance_after_10_s": {
+  "twelve": {
+   "walking_warm": {
+    "housing_C": 38.0,
+    "median_C": 94,
+    "nine_in_ten_below_C": 100,
+    "ninety_nine_in_hundred_below_C": 107,
+    "chance_under_limit": 1.0
+   },
+   "hot_day": {
+    "housing_C": 60.0,
+    "median_C": 116,
+    "nine_in_ten_below_C": 122,
+    "ninety_nine_in_hundred_below_C": 129,
+    "chance_under_limit": 0.959
+   },
+   "rise_times_when_this_alone_is_worst": {
+    "vias, thin plating and 0.7 mm apart": 1.12,
+    "copper cut up by the nets": 1.15,
+    "pad 0.2 mm thicker": 1.05,
+    "pad's skin": 1.03
+   }
+  },
+  "twelve, hot leg held on": {
+   "walking_warm": {
+    "housing_C": 38.0,
+    "median_C": 71,
+    "nine_in_ten_below_C": 74,
+    "ninety_nine_in_hundred_below_C": 77,
+    "chance_under_limit": 1.0
+   },
+   "hot_day": {
+    "housing_C": 60.0,
+    "median_C": 93,
+    "nine_in_ten_below_C": 96,
+    "ninety_nine_in_hundred_below_C": 99,
+    "chance_under_limit": 1.0
+   },
+   "rise_times_when_this_alone_is_worst": {
+    "vias, thin plating and 0.7 mm apart": 1.12,
+    "copper cut up by the nets": 1.17,
+    "pad 0.2 mm thicker": 1.04,
+    "pad's skin": 1.03
+   }
+  },
+  "six of the new part": {
+   "walking_warm": {
+    "housing_C": 38.0,
+    "median_C": 117,
+    "nine_in_ten_below_C": 124,
+    "ninety_nine_in_hundred_below_C": 130,
+    "chance_under_limit": 0.938
+   },
+   "hot_day": {
+    "housing_C": 60.0,
+    "median_C": 139,
+    "nine_in_ten_below_C": 146,
+    "ninety_nine_in_hundred_below_C": 152,
+    "chance_under_limit": 0.0
+   },
+   "rise_times_when_this_alone_is_worst": {
+    "vias, thin plating and 0.7 mm apart": 1.13,
+    "copper cut up by the nets": 1.17,
+    "pad 0.2 mm thicker": 1.04,
+    "pad's skin": 1.03
+   }
+  }
+ },
+ "mesh_check_percent": -1.0,
+ "via_formula_against_others": [
+  {
+   "what": "121 vias of 0.3 mm, 17.5 um, through 1.6 mm",
+   "ours_K_W": 2.24,
+   "theirs_K_W": 1.5,
+   "source": "https://passive-components.eu/pcb-thermal-management-vias-tim-and-heat-sinks/",
+   "note": "their area of 11 x 11 mm holds 189 vias at the pitch they state, which gives their 1.44; for 121 vias our sum stands"
+  },
+  {
+   "what": "160 vias of 0.3 mm at the 108.6 K/W each that Infineon takes",
+   "ours_K_W": 0.68,
+   "theirs_K_W": 0.68,
+   "source": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-applicationnote-600v-coolmos-c7-gold-toll-applicationnotes-en.pdf"
+  }
+ ],
+ "gate_driver": {
+  "average_mA_per_supply": {
+   "typical": 10.0,
+   "worst": 13.1
+  },
+  "allowed_mA": 25,
+  "chip_W": {
+   "typical": 1.37,
+   "worst": 1.88
+  },
+  "chip_rise_K": {
+   "typical": 36,
+   "worst": 50
+  },
+  "first_six_took_W": 0.39,
+  "note": "https://www.ti.com/lit/ds/symlink/drv8353.pdf: 26.6 K/W on their board, 150 C most; all the gate charge comes out of 48 V"
+ },
+ "extra": {
+  "grams": 0.78,
+  "USD_each_at": {
+   "1": 16.98,
+   "100": 10.29,
+   "10000": 7.93
+  },
+  "why": "twelve new for six old, twelve gate resistors at 0.7 mg, 0.05 g of solder; prices of loose parts, analysis/buyable.json"
+ },
+ "a_step_on_the_rear_cover_instead_would_weigh_g": 11.9
+}

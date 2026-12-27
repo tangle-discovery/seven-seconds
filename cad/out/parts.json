@@ -1,0 +1,1328 @@
+{
+ "motor_housing": {
+  "nodes": [
+   "motor_housing"
+  ],
+  "group": "motor",
+  "material": "EN AW-6082-T6",
+  "make": "turned from bar in one chucking for stator bore and both bearing seats, then 4-axis milled",
+  "locate": "datum of the motor",
+  "hold": "8 x M2x3 radial into the gear housing spigot",
+  "tool": "T6 from outside",
+  "fit": "stator bore H7; bearing seats 15 H6 coaxial within 0.01",
+  "lift_mm": 0,
+  "mass_g": 48.123
+ },
+ "stator_core": {
+  "nodes": [
+   "stator_core_1",
+   "stator_core_2",
+   "stator_core_3",
+   "stator_core_4",
+   "stator_core_5",
+   "stator_core_6",
+   "stator_core_7",
+   "stator_core_8",
+   "stator_core_9",
+   "stator_core_10",
+   "stator_core_11",
+   "stator_core_12",
+   "stator_core_13",
+   "stator_core_14",
+   "stator_core_15",
+   "stator_core_16",
+   "stator_core_17",
+   "stator_core_18",
+   "stator_core_19",
+   "stator_core_20",
+   "stator_core_21",
+   "stator_core_22",
+   "stator_core_23",
+   "stator_core_24"
+  ],
+  "group": "motor",
+  "material": "NO20-1350N, 0.2 mm, bonded",
+  "make": "one tooth and its piece of yoke, stamped or laser cut 0.2 mm sheet, bonded stack, faces 0 to -0.01",
+  "locate": "closed to a ring on a mandrel of 61.03, rear ledge of the housing",
+  "hold": "housing shrunk over the ring, plus Loctite 648",
+  "tool": "mandrel; housing at 120 C, dropped over",
+  "fit": "outside s6 in H7, bore gauged to 0.05 total",
+  "lift_mm": 45,
+  "mass_g": 91.783
+ },
+ "stator_insulation": {
+  "nodes": [
+   "stator_insulation_1",
+   "stator_insulation_2",
+   "stator_insulation_3",
+   "stator_insulation_4",
+   "stator_insulation_5",
+   "stator_insulation_6",
+   "stator_insulation_7",
+   "stator_insulation_8",
+   "stator_insulation_9",
+   "stator_insulation_10",
+   "stator_insulation_11",
+   "stator_insulation_12",
+   "stator_insulation_13",
+   "stator_insulation_14",
+   "stator_insulation_15",
+   "stator_insulation_16",
+   "stator_insulation_17",
+   "stator_insulation_18",
+   "stator_insulation_19",
+   "stator_insulation_20",
+   "stator_insulation_21",
+   "stator_insulation_22",
+   "stator_insulation_23",
+   "stator_insulation_24"
+  ],
+  "group": "motor",
+  "material": "LCP / PPS GF30 end plates, Nomex 410 liners",
+  "make": "two moulded end plates and folded film for each tooth",
+  "locate": "clipped on its tooth",
+  "hold": "under the coil",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 45,
+  "mass_g": 2.771
+ },
+ "coil": {
+  "nodes": [
+   "coil_1",
+   "coil_2",
+   "coil_3",
+   "coil_4",
+   "coil_5",
+   "coil_6",
+   "coil_7",
+   "coil_8",
+   "coil_9",
+   "coil_10",
+   "coil_11",
+   "coil_12",
+   "coil_13",
+   "coil_14",
+   "coil_15",
+   "coil_16",
+   "coil_17",
+   "coil_18",
+   "coil_19",
+   "coil_20",
+   "coil_21",
+   "coil_22",
+   "coil_23",
+   "coil_24"
+  ],
+  "group": "motor",
+  "material": "Cu-ETP, enamel grade 2, class 200",
+  "make": "wound on its loose tooth outside the machine, wires laid in rows, potted with the closed ring; neighbours of one phase in one go",
+  "locate": "tooth",
+  "hold": "varnish",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 45,
+  "mass_g": 88.728
+ },
+ "jumper_u": {
+  "nodes": [
+   "jumper_u"
+  ],
+  "group": "motor",
+  "material": "Cu-ETP, enamel grade 2, class 200",
+  "make": "",
+  "locate": "",
+  "hold": "tied to the end turns, potted",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 45,
+  "mass_g": 0.608
+ },
+ "jumper_v": {
+  "nodes": [
+   "jumper_v"
+  ],
+  "group": "motor",
+  "material": "Cu-ETP, enamel grade 2, class 200",
+  "make": "",
+  "locate": "",
+  "hold": "tied to the end turns, potted",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 45,
+  "mass_g": 0.608
+ },
+ "jumper_w": {
+  "nodes": [
+   "jumper_w"
+  ],
+  "group": "motor",
+  "material": "Cu-ETP, enamel grade 2, class 200",
+  "make": "",
+  "locate": "",
+  "hold": "tied to the end turns, potted",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 45,
+  "mass_g": 0.608
+ },
+ "star_ring": {
+  "nodes": [
+   "star_ring"
+  ],
+  "group": "motor",
+  "material": "Cu-ETP, enamel grade 2, class 200",
+  "make": "",
+  "locate": "",
+  "hold": "tied to the end turns, potted",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 45,
+  "mass_g": 0.608
+ },
+ "phase_lead": {
+  "nodes": [
+   "phase_leads"
+  ],
+  "group": "motor",
+  "material": "Cu-ETP, enamel grade 2, class 200",
+  "make": "winding's own ends in polyimide sleeve",
+  "locate": "",
+  "hold": "soldered through the board",
+  "tool": "iron from the rear",
+  "fit": "",
+  "lift_mm": 45,
+  "mass_g": 0.253
+ },
+ "rotor_bearing_rear": {
+  "nodes": [
+   "rotor_bearing_rear"
+  ],
+  "group": "rotor",
+  "material": "100Cr6",
+  "make": "",
+  "locate": "housing seat, shoulder in front",
+  "hold": "circlip on the shaft",
+  "tool": "push in from the rear",
+  "fit": "shaft j5, housing H6",
+  "lift_mm": -14,
+  "mass_g": 1.9
+ },
+ "rotor_bearing_front": {
+  "nodes": [
+   "rotor_bearing_front"
+  ],
+  "group": "rotor",
+  "material": "100Cr6",
+  "make": "",
+  "locate": "sun shaft shoulder",
+  "hold": "wave spring to the housing shoulder",
+  "tool": "goes in with the rotor",
+  "fit": "shaft k5, housing H6",
+  "lift_mm": 14,
+  "mass_g": 1.9
+ },
+ "preload_spring": {
+  "nodes": [
+   "preload_spring"
+  ],
+  "group": "rotor",
+  "material": "C75S / 17-7PH",
+  "make": "bought wave spring, Smalley CM15-L1",
+  "locate": "bearing bore",
+  "hold": "between shoulder and front outer ring, about 25 N",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 8,
+  "mass_g": 0.362
+ },
+ "circlip_washer": {
+  "nodes": [
+   "circlip_washer"
+  ],
+  "group": "rotor",
+  "material": "C75S / 17-7PH",
+  "make": "stamped shim washer 10 x 11 x 0.3",
+  "locate": "shaft",
+  "hold": "between the inner race and the circlip",
+  "tool": "slid on from the rear before the circlip",
+  "fit": "",
+  "lift_mm": -18,
+  "mass_g": 0.038
+ },
+ "shaft_circlip": {
+  "nodes": [
+   "shaft_circlip"
+  ],
+  "group": "rotor",
+  "material": "C75S / 17-7PH",
+  "make": "",
+  "locate": "shaft groove",
+  "hold": "itself",
+  "tool": "circlip pliers from the rear, board off",
+  "fit": "",
+  "lift_mm": -20,
+  "mass_g": 0.34
+ },
+ "rotor_cup": {
+  "nodes": [
+   "rotor_cup"
+  ],
+  "group": "rotor",
+  "material": "C15 / 1.0401 low carbon steel, phosphated",
+  "make": "turned in one piece: magnet seat and bearing journal in one chucking, 8 holes drilled",
+  "locate": "its journal in the two bearings",
+  "hold": "shoulder and circlip",
+  "tool": "",
+  "fit": "journal 10 k5",
+  "lift_mm": 26,
+  "mass_g": 46.074
+ },
+ "magnet": {
+  "nodes": [
+   "magnet_1",
+   "magnet_2",
+   "magnet_3",
+   "magnet_4",
+   "magnet_5",
+   "magnet_6",
+   "magnet_7",
+   "magnet_8",
+   "magnet_9",
+   "magnet_10",
+   "magnet_11",
+   "magnet_12",
+   "magnet_13",
+   "magnet_14",
+   "magnet_15",
+   "magnet_16",
+   "magnet_17",
+   "magnet_18",
+   "magnet_19",
+   "magnet_20",
+   "magnet_21",
+   "magnet_22",
+   "magnet_23",
+   "magnet_24",
+   "magnet_25",
+   "magnet_26",
+   "magnet_27",
+   "magnet_28"
+  ],
+  "group": "rotor",
+  "material": "NdFeB N48SH, NiCuNi or epoxy coated",
+  "make": "arc segment, ground, coated",
+  "locate": "jig, rotor cup face",
+  "hold": "Loctite AA 326",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 26,
+  "mass_g": 44.319
+ },
+ "sun1": {
+  "nodes": [
+   "sun1"
+  ],
+  "group": "rotor",
+  "material": "18CrNiMo7-6, case hardened 60 HRC, ground",
+  "make": "turned, hobbed through, case hardened, flanks ground through",
+  "locate": "tail in the journal bore, tooth ends on the hub",
+  "hold": "Loctite 648 on the 8 mm tail",
+  "tool": "",
+  "fit": "8 H7/h6, glue gap 0 to 24 um",
+  "lift_mm": 34,
+  "mass_g": 4.27
+ },
+ "encoder_magnet_motor": {
+  "nodes": [
+   "encoder_magnet_motor"
+  ],
+  "group": "rotor",
+  "material": "NdFeB N48SH, NiCuNi or epoxy coated",
+  "make": "diametral NdFeB ring",
+  "locate": "shaft end",
+  "hold": "Loctite 638",
+  "tool": "",
+  "fit": "",
+  "lift_mm": -24,
+  "mass_g": 2.13
+ },
+ "tube_guide": {
+  "nodes": [
+   "tube_guide"
+  ],
+  "group": "rear",
+  "material": "PEEK 450G",
+  "make": "turned or moulded",
+  "locate": "flange on the bulkhead",
+  "hold": "Loctite 401 at three pads",
+  "tool": "by hand from the rear",
+  "fit": "",
+  "lift_mm": -28,
+  "mass_g": 0.316
+ },
+ "encoder_target": {
+  "nodes": [
+   "encoder_target"
+  ],
+  "group": "rear",
+  "material": "G10 disc with 35 um copper, hub EN AW-6082-T6",
+  "make": "printed circuit disc with one copper half-moon, glued on a turned aluminium hub",
+  "locate": "wire tube end",
+  "hold": "Loctite 222 (comes off by hand)",
+  "tool": "slid on from the rear, cover off",
+  "fit": "",
+  "lift_mm": -46,
+  "mass_g": 0.78
+ },
+ "winding_sensor_1": {
+  "nodes": [
+   "winding_sensor_1"
+  ],
+  "group": "motor",
+  "material": "glass bead thermistor, TEWA TT2-10KC8-3",
+  "make": "",
+  "locate": "",
+  "hold": "laid in the valley between the two end turns of its phase, under the resin",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 45,
+  "mass_g": 0.04
+ },
+ "winding_sensor_2": {
+  "nodes": [
+   "winding_sensor_2"
+  ],
+  "group": "motor",
+  "material": "glass bead thermistor, TEWA TT2-10KC8-3",
+  "make": "",
+  "locate": "",
+  "hold": "laid in the valley between the two end turns of its phase, under the resin",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 45,
+  "mass_g": 0.04
+ },
+ "winding_sensor_3": {
+  "nodes": [
+   "winding_sensor_3"
+  ],
+  "group": "motor",
+  "material": "glass bead thermistor, TEWA TT2-10KC8-3",
+  "make": "",
+  "locate": "",
+  "hold": "laid in the valley between the two end turns of its phase, under the resin",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 45,
+  "mass_g": 0.04
+ },
+ "board": {
+  "nodes": [
+   "board"
+  ],
+  "group": "rear",
+  "material": "FR-4, 6 layers, 70 um",
+  "make": "6 layer board",
+  "locate": "four housing bosses",
+  "hold": "4 x M2x3",
+  "tool": "1.5 mm hex from the rear, cover off",
+  "fit": "",
+  "lift_mm": -36,
+  "mass_g": 15.215
+ },
+ "mosfet": {
+  "nodes": [
+   "board_mosfet"
+  ],
+  "group": "rear",
+  "material": "epoxy package",
+  "make": "",
+  "locate": "",
+  "hold": "soldered",
+  "tool": "",
+  "fit": "",
+  "lift_mm": -36,
+  "mass_g": 1.44
+ },
+ "brake_switch": {
+  "nodes": [
+   "board_brake_switch"
+  ],
+  "group": "rear",
+  "material": "epoxy package",
+  "make": "",
+  "locate": "",
+  "hold": "soldered",
+  "tool": "",
+  "fit": "",
+  "lift_mm": -36,
+  "mass_g": 0.123
+ },
+ "shunt": {
+  "nodes": [
+   "board_shunt"
+  ],
+  "group": "rear",
+  "material": "epoxy package",
+  "make": "",
+  "locate": "",
+  "hold": "soldered",
+  "tool": "",
+  "fit": "",
+  "lift_mm": -36,
+  "mass_g": 0.12
+ },
+ "microcontroller": {
+  "nodes": [
+   "board_microcontroller"
+  ],
+  "group": "rear",
+  "material": "epoxy package",
+  "make": "",
+  "locate": "",
+  "hold": "soldered",
+  "tool": "",
+  "fit": "",
+  "lift_mm": -36,
+  "mass_g": 0.095
+ },
+ "gate_driver": {
+  "nodes": [
+   "board_gate_driver"
+  ],
+  "group": "rear",
+  "material": "epoxy package",
+  "make": "",
+  "locate": "",
+  "hold": "soldered",
+  "tool": "",
+  "fit": "",
+  "lift_mm": -36,
+  "mass_g": 0.17
+ },
+ "can_transceiver": {
+  "nodes": [
+   "board_can_transceiver"
+  ],
+  "group": "rear",
+  "material": "epoxy package",
+  "make": "",
+  "locate": "",
+  "hold": "soldered",
+  "tool": "",
+  "fit": "",
+  "lift_mm": -36,
+  "mass_g": 0.08
+ },
+ "encoder_chip_motor": {
+  "nodes": [
+   "board_encoder_chip_motor"
+  ],
+  "group": "rear",
+  "material": "epoxy package",
+  "make": "",
+  "locate": "",
+  "hold": "soldered",
+  "tool": "",
+  "fit": "",
+  "lift_mm": -36,
+  "mass_g": 0.03
+ },
+ "encoder_chip_output": {
+  "nodes": [
+   "board_encoder_chip_output"
+  ],
+  "group": "rear",
+  "material": "epoxy package",
+  "make": "",
+  "locate": "",
+  "hold": "soldered",
+  "tool": "",
+  "fit": "",
+  "lift_mm": -36,
+  "mass_g": 0.03
+ },
+ "torque_chip": {
+  "nodes": [
+   "board_torque_chip"
+  ],
+  "group": "rear",
+  "material": "epoxy package",
+  "make": "",
+  "locate": "",
+  "hold": "soldered",
+  "tool": "",
+  "fit": "",
+  "lift_mm": -36,
+  "mass_g": 0.08
+ },
+ "inductor": {
+  "nodes": [
+   "board_inductor"
+  ],
+  "group": "rear",
+  "material": "epoxy package",
+  "make": "",
+  "locate": "",
+  "hold": "soldered",
+  "tool": "",
+  "fit": "",
+  "lift_mm": -36,
+  "mass_g": 0.25
+ },
+ "capacitor": {
+  "nodes": [
+   "board_capacitor"
+  ],
+  "group": "rear",
+  "material": "X7R ceramic",
+  "make": "",
+  "locate": "",
+  "hold": "soldered",
+  "tool": "",
+  "fit": "",
+  "lift_mm": -36,
+  "mass_g": 2.5
+ },
+ "small_parts": {
+  "nodes": [
+   "board_small_parts"
+  ],
+  "group": "rear",
+  "material": "X7R ceramic",
+  "make": "",
+  "locate": "",
+  "hold": "soldered",
+  "tool": "",
+  "fit": "",
+  "lift_mm": -36,
+  "mass_g": 1.04
+ },
+ "gap_pad": {
+  "nodes": [
+   "gap_pad"
+  ],
+  "group": "rear",
+  "material": "silicone",
+  "make": "cut sheet 0.5 mm, 6 W/mK",
+  "locate": "under the power half of the board",
+  "hold": "squeezed by the board screws",
+  "tool": "",
+  "fit": "",
+  "lift_mm": -30,
+  "mass_g": 0.704
+ },
+ "bus_plug": {
+  "nodes": [
+   "bus_plug_1",
+   "bus_plug_2"
+  ],
+  "group": "rear",
+  "material": "PA66",
+  "make": "",
+  "locate": "board pads",
+  "hold": "soldered pins",
+  "tool": "plug goes in through the rim window",
+  "fit": "",
+  "lift_mm": -36,
+  "mass_g": 3.2
+ },
+ "bus_plug_pins": {
+  "nodes": [
+   "bus_plug_pins_1",
+   "bus_plug_pins_2"
+  ],
+  "group": "rear",
+  "material": "gold plated brass",
+  "make": "",
+  "locate": "",
+  "hold": "",
+  "tool": "",
+  "fit": "",
+  "lift_mm": -36,
+  "mass_g": 0.0
+ },
+ "plug_gasket": {
+  "nodes": [
+   "plug_gasket_1",
+   "plug_gasket_2"
+  ],
+  "group": "rear",
+  "material": "silicone",
+  "make": "cut from closed-cell silicone sheet",
+  "locate": "round the plug",
+  "hold": "squeezed by the cover",
+  "tool": "",
+  "fit": "",
+  "lift_mm": -44,
+  "mass_g": 0.047
+ },
+ "rear_cover": {
+  "nodes": [
+   "rear_cover"
+  ],
+  "group": "rear",
+  "material": "EN AW-6082-T6",
+  "make": "turned, or stamped at volume",
+  "locate": "spigot in the housing bore",
+  "hold": "6 x M2x3 radial, sealant Loctite 5970",
+  "tool": "T6 from outside",
+  "fit": "H8/f7",
+  "lift_mm": -64,
+  "mass_g": 12.884
+ },
+ "vent": {
+  "nodes": [
+   "vent"
+  ],
+  "group": "rear",
+  "material": "ePTFE vent membrane",
+  "make": "adhesive membrane",
+  "locate": "over the vent hole",
+  "hold": "own adhesive",
+  "tool": "",
+  "fit": "",
+  "lift_mm": -60,
+  "mass_g": 0.01
+ },
+ "board_screw": {
+  "nodes": [
+   "board_screw_1",
+   "board_screw_2",
+   "board_screw_3",
+   "board_screw_4"
+  ],
+  "group": "rear",
+  "material": "steel 12.9 / 10.9, black",
+  "make": "",
+  "locate": "",
+  "hold": "thread in 6082, Loctite 243",
+  "tool": "1.5 mm hex",
+  "fit": "",
+  "lift_mm": -52,
+  "mass_g": 0.941
+ },
+ "cover_screw": {
+  "nodes": [
+   "cover_screw_1",
+   "cover_screw_2",
+   "cover_screw_3",
+   "cover_screw_4",
+   "cover_screw_5",
+   "cover_screw_6"
+  ],
+  "group": "rear",
+  "material": "steel 12.9 / 10.9, black",
+  "make": "",
+  "locate": "",
+  "hold": "thread in the cover rim",
+  "tool": "T6",
+  "fit": "",
+  "lift_mm": -64,
+  "mass_g": 0.611
+ },
+ "joint_screw": {
+  "nodes": [
+   "joint_screw_1",
+   "joint_screw_2",
+   "joint_screw_3",
+   "joint_screw_4",
+   "joint_screw_5",
+   "joint_screw_6",
+   "joint_screw_7",
+   "joint_screw_8"
+  ],
+  "group": "housing",
+  "material": "steel 12.9 / 10.9, black",
+  "make": "",
+  "locate": "",
+  "hold": "thread in the 7075 spigot",
+  "tool": "T6",
+  "fit": "",
+  "lift_mm": 0,
+  "mass_g": 0.814
+ },
+ "gear_housing": {
+  "nodes": [
+   "gear_housing"
+  ],
+  "group": "housing",
+  "material": "EN AW-7075-T6",
+  "make": "turned both ends in one chucking for ring seat and bearing seat, milled, hard anodised outside, seats masked",
+  "locate": "spigot in the stator bore",
+  "hold": "8 x M2x3 radial",
+  "tool": "",
+  "fit": "77.25 H7/g6; ring seat F7; bearing seat 61 N6",
+  "lift_mm": 96,
+  "mass_g": 49.157
+ },
+ "ring2": {
+  "nodes": [
+   "ring2"
+  ],
+  "group": "gears2",
+  "material": "18CrNiMo7-6, low pressure carburised, case 0.16 to 0.20 mm",
+  "make": "turned, windows milled, low pressure carburised, case 0.16 to 0.20 mm, sleeve and lugs masked, gas quenched; outside and lugs ground; tooth flanks finished hard, roots never touched after the furnace: analysis/gear/ring2_note.md",
+  "locate": "housing bore and front shoulder",
+  "hold": "six lugs carry the torque, play filled with Loctite 648; the disc screws keep it in",
+  "tool": "slides in by hand from the rear",
+  "fit": "67.7 F7/h6 greased, 30 to 79 um: a ring gripped by a cold housing would send torque past the gauges; lugs 5 H7/g6",
+  "lift_mm": 70,
+  "mass_g": 47.866
+ },
+ "torque_gauge": {
+  "nodes": [
+   "torque_gauge_1",
+   "torque_gauge_2",
+   "torque_gauge_3",
+   "torque_gauge_4",
+   "torque_gauge_5",
+   "torque_gauge_6"
+  ],
+  "group": "gears2",
+  "material": "polyimide flex with copper tracks",
+  "make": "foil half bridge, 45 degrees",
+  "locate": "webs of the ring-2 sleeve",
+  "hold": "strain gauge adhesive, silicone cover",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 70,
+  "mass_g": 0.24
+ },
+ "gauge_leads": {
+  "nodes": [
+   "gauge_leads"
+  ],
+  "group": "gears2",
+  "material": "polyimide flex with copper tracks",
+  "make": "two-layer flex 0.2 thick, 3 wide",
+  "locate": "",
+  "hold": "laid past one lug, in the spigot notch and in the flat groove of the housing bore, soldered to the board",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 60,
+  "mass_g": 0.142
+ },
+ "ring1": {
+  "nodes": [
+   "ring1"
+  ],
+  "group": "gears1",
+  "material": "31CrMoV9, gas nitrided",
+  "make": "turned, skived, gas nitrided",
+  "locate": "cup bore and its front shoulder",
+  "hold": "Loctite 648 over the whole outside (needs 2 MPa in a fall)",
+  "tool": "pushed in from the rear",
+  "fit": "H7/h6 for the glue line",
+  "lift_mm": 58,
+  "mass_g": 12.62
+ },
+ "ring1_cup": {
+  "nodes": [
+   "ring1_cup"
+  ],
+  "group": "gears1",
+  "material": "EN AW-7075-T6",
+  "make": "turned from bar, milled lugs",
+  "locate": "spigot bore, face of ring 2",
+  "hold": "six lugs for torque, 6 x M2x3 countersunk into the housing",
+  "tool": "T6 from the rear",
+  "fit": "H7/h6",
+  "lift_mm": 58,
+  "mass_g": 12.743
+ },
+ "ring1_screw": {
+  "nodes": [
+   "ring1_screw_1",
+   "ring1_screw_2",
+   "ring1_screw_3",
+   "ring1_screw_4",
+   "ring1_screw_5",
+   "ring1_screw_6"
+  ],
+  "group": "gears1",
+  "material": "steel 12.9 / 10.9, black",
+  "make": "",
+  "locate": "",
+  "hold": "thread in the 7075 housing, Loctite 243",
+  "tool": "T6 from the rear",
+  "fit": "",
+  "lift_mm": 52,
+  "mass_g": 0.611
+ },
+ "grease_shield": {
+  "nodes": [
+   "grease_shield"
+  ],
+  "group": "gears1",
+  "material": "PEEK 450G",
+  "make": "turned or moulded",
+  "locate": "counterbore in ring 1",
+  "hold": "snap and Loctite 401",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 50,
+  "mass_g": 1.339
+ },
+ "planet1": {
+  "nodes": [
+   "planet1_1",
+   "planet1_2",
+   "planet1_3"
+  ],
+  "group": "gears1",
+  "material": "18CrNiMo7-6, case hardened 60 HRC, ground",
+  "make": "hobbed, case hardened, ground, bore ground as needle race",
+  "locate": "needles on the pin",
+  "hold": "thrust washers",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 62,
+  "mass_g": 8.492
+ },
+ "needles1": {
+  "nodes": [
+   "needles1_1",
+   "needles1_2",
+   "needles1_3"
+  ],
+  "group": "gears1",
+  "material": "100Cr6",
+  "make": "loose needles, full set",
+  "locate": "pin and planet bore",
+  "hold": "washers",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 62,
+  "mass_g": 3.413
+ },
+ "washer1": {
+  "nodes": [
+   "washer1_1",
+   "washer1_2",
+   "washer1_3",
+   "washer1_4",
+   "washer1_5",
+   "washer1_6"
+  ],
+  "group": "gears1",
+  "material": "100Cr6",
+  "make": "hardened washer",
+  "locate": "pin",
+  "hold": "between carrier and planet",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 62,
+  "mass_g": 1.412
+ },
+ "pin1": {
+  "nodes": [
+   "pin1_1",
+   "pin1_2",
+   "pin1_3"
+  ],
+  "group": "gears1",
+  "material": "100Cr6",
+  "make": "hollow ground pin",
+  "locate": "carrier bores",
+  "hold": "press fit both ends",
+  "tool": "",
+  "fit": "H7/r6",
+  "lift_mm": 62,
+  "mass_g": 3.414
+ },
+ "planet2": {
+  "nodes": [
+   "planet2_1",
+   "planet2_2",
+   "planet2_3"
+  ],
+  "group": "gears2",
+  "material": "18CrNiMo7-6, case hardened 60 HRC, ground",
+  "make": "hobbed, case hardened, ground, bore ground as needle race",
+  "locate": "needles on the pin",
+  "hold": "thrust washers",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 84,
+  "mass_g": 34.37
+ },
+ "needles2": {
+  "nodes": [
+   "needles2_1",
+   "needles2_2",
+   "needles2_3"
+  ],
+  "group": "gears2",
+  "material": "100Cr6",
+  "make": "loose needles, full set",
+  "locate": "pin and planet bore",
+  "hold": "washers",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 84,
+  "mass_g": 12.748
+ },
+ "washer2": {
+  "nodes": [
+   "washer2_1",
+   "washer2_2",
+   "washer2_3",
+   "washer2_4",
+   "washer2_5",
+   "washer2_6"
+  ],
+  "group": "gears2",
+  "material": "100Cr6",
+  "make": "hardened washer",
+  "locate": "pin",
+  "hold": "between carrier and planet",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 84,
+  "mass_g": 2.344
+ },
+ "pin2": {
+  "nodes": [
+   "pin2_1",
+   "pin2_2",
+   "pin2_3"
+  ],
+  "group": "gears2",
+  "material": "100Cr6",
+  "make": "hollow ground pin",
+  "locate": "carrier bores",
+  "hold": "press fit and Loctite 638 in a blind bore, staked",
+  "tool": "",
+  "fit": "H7/s6",
+  "lift_mm": 84,
+  "mass_g": 20.712
+ },
+ "carrier1_front": {
+  "nodes": [
+   "carrier1_front"
+  ],
+  "group": "gears1",
+  "material": "18CrNiMo7-6, case hardened 60 HRC, ground",
+  "make": "turned, milled, case hardened, bore wire cut to the sun's tooth form",
+  "locate": "floats: three planets behind, second planets in front",
+  "hold": "thrust washers",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 68,
+  "mass_g": 16.136
+ },
+ "sun2": {
+  "nodes": [
+   "sun2"
+  ],
+  "group": "gears1",
+  "material": "18CrNiMo7-6, case hardened 60 HRC, ground",
+  "make": "hobbed through, case hardened, flanks ground through",
+  "locate": "its own teeth in the plate bore",
+  "hold": "Loctite 648 and three laser tacks behind",
+  "tool": "",
+  "fit": "flank fit 0 to 0.02",
+  "lift_mm": 72,
+  "mass_g": 10.568
+ },
+ "carrier1_rear": {
+  "nodes": [
+   "carrier1_rear"
+  ],
+  "group": "gears1",
+  "material": "18CrNiMo7-6, case hardened 60 HRC, ground",
+  "make": "turned and milled",
+  "locate": "tenons of the three posts",
+  "hold": "three laser welds on the tenons (tenons masked from carburising)",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 56,
+  "mass_g": 6.243
+ },
+ "thrust_ring": {
+  "nodes": [
+   "thrust_ring"
+  ],
+  "group": "gears1",
+  "material": "PEEK 450G",
+  "make": "cut from sheet",
+  "locate": "sun neck",
+  "hold": "trapped between the carriers",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 74,
+  "mass_g": 0.548
+ },
+ "carrier2": {
+  "nodes": [
+   "carrier2"
+  ],
+  "group": "gears2",
+  "material": "EN AW-7075-T6",
+  "make": "5-axis milled from bar, hard anodised",
+  "locate": "crossed roller inner ring",
+  "hold": "clamped by the output flange",
+  "tool": "",
+  "fit": "50 f6",
+  "lift_mm": 88,
+  "mass_g": 40.993
+ },
+ "output_bearing_inner": {
+  "nodes": [
+   "output_bearing_inner"
+  ],
+  "group": "output",
+  "material": "100Cr6",
+  "make": "",
+  "locate": "carrier hub",
+  "hold": "output flange",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 104,
+  "mass_g": 11.02
+ },
+ "output_bearing_outer": {
+  "nodes": [
+   "output_bearing_outer"
+  ],
+  "group": "output",
+  "material": "100Cr6",
+  "make": "",
+  "locate": "housing bore and shoulder",
+  "hold": "keeper ring",
+  "tool": "",
+  "fit": "61 N6, housing at 70 C",
+  "lift_mm": 104,
+  "mass_g": 17.846
+ },
+ "output_bearing_rollers": {
+  "nodes": [
+   "output_bearing_rollers"
+  ],
+  "group": "output",
+  "material": "100Cr6",
+  "make": "",
+  "locate": "",
+  "hold": "",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 104,
+  "mass_g": 3.134
+ },
+ "bearing_keeper": {
+  "nodes": [
+   "bearing_keeper"
+  ],
+  "group": "output",
+  "material": "EN AW-7075-T6",
+  "make": "turned, drilled",
+  "locate": "bearing outer ring face",
+  "hold": "12 x M2x6",
+  "tool": "T6 from the front",
+  "fit": "",
+  "lift_mm": 116,
+  "mass_g": 5.982
+ },
+ "output_seal": {
+  "nodes": [
+   "output_seal"
+  ],
+  "group": "output",
+  "material": "PTFE with 15% graphite",
+  "make": "cut from sheet, lip formed",
+  "locate": "keeper recess",
+  "hold": "clamped under the keeper",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 112,
+  "mass_g": 0.339
+ },
+ "flange_shim": {
+  "nodes": [
+   "flange_shim"
+  ],
+  "group": "output",
+  "material": "C75S / 17-7PH",
+  "make": "etched or cut foil, thickness picked after measuring the gap",
+  "locate": "round the screws",
+  "hold": "under the flange",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 120,
+  "mass_g": 0.934
+ },
+ "output_flange": {
+  "nodes": [
+   "output_flange"
+  ],
+  "group": "output",
+  "material": "EN AW-7075-T6",
+  "make": "turned, drilled, hard anodised 40 um, rim polished to Ra 0.2 for the lip",
+  "locate": "spigot in the carrier hub",
+  "hold": "3 x M2.5x6 countersunk, then the shank screws",
+  "tool": "T8 from the front",
+  "fit": "H7/g6",
+  "lift_mm": 128,
+  "mass_g": 11.537
+ },
+ "keeper_screw": {
+  "nodes": [
+   "keeper_screw_1",
+   "keeper_screw_2",
+   "keeper_screw_3",
+   "keeper_screw_4",
+   "keeper_screw_5",
+   "keeper_screw_6",
+   "keeper_screw_7",
+   "keeper_screw_8",
+   "keeper_screw_9",
+   "keeper_screw_10",
+   "keeper_screw_11",
+   "keeper_screw_12"
+  ],
+  "group": "output",
+  "material": "steel 12.9 / 10.9, black",
+  "make": "",
+  "locate": "",
+  "hold": "thread in 7075, Loctite 243",
+  "tool": "T6",
+  "fit": "",
+  "lift_mm": 122,
+  "mass_g": 2.109
+ },
+ "flange_screw": {
+  "nodes": [
+   "flange_screw_1",
+   "flange_screw_2",
+   "flange_screw_3"
+  ],
+  "group": "output",
+  "material": "steel 12.9 / 10.9, black",
+  "make": "",
+  "locate": "",
+  "hold": "thread in 7075, Loctite 243",
+  "tool": "1.5 mm hex",
+  "fit": "",
+  "lift_mm": 136,
+  "mass_g": 0.832
+ },
+ "shank_dowel": {
+  "nodes": [
+   "shank_dowel_1",
+   "shank_dowel_2",
+   "shank_dowel_3"
+  ],
+  "group": "output",
+  "material": "100Cr6",
+  "make": "ISO 8734 m6",
+  "locate": "reamed holes",
+  "hold": "press fit in the carrier hub",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 136,
+  "mass_g": 2.823
+ },
+ "wire_tube": {
+  "nodes": [
+   "wire_tube"
+  ],
+  "group": "wires",
+  "material": "EN AW-6082-T6",
+  "make": "drawn tube 6 x 0.5, hard anodised, PTFE lined",
+  "locate": "output flange bore, tube guide",
+  "hold": "collar in the flange, Loctite 222",
+  "tool": "from the front, pushed out from the rear",
+  "fit": "",
+  "lift_mm": 150,
+  "mass_g": 1.316
+ },
+ "wire_power_plus": {
+  "nodes": [
+   "wire_power_plus"
+  ],
+  "group": "wires",
+  "material": "18 AWG, PTFE",
+  "make": "",
+  "locate": "",
+  "hold": "soldered to the board, tied at a saddle",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 150,
+  "mass_g": 0.922
+ },
+ "wire_power_minus": {
+  "nodes": [
+   "wire_power_minus"
+  ],
+  "group": "wires",
+  "material": "18 AWG, PTFE",
+  "make": "",
+  "locate": "",
+  "hold": "soldered to the board, tied at a saddle",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 150,
+  "mass_g": 0.922
+ },
+ "wire_can_high": {
+  "nodes": [
+   "wire_can_high"
+  ],
+  "group": "wires",
+  "material": "28 AWG, PTFE",
+  "make": "",
+  "locate": "",
+  "hold": "soldered to the board, tied at a saddle",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 150,
+  "mass_g": 0.15
+ },
+ "wire_can_low": {
+  "nodes": [
+   "wire_can_low"
+  ],
+  "group": "wires",
+  "material": "28 AWG, PTFE",
+  "make": "",
+  "locate": "",
+  "hold": "soldered to the board, tied at a saddle",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 150,
+  "mass_g": 0.15
+ },
+ "grommet": {
+  "nodes": [
+   "grommet"
+  ],
+  "group": "wires",
+  "material": "silicone",
+  "make": "moulded, split",
+  "locate": "front end of the tube",
+  "hold": "squeezed in, silicone glue",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 158,
+  "mass_g": 0.081
+ },
+ "thigh_dowel": {
+  "nodes": [
+   "thigh_dowel_1",
+   "thigh_dowel_2",
+   "thigh_dowel_3",
+   "thigh_dowel_4"
+  ],
+  "group": "housing",
+  "material": "100Cr6",
+  "make": "ISO 8734 3 x 8 m6",
+  "locate": "reamed holes in the thigh flange",
+  "hold": "press fit; they carry the torque, the screws clamp",
+  "tool": "",
+  "fit": "",
+  "lift_mm": 110,
+  "mass_g": 1.764
+ }
+}

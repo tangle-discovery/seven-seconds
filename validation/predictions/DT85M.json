@@ -1,0 +1,112 @@
+{
+ "group": "maxon",
+ "results": {
+  "kM": {
+   "predicted": 0.34385286923578484,
+   "low": 0.29018656050194575,
+   "high": 0.3758541755689623,
+   "target": 0.35645135271169887,
+   "target_kind": "published",
+   "spent": false
+  },
+  "kT": {
+   "predicted": 0.1215,
+   "low": 0.1215,
+   "high": 0.12150000000000002,
+   "target": 0.1215,
+   "target_kind": "published",
+   "spent": true
+  },
+  "R_LL": {
+   "predicted": 0.1659366960288502,
+   "low": 0.1391740944326286,
+   "high": 0.23286970674794846,
+   "target": 0.15691658902564606,
+   "target_kind": "published",
+   "spent": false
+  },
+  "L_LL": {
+   "predicted": 0.00027228955977325677,
+   "low": 0.00024669409824791923,
+   "high": 0.00045754324137684433,
+   "target": 0.000367,
+   "target_kind": "published",
+   "spent": false
+  },
+  "J_kgcm2": {
+   "predicted": 0.5493865722524595,
+   "low": 0.5092171120435116,
+   "high": 0.5587244090369335,
+   "target": 0.65,
+   "target_kind": "published",
+   "spent": false
+  },
+  "mass_g": {
+   "predicted": 337.7012205392302,
+   "low": 310.50617020199263,
+   "high": 362.1363955943608,
+   "target": 741,
+   "target_kind": "published",
+   "spent": false
+  },
+  "Tcont": {
+   "predicted": 1.5762046599134347,
+   "low": 1.31648600787669,
+   "high": 1.7234004479314966,
+   "target": 1.71,
+   "target_kind": "published",
+   "spent": false
+  },
+  "Rth_wa": {
+   "predicted": 3.0634188157775144,
+   "low": 3.009485502496287,
+   "high": 3.1199508501115814,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "cogging_pp": {
+   "predicted": 0.0735658564497829,
+   "low": 0.0,
+   "high": 0.3109658728136137,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "turns_eff": {
+   "predicted": 15.639174948286925,
+   "low": 15.133455031351392,
+   "high": 18.13749982006162,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "B_tooth": {
+   "predicted": 1.643427939529566,
+   "low": 1.463329790175437,
+   "high": 1.750469823190864,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "copper_g": {
+   "predicted": 107.97998944075965,
+   "low": 83.82059916822536,
+   "high": 130.9689505516461,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "magnet_g": {
+   "predicted": 37.85152709518846,
+   "low": 35.95226183489569,
+   "high": 38.38014053622041,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  }
+ },
+ "note": "slot count not on file, 18 assumed; stack read from an outer step, low trust; stator OD includes a steel ring; mass includes the potted steel flange",
+ "thermal_error": null,
+ "seconds": 83.4
+}

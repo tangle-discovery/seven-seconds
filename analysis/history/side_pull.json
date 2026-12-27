@@ -1,0 +1,35 @@
+{
+ "gap_field_rms_T": 0.807,
+ "effective_gap_mm": 2.7,
+ "rotor_ring_g": 72,
+ "pull_at_0p05_mm_N": 14.2,
+ "pull_touching_N": 117.0,
+ "touching_over_own_weight": 166,
+ "behrend_1900": {
+  "rotor_kg": 8400,
+  "rule_kg": 7400,
+  "pull_over_own_weight": 1
+ },
+ "parallel_paths_possible": 4,
+ "parallel_coils_at_0p05_mm": [
+  {
+   "speed": "walking, 3 rad/s at the knee",
+   "flux_difference_left_percent": 67,
+   "side_pull_left_N": 9.5,
+   "cost_W": 0.096
+  },
+  {
+   "speed": "fast, 8 rad/s",
+   "flux_difference_left_percent": 32,
+   "side_pull_left_N": 4.6,
+   "cost_W": 0.156
+  },
+  {
+   "speed": "no load, 20 rad/s",
+   "flux_difference_left_percent": 13,
+   "side_pull_left_N": 1.9,
+   "cost_W": 0.171
+  }
+ ],
+ "kind": "computed: hand formula with the gap field of knee/em.py; slot leakage assumed"
+}

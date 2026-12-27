@@ -1,0 +1,24 @@
+{
+ "motor": {
+  "type": "in",
+  "slots": 24,
+  "poles": 28,
+  "stator_od_mm": 77,
+  "stator_id_mm": 54.0,
+  "rotor_od_mm": 53.0,
+  "rotor_id_mm": 46,
+  "gap_mm": 0.5,
+  "magnet_t_mm": 2.2,
+  "magnet_arc": 0.88,
+  "magnet_grade": "N48SH",
+  "tooth_w_mm": 3.4,
+  "yoke_t_mm": 1.9,
+  "slot_open_mm": 1.2,
+  "tip_h_mm": 0.8,
+  "stack_mm": 18,
+  "fill": 0.5,
+  "turns_per_coil": 10,
+  "parallel_paths": 1
+ },
+ "ILM70x18_like": "see task"
+}

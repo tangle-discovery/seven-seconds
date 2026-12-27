@@ -1,0 +1,30 @@
+{
+ "rollers": 48,
+ "roller_mm": [
+  2.0,
+  1.2
+ ],
+ "cases": [
+  {
+   "case": "standing on two legs",
+   "radial_N": 177,
+   "tilting_moment_Nm": 6.0,
+   "worst_roller_N": 52,
+   "contact_width_2b_um": 44.7,
+   "pressure_MPa": 1233,
+   "knee_swing_for_one_contact_width_deg": 0.187
+  },
+  {
+   "case": "standing on one leg",
+   "radial_N": 375,
+   "tilting_moment_Nm": 22.0,
+   "worst_roller_N": 155,
+   "contact_width_2b_um": 77.2,
+   "pressure_MPa": 2128,
+   "knee_swing_for_one_contact_width_deg": 0.323
+  }
+ ],
+ "knee_swing_that_moves_every_roller_to_its_neighbours_seat_deg": 15.0,
+ "reading": "Below the first angle the roller never leaves its own footprint and the grease is not renewed. Balance sway and servo dither at the knee of a standing robot live there. A shift of weight past the last angle wipes grease over every seat.",
+ "kind": "computed; standing load and side moment assumed; roller size fitted to the maker's ratings, not measured"
+}

@@ -1,0 +1,112 @@
+{
+ "group": "CubeMars",
+ "results": {
+  "kM": {
+   "predicted": 0.45766631342759273,
+   "low": 0.41861600716314795,
+   "high": 0.4923306503441695,
+   "target": 0.2562024755048446,
+   "target_kind": "published",
+   "spent": false
+  },
+  "kT": {
+   "predicted": 0.07875882457845337,
+   "low": 0.07875882457845336,
+   "high": 0.07875882457845337,
+   "target": 0.07875882457845337,
+   "target_kind": "published",
+   "spent": true
+  },
+  "R_LL": {
+   "predicted": 0.03867423895436468,
+   "low": 0.033482526318302536,
+   "high": 0.04597006282908367,
+   "target": 0.126,
+   "target_kind": "published",
+   "spent": false
+  },
+  "L_LL": {
+   "predicted": 0.0002446348519423742,
+   "low": 0.00020766145865419762,
+   "high": 0.00025828152898207994,
+   "target": 0.0003667,
+   "target_kind": "published",
+   "spent": false
+  },
+  "T_at_Ipk": {
+   "predicted": 2.2952420023841866,
+   "low": 2.28324198627091,
+   "high": 2.386521910586179,
+   "target": 4.95,
+   "target_kind": "published",
+   "spent": false
+  },
+  "J_kgcm2": {
+   "predicted": 0.5682112287216503,
+   "low": 0.5630645403625111,
+   "high": 0.5852835242151172,
+   "target": 0.2155,
+   "target_kind": "published",
+   "spent": false
+  },
+  "mass_g": {
+   "predicted": 603.4470881181086,
+   "low": 560.5049181720613,
+   "high": 642.670175074797,
+   "target": 500,
+   "target_kind": "published",
+   "spent": false
+  },
+  "cogging_pp": {
+   "predicted": 0.0051059193866398464,
+   "low": 0.0,
+   "high": 0.0,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "sat_ratio": {
+   "predicted": 0.6538416529803451,
+   "low": 0.6504232289696547,
+   "high": 0.6798444038888285,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "turns_eff": {
+   "predicted": 9.41987829989732,
+   "low": 8.815433166555229,
+   "high": 9.790536441405374,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "B_tooth": {
+   "predicted": 1.2261393115277197,
+   "low": 1.1836908585376402,
+   "high": 1.3057167520279434,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "copper_g": {
+   "predicted": 293.6327416876821,
+   "low": 251.8233032364375,
+   "high": 338.352133978979,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "magnet_g": {
+   "predicted": 27.244803155002874,
+   "low": 26.819913587795522,
+   "high": 28.70702567920561,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  }
+ },
+ "note": "stator OD 104 with a 0.75 tooth yoke makes a very deep slot: the winding may not fill it",
+ "thermal_error": null,
+ "seconds": 33.1
+}

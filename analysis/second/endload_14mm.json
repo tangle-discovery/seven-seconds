@@ -1,0 +1,75 @@
+{
+ "motor": {
+  "type": "in",
+  "slots": 24,
+  "poles": 28,
+  "stator_od_mm": 77,
+  "stator_id_mm": 54.0,
+  "rotor_od_mm": 53.0,
+  "rotor_id_mm": 46,
+  "gap_mm": 0.5,
+  "magnet_t_mm": 2.2,
+  "magnet_arc": 0.88,
+  "magnet_grade": "N48SH",
+  "tooth_w_mm": 3.4,
+  "yoke_t_mm": 1.9,
+  "slot_open_mm": 1.2,
+  "tip_h_mm": 0.8,
+  "stack_mm": 18,
+  "fill": 0.5,
+  "turns_per_coil": 10,
+  "parallel_paths": 1
+ },
+ "note": "linkage and torque averaged over three rotor positions under load, one at no load; refined rows use one position",
+ "rows": [
+  {
+   "stack_mm": 14.0,
+   "slot_Jpk_A_mm2": 0,
+   "I_pk_A": 0.0,
+   "mesh": "coarse",
+   "d_axis_linkage_ratio": 0.990498,
+   "torque_ratio": null,
+   "total_linkage_ratio": 0.990498,
+   "torque_3d_Nm": null,
+   "torque_2d_Nm": null,
+   "torque_3d_from_linkage_Nm": null,
+   "lost_length_mm": 0.133025,
+   "unknowns": 119045
+  },
+  {
+   "stack_mm": 14.0,
+   "slot_Jpk_A_mm2": 45,
+   "I_pk_A": 99.5609,
+   "mesh": "coarse",
+   "d_axis_linkage_ratio": 0.88077,
+   "torque_ratio": 0.883666,
+   "total_linkage_ratio": 1.04322,
+   "torque_3d_Nm": 5.83736,
+   "torque_2d_Nm": 6.60584,
+   "torque_3d_from_linkage_Nm": 5.84927,
+   "lost_length_mm": 1.62867,
+   "unknowns": 119045
+  },
+  {
+   "stack_mm": 14.0,
+   "slot_Jpk_A_mm2": 90,
+   "I_pk_A": 199.122,
+   "mesh": "coarse",
+   "d_axis_linkage_ratio": 0.862589,
+   "torque_ratio": 0.870961,
+   "total_linkage_ratio": 1.0412,
+   "torque_3d_Nm": 7.45259,
+   "torque_2d_Nm": 8.55674,
+   "torque_3d_from_linkage_Nm": 7.31934,
+   "lost_length_mm": 1.80654,
+   "unknowns": 119045
+  }
+ ],
+ "seconds_per_3d_solve": {
+  "wall_median": 134.768,
+  "wall_max": 147.849,
+  "cpu_median": 36.2386,
+  "solves": 7,
+  "note": "4 cases side by side, one thread each, on a busy shared host"
+ }
+}

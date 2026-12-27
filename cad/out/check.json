@@ -1,0 +1,195 @@
+{
+ "kind": "computed: cad/check.py on the solids of cad/build.py",
+ "pieces": 247,
+ "pairs": 30381,
+ "clashes": [],
+ "meant_overlaps": [
+  [
+   "bus_plug_1",
+   "bus_plug_pins_1",
+   12.128,
+   0.555,
+   "moulded in"
+  ],
+  [
+   "bus_plug_2",
+   "bus_plug_pins_2",
+   12.128,
+   0.555,
+   "moulded in"
+  ],
+  [
+   "gear_housing",
+   "ring1_screw_2",
+   0.057,
+   0.057,
+   "thread"
+  ],
+  [
+   "gear_housing",
+   "ring1_screw_5",
+   0.057,
+   0.057,
+   "thread"
+  ]
+ ],
+ "clearances": [
+  {
+   "what": "magnet to stator_core",
+   "have_mm": 0.397,
+   "need_mm": 0.384,
+   "why": "air gap"
+  },
+  {
+   "what": "rotor_cup to ring1_cup",
+   "have_mm": 1.6,
+   "need_mm": 0.4,
+   "why": "turning cup over the still ring cup"
+  },
+  {
+   "what": "rotor_cup to grease_shield",
+   "have_mm": 0.144,
+   "need_mm": 0.13,
+   "why": "running gap with return groove"
+  },
+  {
+   "what": "encoder_target to board",
+   "have_mm": 1.3,
+   "need_mm": 0.5,
+   "why": "turning"
+  },
+  {
+   "what": "encoder_target to wire_power_plus",
+   "have_mm": 0.694,
+   "need_mm": 0.1,
+   "why": "wire turns with the tube, target with it"
+  },
+  {
+   "what": "winding_sensor_1 to magnet",
+   "have_mm": 2.57,
+   "need_mm": 0.5,
+   "why": "turning"
+  },
+  {
+   "what": "rotor_cup to motor_housing",
+   "have_mm": 0.5,
+   "need_mm": 0.3,
+   "why": "turning"
+  },
+  {
+   "what": "torque_gauge to gear_housing",
+   "have_mm": 0.167,
+   "need_mm": 0.1,
+   "why": "gauge must not rub"
+  },
+  {
+   "what": "ring2 to carrier2",
+   "have_mm": 2.808,
+   "need_mm": 0.4,
+   "why": "turning"
+  },
+  {
+   "what": "magnet to ring1_cup",
+   "have_mm": 3.0,
+   "need_mm": 1.0,
+   "why": "pull and drag of magnets on still steel"
+  },
+  {
+   "what": "coil to ring1_cup",
+   "have_mm": 0.372,
+   "need_mm": 0.25,
+   "why": "insulation distance"
+  },
+  {
+   "what": "coil to motor_housing",
+   "have_mm": 0.372,
+   "need_mm": 0.25,
+   "why": "insulation distance"
+  },
+  {
+   "what": "coil to rotor_cup",
+   "have_mm": 3.0,
+   "need_mm": 0.5,
+   "why": "turning"
+  },
+  {
+   "what": "carrier1_front to ring1_cup",
+   "have_mm": 3.0,
+   "need_mm": 0.3,
+   "why": "turning"
+  },
+  {
+   "what": "carrier2 to ring1_cup",
+   "have_mm": 2.4,
+   "need_mm": 0.3,
+   "why": "turning"
+  },
+  {
+   "what": "carrier2 to ring2",
+   "have_mm": 2.808,
+   "need_mm": 0.4,
+   "why": "turning"
+  },
+  {
+   "what": "carrier2 to gear_housing",
+   "have_mm": 2.244,
+   "need_mm": 0.3,
+   "why": "turning"
+  },
+  {
+   "what": "planet1 to planet1",
+   "have_mm": 3.0,
+   "need_mm": 0.4,
+   "why": "planets to each other"
+  },
+  {
+   "what": "planet2 to planet2",
+   "have_mm": 3.0,
+   "need_mm": 0.4,
+   "why": "planets to each other"
+  },
+  {
+   "what": "planet2 to gear_housing",
+   "have_mm": 0.3,
+   "need_mm": 0.2,
+   "why": "turning"
+  },
+  {
+   "what": "planet2 to ring1_cup",
+   "have_mm": 3.0,
+   "need_mm": 0.2,
+   "why": "turning"
+  },
+  {
+   "what": "wire_tube to sun1",
+   "have_mm": 0.3,
+   "need_mm": 0.2,
+   "why": "rotor speed inside, tube turns with the output"
+  },
+  {
+   "what": "tube_guide to encoder_magnet_motor",
+   "have_mm": 0.294,
+   "need_mm": 0.2,
+   "why": "turning"
+  },
+  {
+   "what": "output_flange to bearing_keeper",
+   "have_mm": 0.35,
+   "need_mm": 0.25,
+   "why": "turning"
+  },
+  {
+   "what": "board to encoder_magnet_motor",
+   "have_mm": 1.194,
+   "need_mm": 0.3,
+   "why": "turning"
+  }
+ ],
+ "envelope": {
+  "od_mm": 80.0,
+  "length_mm": 59.039,
+  "od_limit_mm": 80,
+  "length_limit_mm": 70
+ },
+ "ok": true
+}

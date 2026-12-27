@@ -1,0 +1,711 @@
+{
+ "motor": {
+  "type": "in",
+  "slots": 24,
+  "poles": 28,
+  "stator_od_mm": 77,
+  "stator_id_mm": 54.0,
+  "rotor_od_mm": 53.0,
+  "rotor_id_mm": 46,
+  "gap_mm": 0.5,
+  "magnet_t_mm": 2.2,
+  "magnet_arc": 0.88,
+  "magnet_grade": "N48SH",
+  "tooth_w_mm": 3.4,
+  "yoke_t_mm": 1.9,
+  "slot_open_mm": 1.2,
+  "tip_h_mm": 0.8,
+  "stack_mm": 18,
+  "fill": 0.5,
+  "turns_per_coil": 10,
+  "parallel_paths": 1
+ },
+ "back_iron": "1018 low-carbon steel",
+ "magnet": {
+  "Br20": 1.39,
+  "HcB": 1039000.0,
+  "HcJ": 1512000.0,
+  "aBr": -0.0012,
+  "aHcJ": -0.0057,
+  "note": "Arnold N48SH rev 020821, nominal Br, minimum HcJ"
+ },
+ "conventions": "currents are phase amplitudes; slot current density is peak ampere-turns over the whole slot area (both coil sides, tip to yoke); copper density divides by fill",
+ "two_d": {
+  "gap_B1_T": 1.18955,
+  "ke_peak_V_per_rad_s_fundamental": 0.0815034,
+  "ke_waveform_peak": 0.0718992,
+  "emf_harmonics_pct": {
+   "1": 100.0,
+   "3": 13.504,
+   "5": 0.561,
+   "7": 0.145,
+   "9": 1.464,
+   "11": 0.535
+  },
+  "kT_Nm_per_Apk_from_emf": 0.122255,
+  "kT_Nm_per_Apk_at_10A_mm2": 0.120868,
+  "cogging_pkpk_mNm": {
+   "T_maxwell": 5.33582,
+   "T_arkkio": 5.36113
+  },
+  "ripple_pkpk_Nm_at_90A_mm2": 0.32197,
+  "torque_Nm_at_90A_mm2_20C": {
+   "maxwell": 11.0114,
+   "arkkio": 11.0114,
+   "flux_linkage": 11.0079
+  },
+  "virtual_work_check": {
+   "at_first_position": 10.8444,
+   "arkkio_there": 10.8512,
+   "maxwell_there": 10.8514
+  },
+  "torque_curve_20C": [
+   [ 10.0, 22.1246, 2.67415 ],
+   [ 20.0, 44.2493, 5.02947 ],
+   [ 30.0, 66.3739, 6.84333 ],
+   [ 45.0, 99.5609, 8.54414 ],
+   [ 60.0, 132.748, 9.57943 ],
+   [ 75.0, 165.935, 10.347 ],
+   [ 90.0, 199.122, 10.9863 ]
+  ],
+  "torque_curve_80C": [
+   [ 10.0, 22.1246, 2.52784 ],
+   [ 20.0, 44.2493, 4.74039 ],
+   [ 30.0, 66.3739, 6.41912 ],
+   [ 45.0, 99.5609, 7.98048 ],
+   [ 60.0, 132.748, 8.93028 ],
+   [ 75.0, 165.935, 9.63631 ],
+   [ 90.0, 199.122, 10.2311 ]
+  ],
+  "torque_curve_columns": [ "slot peak A/mm2", "phase peak A", "Nm" ],
+  "tooth_B_T": {
+   "no_load_mean": 1.30374,
+   "peak_mean": 2.06481,
+   "peak_99pct": 2.10185
+  },
+  "yoke_B_T": {
+   "no_load_mean": 1.2524,
+   "peak_mean": 1.97904,
+   "peak_99pct": 1.9939
+  },
+  "rotor_iron_B99_T": {
+   "no_load": 2.13849,
+   "peak": 2.25821
+  },
+  "L_d_H": 0.000127699,
+  "L_q_H": 0.000120499,
+  "L_q_apparent_peak_H": 5.63079e-05,
+  "R_phase_20C_ohm": 0.0644114,
+  "mean_turn_mm": 51.6632,
+  "slot_area_mm2": 44.2493,
+  "kM_20C_Nm_per_sqrtW": 0.388851,
+  "demag_80C": {
+   "I_pk_A": 199.122,
+   "slot_Jpk_A_mm2": 90.0,
+   "copper_Jpk_A_mm2": 180.0,
+   "copper_Jrms_A_mm2": 127.279,
+   "Bm_min_T": 0.125785,
+   "Bm_1pct_T": 0.413769,
+   "Bm_5pct_T": 0.513828,
+   "Bm_inset_0p1mm_T": 0.226729,
+   "knee_B_T": 0.0920231,
+   "magnet_fraction_below_knee": 0.0
+  },
+  "demag_120C": {
+   "I_pk_A": 199.122,
+   "slot_Jpk_A_mm2": 90.0,
+   "copper_Jpk_A_mm2": 180.0,
+   "copper_Jrms_A_mm2": 127.279,
+   "Bm_min_T": 0.0945817,
+   "Bm_1pct_T": 0.372828,
+   "Bm_5pct_T": 0.467124,
+   "Bm_inset_0p1mm_T": 0.191293,
+   "knee_B_T": 0.44038,
+   "magnet_fraction_below_knee": 0.0323413
+  },
+  "demag_against_current_120C": [
+   {
+    "slot_Jpk_A_mm2": 30,
+    "I_pk_A": 66.3739,
+    "Bm_inset_0p1mm_T": 0.470424,
+    "magnet_fraction_below_knee": 0.000697369
+   },
+   {
+    "slot_Jpk_A_mm2": 45,
+    "I_pk_A": 99.5609,
+    "Bm_inset_0p1mm_T": 0.362472,
+    "magnet_fraction_below_knee": 0.00235855
+   },
+   {
+    "slot_Jpk_A_mm2": 60,
+    "I_pk_A": 132.748,
+    "Bm_inset_0p1mm_T": 0.278974,
+    "magnet_fraction_below_knee": 0.00802884
+   },
+   {
+    "slot_Jpk_A_mm2": 75,
+    "I_pk_A": 165.935,
+    "Bm_inset_0p1mm_T": 0.22769,
+    "magnet_fraction_below_knee": 0.0167398
+   }
+  ]
+ },
+ "convergence_2d": {
+  "ke": {
+   "order1": {
+    "error_pct": [ -1.16093, -0.579834, -0.256459, -0.0800272 ],
+    "observed_order": 0.874098,
+    "richardson_limit": 0.0818292
+   },
+   "order2": {
+    "error_pct": [ -0.371692, -0.0660185, 0.00444239 ],
+    "observed_order": 2.1171,
+    "richardson_limit": 0.0817424
+   },
+   "order3": {
+    "error_pct": [ -0.113798, 0.00531854, 0.0 ],
+    "observed_order": null,
+    "richardson_limit": null
+   },
+   "production_error_pct": -0.0656987
+  },
+  "T_arkkio": {
+   "order1": {
+    "error_pct": [ 0.0137297, 0.569724, 0.146992, 0.0286627 ],
+    "observed_order": 1.83694,
+    "richardson_limit": 10.0994
+   },
+   "order2": {
+    "error_pct": [ 0.0807161, 0.0197048, 0.00359083 ],
+    "observed_order": 1.92077,
+    "richardson_limit": 10.101
+   },
+   "order3": {
+    "error_pct": [ 0.0394839, 0.0116385, 0.0 ],
+    "observed_order": 1.25853,
+    "richardson_limit": 10.1004
+   },
+   "production_error_pct": 0.0283444
+  },
+  "Bm_inset": {
+   "order1": {
+    "error_pct": [ -35.6927, -45.0373, -54.9723, -12.6313 ],
+    "observed_order": null,
+    "richardson_limit": null
+   },
+   "order2": {
+    "error_pct": [ -16.7007, -9.1638, -1.62535 ],
+    "observed_order": -0.000303073,
+    "richardson_limit": null
+   },
+   "order3": {
+    "error_pct": [ 2.2621, 1.20842, 0.0 ],
+    "observed_order": -0.197697,
+    "richardson_limit": null
+   },
+   "production_error_pct": -0.388758
+  },
+  "Bm_1pct": {
+   "order1": {
+    "error_pct": [ -18.9744, -1.81756, -1.81955, -0.484858 ],
+    "observed_order": null,
+    "richardson_limit": null
+   },
+   "order2": {
+    "error_pct": [ 0.809395, -0.0194926, -0.384992 ],
+    "observed_order": 1.18131,
+    "richardson_limit": 0.417144
+   },
+   "order3": {
+    "error_pct": [ -0.875232, 0.139353, 0.0 ],
+    "observed_order": null,
+    "richardson_limit": null
+   },
+   "production_error_pct": -0.422412
+  },
+  "Bm_min": {
+   "order1": {
+    "error_pct": [ 105.886, 75.9567, 20.2047, -29.3354 ],
+    "observed_order": 0.170426,
+    "richardson_limit": -0.22843
+   },
+   "order2": {
+    "error_pct": [ 90.5394, 44.6694, -3.22354 ],
+    "observed_order": -0.062261,
+    "richardson_limit": null
+   },
+   "order3": {
+    "error_pct": [ 125.532, 48.0667, 0.0 ],
+    "observed_order": 0.688519,
+    "richardson_limit": 0.0150765
+   },
+   "production_error_pct": 78.6429
+  }
+ },
+ "three_d": {
+  "definition": "3-D flux linkage over 2-D flux linkage times stack length, same mesh and formulation",
+  "k3D_no_load": {
+   "overhang_0mm": {
+    "8mm": 0.983172,
+    "12mm": 0.988895,
+    "16mm": 0.991692,
+    "20mm": 0.993361
+   },
+   "overhang_0.5mm": {
+    "8mm": 1.0493,
+    "12mm": 1.03333,
+    "16mm": 1.0251,
+    "20mm": 1.02011
+   },
+   "overhang_1mm": {
+    "8mm": 1.09336,
+    "12mm": 1.06404,
+    "16mm": 1.04853,
+    "20mm": 1.03895
+   }
+  },
+  "k3D_peak_torque": {
+   "overhang_0mm": {
+    "8mm": 0.79303,
+    "12mm": 0.852263,
+    "16mm": 0.887885,
+    "20mm": 0.906856
+   },
+   "overhang_0.5mm": {
+    "8mm": 0.86471,
+    "12mm": 0.905354,
+    "16mm": 0.925676,
+    "20mm": 0.937869
+   },
+   "overhang_1mm": {
+    "8mm": 0.918808,
+    "12mm": 0.94244,
+    "16mm": 0.954257,
+    "20mm": 0.961347
+   }
+  },
+  "k3D_peak_d_axis_linkage": {
+   "overhang_0mm": {
+    "8mm": 0.771168,
+    "12mm": 0.84193,
+    "16mm": 0.878971,
+    "20mm": 0.900532
+   },
+   "overhang_0.5mm": {
+    "8mm": 0.844736,
+    "12mm": 0.892467,
+    "16mm": 0.916332,
+    "20mm": 0.930651
+   },
+   "overhang_1mm": {
+    "8mm": 0.900903,
+    "12mm": 0.930218,
+    "16mm": 0.944876,
+    "20mm": 0.95367
+   }
+  },
+  "k3D_peak_total_linkage": {
+   "overhang_0mm": {
+    "8mm": 1.06973,
+    "12mm": 1.04766,
+    "16mm": 1.03597,
+    "20mm": 1.02933
+   },
+   "overhang_0.5mm": {
+    "8mm": 1.0681,
+    "12mm": 1.04624,
+    "16mm": 1.0354,
+    "20mm": 1.02892
+   },
+   "overhang_1mm": {
+    "8mm": 1.06692,
+    "12mm": 1.04558,
+    "16mm": 1.03496,
+    "20mm": 1.0286
+   }
+  },
+  "endless_against_solve2d": {
+   "ke": 1.01132,
+   "torque": 0.999103
+  },
+  "end_turn_leakage_H_apparent_peak": {
+   "8mm": 2.09409e-06,
+   "12mm": 2.16773e-06,
+   "16mm": 2.19557e-06,
+   "20mm": 2.24631e-06
+  },
+  "end_effect_against_saturation": [
+   {
+    "stack_mm": 8.0,
+    "slot_Jpk_A_mm2": 0,
+    "I_pk_A": 0.0,
+    "mesh": "coarse",
+    "d_axis_linkage_ratio": 0.983172,
+    "torque_ratio": null,
+    "total_linkage_ratio": 0.983172,
+    "torque_3d_Nm": null,
+    "torque_2d_Nm": null,
+    "torque_3d_from_linkage_Nm": null,
+    "lost_length_mm": 0.134623,
+    "unknowns": 110835
+   },
+   {
+    "stack_mm": 8.0,
+    "slot_Jpk_A_mm2": 45,
+    "I_pk_A": 99.5609,
+    "mesh": "coarse",
+    "d_axis_linkage_ratio": 0.806498,
+    "torque_ratio": 0.809444,
+    "total_linkage_ratio": 1.06993,
+    "torque_3d_Nm": 3.05546,
+    "torque_2d_Nm": 3.77477,
+    "torque_3d_from_linkage_Nm": 3.06059,
+    "lost_length_mm": 1.52445,
+    "unknowns": 110835
+   },
+   {
+    "stack_mm": 8.0,
+    "slot_Jpk_A_mm2": 90,
+    "I_pk_A": 199.122,
+    "mesh": "coarse",
+    "d_axis_linkage_ratio": 0.771168,
+    "torque_ratio": 0.79303,
+    "total_linkage_ratio": 1.06973,
+    "torque_3d_Nm": 3.87757,
+    "torque_2d_Nm": 4.88956,
+    "torque_3d_from_linkage_Nm": 3.7392,
+    "lost_length_mm": 1.65576,
+    "unknowns": 110835
+   },
+   {
+    "stack_mm": 12.0,
+    "slot_Jpk_A_mm2": 0,
+    "I_pk_A": 0.0,
+    "mesh": "coarse",
+    "d_axis_linkage_ratio": 0.988895,
+    "torque_ratio": null,
+    "total_linkage_ratio": 0.988895,
+    "torque_3d_Nm": null,
+    "torque_2d_Nm": null,
+    "torque_3d_from_linkage_Nm": null,
+    "lost_length_mm": 0.133264,
+    "unknowns": 119045
+   },
+   {
+    "stack_mm": 12.0,
+    "slot_Jpk_A_mm2": 10.0,
+    "I_pk_A": 22.1246,
+    "mesh": "coarse",
+    "d_axis_linkage_ratio": 0.977242,
+    "torque_ratio": 0.977078,
+    "total_linkage_ratio": 1.03532,
+    "torque_3d_Nm": 1.73934,
+    "torque_2d_Nm": 1.78015,
+    "torque_3d_from_linkage_Nm": 1.74763,
+    "lost_length_mm": 0.275066,
+    "unknowns": 119045
+   },
+   {
+    "stack_mm": 12.0,
+    "slot_Jpk_A_mm2": 20.0,
+    "I_pk_A": 44.2493,
+    "mesh": "coarse",
+    "d_axis_linkage_ratio": 0.93773,
+    "torque_ratio": 0.938342,
+    "total_linkage_ratio": 1.07396,
+    "torque_3d_Nm": 3.14701,
+    "torque_2d_Nm": 3.3538,
+    "torque_3d_from_linkage_Nm": 3.14678,
+    "lost_length_mm": 0.739898,
+    "unknowns": 119045
+   },
+   {
+    "stack_mm": 12.0,
+    "slot_Jpk_A_mm2": 45,
+    "I_pk_A": 99.5609,
+    "mesh": "coarse",
+    "d_axis_linkage_ratio": 0.8628,
+    "torque_ratio": 0.866126,
+    "total_linkage_ratio": 1.04957,
+    "torque_3d_Nm": 4.90414,
+    "torque_2d_Nm": 5.66215,
+    "torque_3d_from_linkage_Nm": 4.91137,
+    "lost_length_mm": 1.60648,
+    "unknowns": 119045
+   },
+   {
+    "stack_mm": 12.0,
+    "slot_Jpk_A_mm2": 90,
+    "I_pk_A": 199.122,
+    "mesh": "coarse",
+    "d_axis_linkage_ratio": 0.84193,
+    "torque_ratio": 0.852263,
+    "total_linkage_ratio": 1.04766,
+    "torque_3d_Nm": 6.25079,
+    "torque_2d_Nm": 7.33435,
+    "torque_3d_from_linkage_Nm": 6.12347,
+    "lost_length_mm": 1.77285,
+    "unknowns": 119045
+   },
+   {
+    "stack_mm": 14.0,
+    "slot_Jpk_A_mm2": 0,
+    "I_pk_A": 0.0,
+    "mesh": "coarse",
+    "d_axis_linkage_ratio": 0.990498,
+    "torque_ratio": null,
+    "total_linkage_ratio": 0.990498,
+    "torque_3d_Nm": null,
+    "torque_2d_Nm": null,
+    "torque_3d_from_linkage_Nm": null,
+    "lost_length_mm": 0.133025,
+    "unknowns": 119045
+   },
+   {
+    "stack_mm": 14.0,
+    "slot_Jpk_A_mm2": 45,
+    "I_pk_A": 99.5609,
+    "mesh": "coarse",
+    "d_axis_linkage_ratio": 0.88077,
+    "torque_ratio": 0.883666,
+    "total_linkage_ratio": 1.04322,
+    "torque_3d_Nm": 5.83736,
+    "torque_2d_Nm": 6.60584,
+    "torque_3d_from_linkage_Nm": 5.84927,
+    "lost_length_mm": 1.62867,
+    "unknowns": 119045
+   },
+   {
+    "stack_mm": 14.0,
+    "slot_Jpk_A_mm2": 90,
+    "I_pk_A": 199.122,
+    "mesh": "coarse",
+    "d_axis_linkage_ratio": 0.862589,
+    "torque_ratio": 0.870961,
+    "total_linkage_ratio": 1.0412,
+    "torque_3d_Nm": 7.45259,
+    "torque_2d_Nm": 8.55674,
+    "torque_3d_from_linkage_Nm": 7.31934,
+    "lost_length_mm": 1.80654,
+    "unknowns": 119045
+   },
+   {
+    "stack_mm": 18.0,
+    "slot_Jpk_A_mm2": 0,
+    "I_pk_A": 0.0,
+    "mesh": "coarse",
+    "d_axis_linkage_ratio": 0.99262,
+    "torque_ratio": null,
+    "total_linkage_ratio": 0.99262,
+    "torque_3d_Nm": null,
+    "torque_2d_Nm": null,
+    "torque_3d_from_linkage_Nm": null,
+    "lost_length_mm": 0.132844,
+    "unknowns": 127255
+   },
+   {
+    "stack_mm": 18.0,
+    "slot_Jpk_A_mm2": 45,
+    "I_pk_A": 99.5609,
+    "mesh": "coarse",
+    "d_axis_linkage_ratio": 0.906111,
+    "torque_ratio": 0.907972,
+    "total_linkage_ratio": 1.03426,
+    "torque_3d_Nm": 7.71162,
+    "torque_2d_Nm": 8.49323,
+    "torque_3d_from_linkage_Nm": 7.73687,
+    "lost_length_mm": 1.6565,
+    "unknowns": 127255
+   },
+   {
+    "stack_mm": 18.0,
+    "slot_Jpk_A_mm2": 90,
+    "I_pk_A": 199.122,
+    "mesh": "coarse",
+    "d_axis_linkage_ratio": 0.890579,
+    "torque_ratio": 0.897268,
+    "total_linkage_ratio": 1.03244,
+    "torque_3d_Nm": 9.87131,
+    "torque_2d_Nm": 11.0015,
+    "torque_3d_from_linkage_Nm": 9.71595,
+    "lost_length_mm": 1.84918,
+    "unknowns": 127255
+   }
+  ],
+  "end_effect_refinement": [
+   {
+    "stack_mm": 12.0,
+    "slot_Jpk_A_mm2": 0,
+    "I_pk_A": 0.0,
+    "mesh": "coarse",
+    "d_axis_linkage_ratio": 0.988895,
+    "torque_ratio": null,
+    "total_linkage_ratio": 0.988895,
+    "torque_3d_Nm": null,
+    "torque_2d_Nm": null,
+    "lost_length_mm": 0.133264,
+    "unknowns": 108199
+   },
+   {
+    "stack_mm": 12.0,
+    "slot_Jpk_A_mm2": 45,
+    "I_pk_A": 99.5609,
+    "mesh": "coarse",
+    "d_axis_linkage_ratio": 0.831659,
+    "torque_ratio": 0.868682,
+    "total_linkage_ratio": 1.05396,
+    "torque_3d_Nm": 4.9361,
+    "torque_2d_Nm": 5.68228,
+    "lost_length_mm": 1.57582,
+    "unknowns": 108199
+   },
+   {
+    "stack_mm": 12.0,
+    "slot_Jpk_A_mm2": 90,
+    "I_pk_A": 199.122,
+    "mesh": "coarse",
+    "d_axis_linkage_ratio": 0.825512,
+    "torque_ratio": 0.852275,
+    "total_linkage_ratio": 1.05121,
+    "torque_3d_Nm": 6.23309,
+    "torque_2d_Nm": 7.31347,
+    "lost_length_mm": 1.7727,
+    "unknowns": 108199
+   },
+   {
+    "stack_mm": 12.0,
+    "slot_Jpk_A_mm2": 0,
+    "I_pk_A": 0.0,
+    "mesh": "fine",
+    "d_axis_linkage_ratio": 0.988885,
+    "torque_ratio": null,
+    "total_linkage_ratio": 0.988885,
+    "torque_3d_Nm": null,
+    "torque_2d_Nm": null,
+    "lost_length_mm": 0.133377,
+    "unknowns": 185395
+   },
+   {
+    "stack_mm": 12.0,
+    "slot_Jpk_A_mm2": 45,
+    "I_pk_A": 99.5609,
+    "mesh": "fine",
+    "d_axis_linkage_ratio": 0.83239,
+    "torque_ratio": 0.869196,
+    "total_linkage_ratio": 1.05412,
+    "torque_3d_Nm": 4.93871,
+    "torque_2d_Nm": 5.68193,
+    "lost_length_mm": 1.56964,
+    "unknowns": 185395
+   },
+   {
+    "stack_mm": 12.0,
+    "slot_Jpk_A_mm2": 90,
+    "I_pk_A": 199.122,
+    "mesh": "fine",
+    "d_axis_linkage_ratio": 0.826223,
+    "torque_ratio": 0.852231,
+    "total_linkage_ratio": 1.05116,
+    "torque_3d_Nm": 6.23402,
+    "torque_2d_Nm": 7.31494,
+    "lost_length_mm": 1.77323,
+    "unknowns": 185395
+   }
+  ],
+  "seconds_per_3d_solve": {
+   "wall_median": 123.699,
+   "wall_max": 149.735,
+   "cpu_median": 38.4945,
+   "solves": 21,
+   "note": "4 cases side by side, one thread each, on a busy shared host"
+  },
+  "interpolation_test": {
+   "stack_mm": 12,
+   "overhang_mm": 0,
+   "solved_over_interpolated": {
+    "d_axis": 0.998687,
+    "q_axis": 1.00058,
+    "torque": 0.995324
+   }
+  },
+  "sensitivity": [
+   {
+    "variant": "base",
+    "k3D_no_load": 0.988895,
+    "k3D_peak_d_axis": 0.825512,
+    "k3D_peak_torque": 0.852275,
+    "dofs": 108199,
+    "layers": 14
+   },
+   {
+    "variant": "finer cross-section (h 2)",
+    "k3D_no_load": 0.988912,
+    "k3D_peak_d_axis": 0.826158,
+    "k3D_peak_torque": 0.852218,
+    "dofs": 153613,
+    "layers": 14
+   },
+   {
+    "variant": "finer along the stack (q 0.6)",
+    "k3D_no_load": 0.988875,
+    "k3D_peak_d_axis": 0.825549,
+    "k3D_peak_torque": 0.852289,
+    "dofs": 138047,
+    "layers": 18
+   },
+   {
+    "variant": "end air 20 mm, not 12",
+    "k3D_no_load": 0.988897,
+    "k3D_peak_d_axis": 0.820544,
+    "k3D_peak_torque": 0.852225,
+    "dofs": 130585,
+    "layers": 17
+   },
+   {
+    "variant": "steel tolerance 5e-4, linear 1e-4",
+    "k3D_no_load": 0.98889,
+    "k3D_peak_d_axis": 0.825361,
+    "k3D_peak_torque": 0.852276,
+    "dofs": 108199,
+    "layers": 14
+   },
+   {
+    "variant": "magnets at 80 C",
+    "k3D_no_load": 0.987341,
+    "k3D_peak_d_axis": 0.821605,
+    "k3D_peak_torque": 0.852164,
+    "dofs": 108199,
+    "layers": 14
+   }
+  ],
+  "steel_extension_check": [
+   {
+    "Js_T": 1.962,
+    "torque_45": 8.51973,
+    "torque_90": 11.0298
+   },
+   {
+    "Js_T": 1.92,
+    "torque_45": 8.47236,
+    "torque_90": 10.9128
+   },
+   {
+    "Js_T": 2.0,
+    "torque_45": 8.56132,
+    "torque_90": 11.1356
+   }
+  ],
+  "sensitivity_stack_mm": 12.0
+ },
+ "corrected_for_ends": {
+  "stack_mm": 18,
+  "k3D_no_load": 0.992619,
+  "k3D_peak_torque": 0.898424,
+  "k3D_torque_at_10A_mm2": 0.984719,
+  "ke_peak_V_per_rad_s": 0.0809018,
+  "kT_Nm_per_Apk_at_10A_mm2": 0.119021,
+  "torque_Nm_at_90A_mm2_20C": 9.89291,
+  "torque_Nm_at_90A_mm2_80C": 9.19187,
+  "kM_20C_Nm_per_sqrtW": 0.382909
+ }
+}

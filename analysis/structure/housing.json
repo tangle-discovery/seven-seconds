@@ -1,0 +1,115 @@
+{
+ "_about": "The 7075 gear housing under the hard cases, on the drawing's own solid (cad/parts.py gear_housing), in two codes with two meshers.\n\nlanding   one foot, 0.10 m, on the edge of the sole: gear torque and knee force of knee.motion.impact, sideways moment of knee.bearing.knee_loads\ntorque    210 Nm at the output (1.5 times the peak), nothing else\nLoads: torque as even pressure on one flank of each of the six lug slots, over the length where the lugs of ring 2 and the tabs of ring 1's cup stand. Leg force as a cosine push on the bearing seat. Tilt half on the seat's shoulder, half on the face the\nkeeper is screwed to, both as a cosine. Held: the ring-shaped face the thigh bracket is bolted to, which is stiffer than a real bracket. Stress within 0.6 mm of that face's edge is left out.\npython analysis/structure/housing.py        writes housing.json",
+ "loads": {
+  "landing": {
+   "T": 152.37022779853905,
+   "Fr": 1378.349386540655,
+   "M": 95.65744742592145
+  },
+  "torque": {
+   "T": 201.87690862109466,
+   "Fr": 0.0,
+   "M": 0.0
+  }
+ },
+ "yield_assumed_MPa": 460.0,
+ "rows": [
+  {
+   "case": "landing",
+   "slots_and_flange": {
+    "vm_MPa": 343.8368775627978,
+    "at_r_deg_z": [
+     36.4,
+     -116.1,
+     35.0
+    ],
+    "vm_999_MPa": 270.0297126993949
+   },
+   "tube_and_seat": {
+    "vm_MPa": 113.85458573500085,
+    "at_r_deg_z": [
+     33.9,
+     0.0,
+     48.6
+    ],
+    "vm_999_MPa": 99.76817128677747
+   },
+   "seat_shift_um": 3.3456083288088228,
+   "seat_tilt_mrad": 0.420058180018306,
+   "twist_Nm_per_rad": 1767384.2821591892,
+   "code": "NGSolve",
+   "slot_pressure_MPa": 126.8816563415702,
+   "dof": 287100,
+   "h": 3.0,
+   "order": 2,
+   "s": 142
+  },
+  {
+   "case": "landing",
+   "slots_and_flange": {
+    "vm_MPa": 241.24639182774175,
+    "at_r_deg_z": [
+     37.1,
+     -56.1,
+     35.0
+    ],
+    "vm_999_MPa": 138.23552720553675
+   },
+   "tube_and_seat": {
+    "vm_MPa": 141.34676449268164,
+    "at_r_deg_z": [
+     33.9,
+     -13.7,
+     47.5
+    ],
+    "vm_999_MPa": 106.41756846654785
+   },
+   "seat_shift_um": 3.418468333217643,
+   "seat_tilt_mrad": 0.4550421869940524,
+   "twist_Nm_per_rad": 1807360.5311521278,
+   "code": "CalculiX",
+   "slot_pressure_MPa": 126.1663863169642,
+   "nodes": 50753,
+   "h": 2.6,
+   "fine": 0.9,
+   "carried_N": [
+    1377.9,
+    16.1,
+    -199.0
+   ],
+   "s": 390,
+   "log": null
+  },
+  {
+   "case": "torque",
+   "slots_and_flange": {
+    "vm_MPa": 456.30891504616125,
+    "at_r_deg_z": [
+     36.4,
+     -116.1,
+     35.0
+    ],
+    "vm_999_MPa": 357.1707101755547
+   },
+   "tube_and_seat": {
+    "vm_MPa": 12.89882063444852,
+    "at_r_deg_z": [
+     34.1,
+     -116.0,
+     40.0
+    ],
+    "vm_999_MPa": 8.733898873113965
+   },
+   "seat_shift_um": -0.00017845854658834662,
+   "seat_tilt_mrad": 2.6293167909275707e-05,
+   "twist_Nm_per_rad": 1762758.4363708415,
+   "code": "NGSolve",
+   "slot_pressure_MPa": 168.1068336842501,
+   "dof": 287100,
+   "h": 3.0,
+   "order": 2,
+   "s": 122
+  }
+ ],
+ "kind": "computed"
+}

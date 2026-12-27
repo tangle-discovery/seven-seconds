@@ -1,0 +1,110 @@
+{
+ "which": "reference",
+ "rows": [
+  {
+   "quantity": "torque at 221 ampere-turns, magnets 20 C",
+   "unit": "N\u00b7m",
+   "hand": 2.7453299393490798,
+   "ours": 2.86669046428768,
+   "second": 2.67431,
+   "gap_pct": 7.2,
+   "hand_gap_pct": 2.7,
+   "note": "slot 10 A/mm2 peak; hand value is the unsaturated line"
+  },
+  {
+   "quantity": "torque at 664 ampere-turns, magnets 20 C",
+   "unit": "N\u00b7m",
+   "hand": null,
+   "ours": 6.988028431717504,
+   "second": 6.84371,
+   "gap_pct": 2.1,
+   "hand_gap_pct": null,
+   "note": "slot 30 A/mm2 peak"
+  },
+  {
+   "quantity": "torque at 1327 ampere-turns, magnets 20 C",
+   "unit": "N\u00b7m",
+   "hand": null,
+   "ours": 9.909649849728549,
+   "second": 9.57907,
+   "gap_pct": 3.5,
+   "hand_gap_pct": null,
+   "note": "slot 60 A/mm2 peak"
+  },
+  {
+   "quantity": "torque at 1991 ampere-turns, magnets 20 C",
+   "unit": "N\u00b7m",
+   "hand": null,
+   "ours": 11.402325078702976,
+   "second": 10.9859,
+   "gap_pct": 3.8,
+   "hand_gap_pct": null,
+   "note": "slot 90 A/mm2 peak"
+  },
+  {
+   "quantity": "torque at 221 ampere-turns, magnets 80 C",
+   "unit": "N\u00b7m",
+   "hand": 2.564138163352041,
+   "ours": 2.714127116636252,
+   "second": 2.52808,
+   "gap_pct": 7.4,
+   "hand_gap_pct": 1.4,
+   "note": "slot 10 A/mm2 peak; hand value is the unsaturated line"
+  },
+  {
+   "quantity": "torque at 664 ampere-turns, magnets 80 C",
+   "unit": "N\u00b7m",
+   "hand": null,
+   "ours": 6.574965728537239,
+   "second": 6.41968,
+   "gap_pct": 2.4,
+   "hand_gap_pct": null,
+   "note": "slot 30 A/mm2 peak"
+  },
+  {
+   "quantity": "torque at 1327 ampere-turns, magnets 80 C",
+   "unit": "N\u00b7m",
+   "hand": null,
+   "ours": 9.265097233830518,
+   "second": 8.92987,
+   "gap_pct": 3.8,
+   "hand_gap_pct": null,
+   "note": "slot 60 A/mm2 peak"
+  },
+  {
+   "quantity": "torque at 1991 ampere-turns, magnets 80 C",
+   "unit": "N\u00b7m",
+   "hand": null,
+   "ours": 10.638346570625027,
+   "second": 10.2306,
+   "gap_pct": 4.0,
+   "hand_gap_pct": null,
+   "note": "slot 90 A/mm2 peak"
+  },
+  {
+   "quantity": "motor constant kM at 20 C",
+   "unit": "N\u00b7m/sqrt(W)",
+   "hand": 0.4030364335910826,
+   "ours": 0.3832887667538028,
+   "second": 0.388874,
+   "gap_pct": -1.4,
+   "hand_gap_pct": 3.6,
+   "note": "ours carries our end-effect length and our end-turn shape; the second code is 2-D with its own end turn"
+  }
+ ],
+ "hand": {
+  "carter": 1.058267138125633,
+  "Br_T": 1.4,
+  "Bgap_T": 1.1177278634864105,
+  "B1_T": 1.1508640639099668,
+  "kw": 0.9330127018922193,
+  "copper_area_mm2": 531.1616943212038,
+  "turn_mm": 50.70101172702557,
+  "kM_NmPerSqrtW": 0.4030364335910826,
+  "copper_g": 120.64835011141305,
+  "r_gap_mm": 26.75,
+  "B_tooth_T": 1.735560730339253,
+  "B_yoke_T": 1.3187071714649545
+ },
+ "second_kM_20C": 0.388874
+}

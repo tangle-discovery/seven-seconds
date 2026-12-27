@@ -1,0 +1,22 @@
+// Unpacks what dense/pack.py packed. First the coarsest level of every mesh and all places: the whole machine stands there at once. Then the finer levels, mesh by mesh, the large ones first.
+import { split } from './crease.js'; import { MeshoptDecoder as Z } from 'meshoptimizer/decoder';
+export const bytes = async id => { const el = document.getElementById('b-' + id); let raw;
+  if (Uint8Array.fromBase64) raw = Uint8Array.fromBase64(el.textContent.trim()); else { const t = atob(el.textContent.trim()), n = t.length; raw = new Uint8Array(n); for (let i = 0; i < n; i++) raw[i] = t.charCodeAt(i); } el.remove();
+  return new Uint8Array(await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()); };
+export const words = async id => JSON.parse(new TextDecoder().decode(await bytes(id)));
+const breathe = () => new Promise(r => setTimeout(r)), u8 = a => new Uint8Array(a.buffer, a.byteOffset, a.byteLength);
+export async function unpack(bin, J) {
+  await Z.ready; const [s0, s1, s2] = J.sizes[0], meshes = []; let v = 0, i = 0, a = s0, b = s0 + s1, c = 0, d = J.sizes[1][0], t0 = performance.now();
+  for (const h of J.meshes) { const [n, nc, g, gc, kc, x, y, z, step, n0, n1, n2, vc, vb, i0, i1, i2, ax, cx, cy, cz, mx, my, mz, rad, hx, hy, hz, soft] = h, ni = [n0, n1, n2], ib = [i0, i1, i2], m = { i: meshes.length, n, nc, g, gc, kc, vb, ni, ib, soft, lo: [x, y, z], step, ax, c: [cx, cy, cz], mid: [mx, my, mz], rad, half: [hx, hy, hz], err: Math.min(.062, Math.max(.011, rad * .0019)), far: ax && rad > 10 ? 8 : 22, have: kc, lod: [], v, at: [c, 0, 0] }; c += vb; for (let k = 0; k < kc; k++) { m.at[k + 1] = d; d += ib[k]; }
+    // where its triangles will lie in the one buffer: coarsest, then the finer ones
+    let q = i; m.lod[kc] = [q, ni[kc]]; q += ni[kc]; for (let k = 0; k < kc; k++) if (ni[k]) { m.lod[k] = [q, ni[k]]; q += ni[k]; } for (let k = 1; k < 3; k++) m.lod[k] ??= m.lod[k - 1]; m.vcAt = a; a += vc; m.icAt = b; b += ib[kc]; m.vc = vc; v += gc + g; i = q; meshes.push(m); }
+  const D = { nv: v, ni: i, meshes, first: [] }; // coarse level
+  for (const m of meshes) { const Q = new Uint16Array(m.nc * 4), I = new Uint32Array(m.ni[m.kc]), P = new Uint16Array(m.gc * 6); Z.decodeVertexBuffer(u8(Q), m.nc, 8, bin.subarray(m.vcAt, m.vcAt + m.vc)); Z.decodeIndexBuffer(u8(I), I.length, 4, bin.subarray(m.icAt, m.icAt + m.ib[m.kc])); if (m.kc) m.Q = Q; split(Q, m.nc, I, [], P, 0, Math.max(m.soft, 55), m.step); for (let k = 0; k < I.length; k++) I[k] += m.v; D.first.push([m.v, P, m.lod[m.kc][0], I]); if (performance.now() - t0 > 30) { await breathe(); t0 = performance.now(); } }
+  const N = s0 / 48, F = new Float32Array(bin.slice(0, s0).buffer), M = D.M = new Float32Array(N * 12); D.N = N; for (let k = 0; k < N; k++) for (let c = 0; c < 12; c++) M[k * 12 + c] = F[c * N + k];
+  let at0 = 0; D.rows = J.rows.map((r, i) => { const [sub, name, kind, material, job, turns, cut, explode, layer, mass, mesh, count, note, twist] = r, o = { i, sub, name, kind, material, job, turns, cut, explode, layer, mass, mesh: meshes[mesh], m: mesh, count, note, twist, first: at0 }; at0 += count; meshes[mesh].count = (meshes[mesh].count ?? 0) + count; return o; });
+  return D; }
+// the finer levels, in slices of a few milliseconds
+export async function refine(D, bin, put, slice, done) { const todo = D.meshes.filter(m => m.kc).sort((a, b) => b.rad * Math.sqrt(b.count) - a.rad * Math.sqrt(a.count)); let t0 = performance.now(), k = 0;
+  for (const m of todo) { const Q = new Uint16Array(m.n * 4); Q.set(m.Q); m.Q = null; if (m.n > m.nc) { const q = new Uint16Array((m.n - m.nc) * 4); Z.decodeVertexBuffer(u8(q), m.n - m.nc, 8, bin.subarray(m.at[0], m.at[0] + m.vb)); Q.set(q, m.nc * 4); } const L = []; for (let k = 0; k < m.kc; k++) if (m.ni[k]) { const I = new Uint32Array(m.ni[k]); Z.decodeIndexBuffer(u8(I), I.length, 4, bin.subarray(m.at[k + 1], m.at[k + 1] + m.ib[k])); L.push(I); }
+    const P = new Uint16Array(m.g * 6), base = m.v + m.gc; split(Q, m.n, L[0], L.slice(1), P, 0, m.soft, m.step); let at = m.lod[0][0]; for (const I of L) { for (let k = 0; k < I.length; k++) I[k] += base; } put(base, P, null, null); for (const I of L) { put(0, null, at, I); at += I.length; } m.have = 0; k++;
+    if (performance.now() - t0 > slice()) { done?.(k / todo.length); await new Promise(r => requestAnimationFrame(r)); t0 = performance.now(); } } done?.(1); }

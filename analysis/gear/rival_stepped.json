@@ -1,0 +1,75 @@
+{
+ "_about": "The strongest rival to our nested two-stage train, drawn far enough to weigh it: a stepped planetary near 15:1. Sun drives the large planets, the small planets on the same shafts roll in a still ring, the carrier is the output.\nSame walls and plates as our own drawing (cad/layout.py), same crossed roller hub, same sun tail. Drawn: every part that turns, the ring with a fixing sleeve like ours, needles, washers. Not drawn: housing, screws, cooling.\npython analysis/gear/rival_stepped.py    writes rival_stepped.json and rival_stepped.step (scratch)",
+ "gear": {
+  "kind": "stepped",
+  "ratio": 15.010989010989011,
+  "T_peak_Nm": 140.0,
+  "material": "18CrNiMo7-6",
+  "sun_bore_mm": 6.5,
+  "planets": 3,
+  "centre_mm": 21.7,
+  "od_mm": 76.0,
+  "m1_mm": 0.6,
+  "z_sun": 21,
+  "z_p1": 51,
+  "b1_mm": 4.0,
+  "m2_mm": 0.7,
+  "z_p2": 13,
+  "z_ring": 75,
+  "b2_mm": 9.0,
+  "Fs_N": 492.9443947888735,
+  "Fr_N": 1657.5932396197286,
+  "mass_total_g": 186.91823926854224,
+  "front_length_mm": 23.5,
+  "nested_od_mm": 0.0,
+  "nested_length_mm": 0.0,
+  "efficiency": 0.9601235887230551,
+  "loss_coeff": 0.039318138881324224,
+  "drag_out_Nm": 0.310021978021978,
+  "inertia_kgm2_at_motor": 1.2529900486279104e-06,
+  "sf_min": 1.235639554144572,
+  "sf_min_name": "contact_ring",
+  "backlash_arcmin": 5.722967078885337,
+  "stiffness_Nm_per_rad": 104089.17535752423,
+  "sun_bore_max_mm": 9.1
+ },
+ "model_g": {
+  "sun": 3.5824888716826466,
+  "planets": 56.59162996464076,
+  "ring": 43.51063568837182,
+  "pins_needles": 14.316426217967903,
+  "carrier": 48.29288703964251,
+  "retainers_grease": 5.0,
+  "output_hub": 12.507673678414143,
+  "input_tail": 3.1164978078224586
+ },
+ "drawn_g": {
+  "sun": 3.2063738467545413,
+  "input_tail": 3.1164978078224586,
+  "planets": 62.75843869114016,
+  "ring": 37.479898567471785,
+  "pins_needles": 8.70057802226386,
+  "carrier": 46.434990999388894,
+  "output_hub": 12.507673678414143,
+  "retainers_grease": 5.0
+ },
+ "total": {
+  "model": 186.91823926854224,
+  "drawn": 179.20445161325583
+ },
+ "length_drawn_mm": 21.5,
+ "length_model_mm": 23.5,
+ "journal": {
+  "d_mm": 7.0,
+  "needle_mm": 1.0,
+  "row_mm": 3.0
+ },
+ "clashes_mm3": [
+  [
+   "ring",
+   "carrier",
+   72.5
+  ]
+ ],
+ "kind": "computed"
+}

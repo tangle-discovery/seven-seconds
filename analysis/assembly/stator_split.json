@@ -1,0 +1,210 @@
+{
+ "_about": "How the stator is made and what copper fill that supports. Script: analysis/assembly/stator_split.py, from design/knee.json version 7.",
+ "choice": "loose_teeth",
+ "in_words": "24 single teeth, each cut at the slot middle, wound outside, closed to a ring on a mandrel, and the hot motor housing shrinks over them.",
+ "wire": {
+  "name": "24 AWG round copper, NEMA MW 35-C, 200 C, heavy build (Remington 24H200P)",
+  "bare_mm": 0.511,
+  "over_enamel_mm": 0.559,
+  "note": "0.511 mm is the AWG table value; 0.559 mm is the 0.0220 inch on the seller's page",
+  "source": [
+   "https://en.wikipedia.org/wiki/American_wire_gauge",
+   "https://www.remingtonindustries.com/magnet-wire/magnet-wire-200c-24-awg-polyamideimide-8-spool-sizes/",
+   "https://www.elektrisola.com/en/Products/Enamelled-Wire/Technical-Data"
+  ],
+  "thinner": {
+   "over_enamel_mm": 0.545,
+   "why": "single build of the same wire, from the grade 1 row of the 0.500 mm wire, 0.524 to 0.544 mm, plus 0.011 mm; not on file as a stock item at 200 C"
+  },
+  "strands": 3,
+  "turns": 14,
+  "fill": 0.445
+ },
+ "slot_mm2": 38.71,
+ "of_it_inside_the_liner": 0.828,
+ "published": {
+  "one_piece": [
+   {
+    "says": "space factor 75 % for a concentrated winding in a cylindrical core, D2N/S, D the coil diameter",
+    "here": [
+     0.407,
+     0.492
+    ],
+    "source": "https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2546&context=icec",
+    "page": "pages 5 and 7"
+   },
+   {
+    "says": "needle winding 30 to 45 % of the slot, enamel counted",
+    "here": [
+     0.251,
+     0.376
+    ],
+    "source": "https://statorx.com/blog/motor-winding-types/",
+    "page": "table"
+   },
+   {
+    "says": "needle winding about 30 to 35 % copper",
+    "here": [
+     0.3,
+     0.35
+    ],
+    "source": "https://patents.google.com/patent/EP2179488B1/de",
+    "page": "description"
+   }
+  ],
+  "star_and_yoke": [
+   {
+    "says": "51 % pure copper with round wire laid in the open slots of the inner part, 40 % pulled through a closed slot",
+    "here": [
+     0.51,
+     0.51
+    ],
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12316176",
+    "page": "figures 1A and 1B",
+    "but": "a pump motor with 2.9 mm wire"
+   }
+  ],
+  "loose_teeth": [
+   {
+    "says": "space factor 95 % in a core that opens for winding, against 75 % in a cylindrical core; same definition",
+    "here": [
+     0.516,
+     0.623
+    ],
+    "source": "https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2546&context=icec",
+    "page": "page 7",
+    "but": "one thick wire; ours is three thin ones in hand"
+   },
+   {
+    "says": "up to 60 % on a segmented stator, conductor without insulation over the winding space",
+    "here": [
+     0.497,
+     0.6
+    ],
+    "source": "https://nottingham-repository.worktribe.com/OutputFile/5013505",
+    "page": "section II A"
+   },
+   {
+    "says": "50 to 70 % on segmented teeth, enamel counted",
+    "here": [
+     0.418,
+     0.585
+    ],
+    "source": "https://statorx.com/blog/motor-winding-types/",
+    "page": "table"
+   },
+   {
+    "says": "75 % in a joint-lapped core, definition not in the abstract",
+    "here": null,
+    "source": "https://ieeexplore.ieee.org/document/1257527/",
+    "page": "abstract"
+   }
+  ]
+ },
+ "our_own_count": {
+  "wires_wanted_beside_a_tooth": 42,
+  "fits_open_rows_square": 42,
+  "fits_open_rows_nested": 48,
+  "fits_with_a_nozzle_between_the_coils": 31,
+  "nozzle_gap_mm": 1.68,
+  "gap_between_coils_as_drawn_mm": 0.24,
+  "kind": "computed: circles in rows along the tooth, no lead-in, no crossing wires, so a count and not a promise",
+  "fill_if_square_rows_are_full": 0.445,
+  "fill_with_a_nozzle": 0.328,
+  "fits_open_rows_square_single_build": 43,
+  "fits_open_rows_nested_single_build": 50
+ },
+ "space_factor_we_need": 0.819,
+ "fill_backed": {
+  "one_piece": 0.35,
+  "one_piece_at_best": 0.4,
+  "star_and_yoke": 0.51,
+  "loose_teeth": 0.497,
+  "loose_teeth_plain_rows_our_count": 0.445,
+  "on_paper": 0.445,
+  "kind": "published, turned into bare copper over whole slot; where a source does not say which area it used we take the reading that gives least"
+ },
+ "extra_cost_usd": {
+  "against": "one-piece core at fill 0.39",
+  "star_and_yoke": {
+   "1": 383.53,
+   "100": 144.91,
+   "10000": 13.31
+  },
+  "loose_teeth": {
+   "1": 141.5,
+   "100": 75.88,
+   "10000": 3.24
+  },
+  "ways": {
+   "one_piece": {
+    "1": "by hand, whole core",
+    "100": "needle, whole core",
+    "10000": "needle, whole core"
+   },
+   "loose_teeth": {
+    "1": "loose teeth, by hand",
+    "100": "loose teeth, by hand",
+    "10000": "loose teeth, by machine"
+   }
+  },
+  "kind": "computed with assumed hours and factors in knee/cost.py; the star's second set of sheets is assumed at half the first, 0.3 to 0.8"
+ },
+ "steps": {
+  "one_piece": "S1 liners into the slots, S2 wind through the mouth, S3 join; resin in the bare stack",
+  "star_and_yoke": "wind 24 coils on a former, press them to shape, push them on the star from outside, press the star into the yoke, then join; resin last. One press more, one former more",
+  "loose_teeth": "S1 liner and caps on each tooth, S2 wind outside, SR close on the mandrel with a band, S3 join; resin with the band on, S6 measure the ring, H1 a housing bored to it"
+ },
+ "roundness": {
+  "one_piece": "about 0.1 mm is normal for bores of 40 to 100 mm: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11601021",
+  "loose_teeth": "0.05 mm when closed on a mandrel and the hot housing goes over it, a maker's claim: https://www.magnetschina.com/ro/Frameless-Torque-Motor-The-Precision-Processes-of-Winding-Inserting-And-Round-Assembly-id48284785.html; a hinged core reached 'the same grade as a nonseparate core by shrink-fit in a frame': https://ieeexplore.ieee.org/document/1257527/; loose teeth are worse than that, 'circularity of the core inside diameter is not accurate': https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2546&context=icec page 6",
+  "star_and_yoke": "bore stays in one piece; no figure on file",
+  "gate_mm": 0.05,
+  "checked_at": "build step H2"
+ },
+ "joint": {
+  "loose_teeth": {
+   "where": "24 butt joints across the yoke, half way between teeth, flat radial faces, full 1.43 mm high",
+   "joint_mm": 0.02,
+   "joint_mm_range": [
+    0.005,
+    0.05
+   ],
+   "like_air_gap_mm": 0.028,
+   "flux_lost_pct": 1.0,
+   "flux_lost_pct_at_worst": 2.6
+  },
+  "star_and_yoke": {
+   "where": "24 joints between tooth root and yoke, each crossed by the whole flux of its tooth; root let 0.5 mm into the yoke",
+   "joint_mm": 0.02,
+   "joint_mm_range": [
+    0.01,
+    0.05
+   ],
+   "like_air_gap_mm": 0.046,
+   "flux_lost_pct": 1.7,
+   "also": "bridges of 0.30 mm at the tips short the magnets: about 29 % of the flux in a sheet that has them, so only one sheet in fifteen may, about 2 % in all"
+  },
+  "kind": "computed by hand, joint width assumed; the motor program should put the air in its mesh"
+ },
+ "drawing": {
+  "part": "one tooth, 24 times",
+  "cut": "two flat radial faces at 7.5 deg each side of the tooth, from the slot floor to the outside",
+  "nothing_else_changes": "outside, bore, mouth, tooth and yoke stay",
+  "face_tolerance_mm": "0 to -0.01 a tooth",
+  "why_so_tight": "0.01 mm on every tooth moves the ring by 0.076 mm in diameter, on a gap of 0.4 mm",
+  "corner": "0.1 mm radius at the slot floor, no notch in the outside"
+ },
+ "turned_down": {
+  "strip_on_thin_bridges": "All teeth in one strip, wound flat, rolled up. Fewer parts, but a 0.3 mm bridge that bends 15 deg needs a 0.6 mm hole beside it (outer fibre 7 %), which leaves 0.53 of 1.43 mm of yoke where the flux is highest.",
+  "star_and_yoke": "Best bore, but the joint carries the whole flux of each tooth, tip bridges short the magnets, and it needs two sets of sheets.",
+  "one_piece": "The needle needs 1.7 mm between coils: our count is 31 wires beside a tooth where 42 are wanted."
+ },
+ "not_shown": [
+  "No tooth of ours was wound. Wind one before ordering: 14 turns of 3 wires, saw it, count.",
+  "The published figures come from thicker single wires; ours is 3 thin ones in hand.",
+  "Plain rows hold 42 wires where 42 are wanted, so the fill on paper has nothing to spare unless the rows nest.",
+  "The width of the joints is assumed, not measured.",
+  "With the loosest pair the tolerances allow, the housing lets go of the ring at 80 C (build.json, press_fits) and only resin and Loctite hold the teeth. So each ring is measured and gets a housing bored 0.05 to 0.08 mm smaller."
+ ]
+}

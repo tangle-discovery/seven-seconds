@@ -1,0 +1,109 @@
+{
+ "assumed": {
+  "gear_efficiency": 0.945,
+  "T_start_C": 70.0,
+  "B1_peak_T": 1.1,
+  "winding_factor": 0.93,
+  "rho_cu": 2.3e-08,
+  "cv_cu": 3450000.0,
+  "end_turn_mm": 9.0,
+  "grams_that_do_not_grow": 500.0,
+  "walking_rise_K": 45.0
+ },
+ "copper_mm2": 414,
+ "grams_per_mm_of_stack": 14.2,
+ "rows": [
+  {
+   "hold_s": 0.5,
+   "stack_mm": 4.4,
+   "J_rms_A_mm2": 144.9,
+   "loading_kA_m": 316.8,
+   "motor_g": 96,
+   "actuator_g": 596,
+   "Nm_per_kg": 235,
+   "slope_dlnm_dlnt": 0.052,
+   "grams_saved_by_10_percent_better": {
+    "magnet": 8.6,
+    "copper_fill": 7.3,
+    "cooling": 1.9
+   }
+  },
+  {
+   "hold_s": 1,
+   "stack_mm": 6.2,
+   "J_rms_A_mm2": 102.5,
+   "loading_kA_m": 224.0,
+   "motor_g": 122,
+   "actuator_g": 622,
+   "Nm_per_kg": 225,
+   "slope_dlnm_dlnt": 0.071,
+   "grams_saved_by_10_percent_better": {
+    "magnet": 12.2,
+    "copper_fill": 10.3,
+    "cooling": 2.7
+   }
+  },
+  {
+   "hold_s": 2,
+   "stack_mm": 8.8,
+   "J_rms_A_mm2": 72.5,
+   "loading_kA_m": 158.4,
+   "motor_g": 158,
+   "actuator_g": 658,
+   "Nm_per_kg": 213,
+   "slope_dlnm_dlnt": 0.095,
+   "grams_saved_by_10_percent_better": {
+    "magnet": 17.2,
+    "copper_fill": 14.5,
+    "cooling": 3.8
+   }
+  },
+  {
+   "hold_s": 5,
+   "stack_mm": 13.9,
+   "J_rms_A_mm2": 45.8,
+   "loading_kA_m": 100.2,
+   "motor_g": 231,
+   "actuator_g": 731,
+   "Nm_per_kg": 192,
+   "slope_dlnm_dlnt": 0.135,
+   "grams_saved_by_10_percent_better": {
+    "magnet": 27.2,
+    "copper_fill": 23.0,
+    "cooling": 6.1
+   }
+  },
+  {
+   "hold_s": 10,
+   "stack_mm": 19.6,
+   "J_rms_A_mm2": 32.4,
+   "loading_kA_m": 70.8,
+   "motor_g": 313,
+   "actuator_g": 813,
+   "Nm_per_kg": 172,
+   "slope_dlnm_dlnt": 0.172,
+   "grams_saved_by_10_percent_better": {
+    "magnet": 38.5,
+    "copper_fill": 32.5,
+    "cooling": 8.6
+   }
+  },
+  {
+   "hold_s": 20,
+   "stack_mm": 27.8,
+   "J_rms_A_mm2": 22.9,
+   "loading_kA_m": 50.1,
+   "motor_g": 429,
+   "actuator_g": 929,
+   "Nm_per_kg": 151,
+   "slope_dlnm_dlnt": 0.213,
+   "grams_saved_by_10_percent_better": {
+    "magnet": 54.5,
+    "copper_fill": 46.0,
+    "cooling": 12.1
+   }
+  }
+ ],
+ "reading": "With no saturation the same engineering gains about 45 percent in torque per kilogram by quoting a 1 second peak in place of a 10 second one. Below about 2 s the loading passes what thin teeth and magnets carry, so the real curve must flatten there: that corner is the thing to find.",
+ "kind": "computed by hand formula from assumed inputs; a sketch, not a result"
+}

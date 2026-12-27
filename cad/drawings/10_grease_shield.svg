@@ -1,0 +1,107 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='420mm' height='297mm' viewBox='0 0 420 297' font-family='Inter, DejaVu Sans, Arial, sans-serif'><title>grease_shield</title><defs><pattern id='h' width='1.5' height='1.5' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'><rect width='1.5' height='1.5' fill='#f2f2ef'/><line x1='0' y1='0' x2='0' y2='1.5' stroke='#777' stroke-width='0.18'/></pattern></defs><rect width='420' height='297' fill='#fff'/><path d='M115.03 116.41L115.03 79.58' fill='none' stroke='#111' stroke-width='0.16'/>
+<path d='M116.08 116.41L116.08 79.58' fill='none' stroke='#111' stroke-width='0.16'/>
+<path d='M116.98 116.41L116.98 79.58' fill='none' stroke='#111' stroke-width='0.16'/>
+<path d='M117.94 116.41L117.94 79.58' fill='none' stroke='#111' stroke-width='0.16'/>
+<path d='M118.69 117.07L118.69 78.92' fill='none' stroke='#111' stroke-width='0.16'/>
+<path d='M118.84 116.41L118.84 79.58' fill='none' stroke='#111' stroke-width='0.16'/>
+<path d='M119.80 116.41L119.80 79.58' fill='none' stroke='#111' stroke-width='0.16'/>
+<path d='M120.70 116.41L120.70 79.58' fill='none' stroke='#111' stroke-width='0.16'/>
+<path d='M120.97 116.41L120.97 79.58' fill='none' stroke='#111' stroke-width='0.16'/>
+<path d='M115.56 116.44L116.08 116.44L116.08 116.77L116.08 117.10L116.53 117.10L116.98 117.10L116.98 116.77L116.98 116.44L117.46 116.44L117.94 116.44L117.94 116.77L117.94 117.10L118.39 117.10L118.84 117.10L118.84 116.77L118.84 116.44L119.32 116.44L119.80 116.44L119.80 116.77L119.80 117.10L120.25 117.10L120.70 117.10L120.70 116.77L120.70 116.44L120.84 116.44L120.97 116.44L120.97 129.29L120.97 161.09L119.83 161.09L118.69 161.09L118.69 133.41L118.69 120.04L118.01 119.92L116.86 119.72L115.70 119.54L115.03 119.44L115.03 117.83L115.03 116.44ZM115.03 79.55L115.03 79.55L115.03 79.55L115.03 76.55L116.86 76.25L116.86 76.25L116.86 76.25L118.69 75.95L118.69 75.95L118.69 34.90L120.97 34.90L120.97 34.90L120.97 79.55L120.97 79.55L120.97 79.55L120.70 79.55L120.70 78.89L120.70 78.89L119.80 78.89L119.80 78.89L119.80 78.89L119.80 79.55L118.84 79.55L118.84 79.55L118.84 78.89L118.84 78.89L117.94 78.89L117.94 78.89L117.94 78.89L117.94 79.55L117.94 79.55L116.98 79.55L116.98 78.89L116.98 78.89L116.08 78.89L116.08 78.89L116.08 78.89L116.08 79.55Z' fill='url(#h)' fill-rule='evenodd' stroke='#111' stroke-width='0.32' stroke-linejoin='round'/>
+<line x1='107.53' y1='98.00' x2='128.47' y2='98.00' stroke='#a33' stroke-width='0.13' stroke-dasharray="6 1 1 1" stroke-linecap='butt'/>
+<line x1='114.23' y1='79.55' x2='107.83' y2='79.55' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='114.23' y1='116.45' x2='107.83' y2='116.45' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='109.03' y1='79.55' x2='109.03' y2='116.45' stroke='#111' stroke-width='0.13' stroke-linecap='butt'/>
+<polygon points='109.03,79.55 109.36,81.55 108.70,81.55' fill='#111'/>
+<polygon points='109.03,116.45 108.70,114.45 109.36,114.45' fill='#111'/>
+<rect x='107.53' y='93.78' width='3' height='8.45' fill='#fff'/>
+<text x='109.93' y='98.00' font-size='2.5' text-anchor='middle' font-weight='400' fill='#111' transform="rotate(-90 109.93 98.00)">⌀12.3</text>
+<line x1='121.50' y1='78.89' x2='128.17' y2='78.89' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='121.50' y1='117.11' x2='128.17' y2='117.11' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='126.97' y1='78.89' x2='126.97' y2='117.11' stroke='#111' stroke-width='0.13' stroke-linecap='butt'/>
+<polygon points='126.97,78.89 127.30,80.89 126.64,80.89' fill='#111'/>
+<polygon points='126.97,117.11 126.64,115.11 127.30,115.11' fill='#111'/>
+<rect x='125.47' y='93.05' width='3' height='9.90' fill='#fff'/>
+<text x='127.87' y='98.00' font-size='2.5' text-anchor='middle' font-weight='400' fill='#111' transform="rotate(-90 127.87 98.00)">⌀12.74</text>
+<line x1='121.77' y1='34.91' x2='134.37' y2='34.91' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='121.77' y1='161.09' x2='134.37' y2='161.09' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='133.17' y1='34.91' x2='133.17' y2='161.09' stroke='#111' stroke-width='0.13' stroke-linecap='butt'/>
+<polygon points='133.17,34.91 133.50,36.91 132.84,36.91' fill='#111'/>
+<polygon points='133.17,161.09 132.84,159.09 133.50,159.09' fill='#111'/>
+<rect x='131.67' y='93.05' width='3' height='9.90' fill='#fff'/>
+<text x='134.07' y='98.00' font-size='2.5' text-anchor='middle' font-weight='400' fill='#111' transform="rotate(-90 134.07 98.00)">⌀42.06</text>
+<line x1='115.03' y1='161.90' x2='115.03' y2='166.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='115.03' y1='166.10' x2='105.60' y2='170.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='105.60' y1='170.10' x2='105.60' y2='172.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<text x='106.50' y='173.10' font-size='2.4' text-anchor='end' font-weight='400' fill='#111' transform="rotate(-90 106.50 173.10)">0</text>
+<line x1='116.08' y1='161.90' x2='116.08' y2='166.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='116.08' y1='166.10' x2='108.70' y2='170.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='108.70' y1='170.10' x2='108.70' y2='172.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<text x='109.60' y='173.10' font-size='2.4' text-anchor='end' font-weight='400' fill='#111' transform="rotate(-90 109.60 173.10)">0.35</text>
+<line x1='116.98' y1='161.90' x2='116.98' y2='166.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='116.98' y1='166.10' x2='111.80' y2='170.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='111.80' y1='170.10' x2='111.80' y2='172.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<text x='112.70' y='173.10' font-size='2.4' text-anchor='end' font-weight='400' fill='#111' transform="rotate(-90 112.70 173.10)">0.65</text>
+<line x1='117.94' y1='161.90' x2='117.94' y2='166.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='117.94' y1='166.10' x2='114.90' y2='170.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='114.90' y1='170.10' x2='114.90' y2='172.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<text x='115.80' y='173.10' font-size='2.4' text-anchor='end' font-weight='400' fill='#111' transform="rotate(-90 115.80 173.10)">0.97</text>
+<line x1='118.69' y1='161.90' x2='118.69' y2='166.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='118.69' y1='166.10' x2='118.00' y2='170.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='118.00' y1='170.10' x2='118.00' y2='172.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<text x='118.90' y='173.10' font-size='2.4' text-anchor='end' font-weight='400' fill='#111' transform="rotate(-90 118.90 173.10)">1.22</text>
+<line x1='118.84' y1='161.90' x2='118.84' y2='166.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='118.84' y1='166.10' x2='121.10' y2='170.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='121.10' y1='170.10' x2='121.10' y2='172.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<text x='122.00' y='173.10' font-size='2.4' text-anchor='end' font-weight='400' fill='#111' transform="rotate(-90 122.00 173.10)">1.27</text>
+<line x1='119.80' y1='161.90' x2='119.80' y2='166.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='119.80' y1='166.10' x2='124.20' y2='170.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='124.20' y1='170.10' x2='124.20' y2='172.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<text x='125.10' y='173.10' font-size='2.4' text-anchor='end' font-weight='400' fill='#111' transform="rotate(-90 125.10 173.10)">1.59</text>
+<line x1='120.70' y1='161.90' x2='120.70' y2='166.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='120.70' y1='166.10' x2='127.30' y2='170.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='127.30' y1='170.10' x2='127.30' y2='172.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<text x='128.20' y='173.10' font-size='2.4' text-anchor='end' font-weight='400' fill='#111' transform="rotate(-90 128.20 173.10)">1.89</text>
+<line x1='120.97' y1='161.90' x2='120.97' y2='166.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='120.97' y1='166.10' x2='130.40' y2='170.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='130.40' y1='170.10' x2='130.40' y2='172.10' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<text x='131.30' y='173.10' font-size='2.4' text-anchor='end' font-weight='400' fill='#111' transform="rotate(-90 131.30 173.10)">1.98</text>
+<path d='M232.91 99.26L232.91 96.63L232.92 96.53L233.03 93.90L233.04 93.80L233.27 91.18L233.28 91.07L233.62 88.47L233.64 88.36L234.09 85.77L234.12 85.67L234.68 83.10L234.71 83.00L235.38 80.46L235.42 80.36L236.20 77.85L236.24 77.75L237.13 75.28L238.13 72.85L238.17 72.75L238.21 72.66L239.32 70.27L239.37 70.18L240.57 67.84L240.62 67.75L241.93 65.47L243.34 63.24L243.39 63.16L243.45 63.07L244.95 60.91L246.54 58.82L246.60 58.73L246.67 58.65L248.35 56.63L250.12 54.68L250.19 54.60L250.26 54.53L252.11 52.66L252.19 52.59L254.12 50.80L256.12 49.10L256.20 49.03L256.28 48.97L258.36 47.35L260.50 45.83L260.59 45.77L260.67 45.71L262.88 44.29L265.15 42.95L265.24 42.90L265.33 42.85L267.66 41.62L270.03 40.49L270.13 40.45L270.22 40.41L272.64 39.38L275.11 38.46L275.20 38.42L275.30 38.39L277.80 37.58L277.90 37.55L280.44 36.85L280.54 36.82L283.10 36.23L283.21 36.21L285.79 35.73L285.89 35.71L288.50 35.35L288.60 35.34L291.22 35.08L291.32 35.07L293.95 34.93L294.05 34.93L296.68 34.90L296.79 34.90L299.42 34.99L299.52 35.00L302.14 35.20L302.25 35.21L304.86 35.52L307.45 35.95L307.56 35.97L307.66 35.99L310.23 36.52L310.33 36.55L312.88 37.20L315.40 37.96L315.50 37.99L315.60 38.02L318.08 38.89L318.18 38.93L320.62 39.90L320.72 39.94L323.11 41.02L323.21 41.07L325.56 42.25L325.65 42.30L327.94 43.58L328.03 43.64L330.27 45.02L330.36 45.07L332.54 46.55L332.62 46.61L334.73 48.18L336.77 49.84L336.85 49.91L336.93 49.97L338.90 51.72L338.97 51.79L340.86 53.62L340.93 53.70L342.74 55.61L342.81 55.69L344.53 57.67L344.60 57.75L346.24 59.81L346.30 59.90L347.84 62.02L349.29 64.22L349.35 64.30L349.41 64.39L350.76 66.65L350.81 66.74L352.07 69.05L352.11 69.14L353.27 71.50L353.31 71.60L354.36 74.01L354.40 74.11L355.35 76.56L356.19 79.05L356.22 79.15L356.25 79.25L356.98 81.78L357.01 81.88L357.63 84.43L357.65 84.54L358.16 87.12L358.17 87.22L358.57 89.82L358.58 89.92L358.87 92.54L358.87 92.64L359.04 95.27L359.05 95.37L359.10 98.00L359.10 98.10L359.04 100.73L359.04 100.84L358.87 103.46L358.58 106.08L358.57 106.18L358.17 108.78L358.16 108.88L358.14 108.98L357.63 111.57L357.60 111.67L356.98 114.22L356.95 114.32L356.22 116.85L356.19 116.95L355.35 119.44L354.40 121.89L354.36 121.99L353.31 124.40L353.27 124.50L352.11 126.86L352.07 126.95L350.81 129.26L350.76 129.35L349.41 131.61L349.35 131.70L349.29 131.78L347.84 133.98L347.78 134.06L346.24 136.19L344.60 138.25L344.53 138.33L344.47 138.41L342.74 140.39L340.93 142.30L340.86 142.38L338.97 144.21L338.90 144.28L338.82 144.35L336.85 146.09L334.81 147.75L334.73 147.82L334.65 147.88L332.54 149.45L332.45 149.51L330.27 150.98L330.18 151.04L327.94 152.42L327.85 152.47L325.56 153.75L323.21 154.93L323.11 154.98L323.02 155.02L320.62 156.10L320.52 156.14L318.08 157.11L317.98 157.15L315.50 158.01L312.98 158.77L312.88 158.80L310.33 159.45L310.23 159.48L310.13 159.50L307.56 160.03L304.96 160.46L304.86 160.48L304.75 160.49L302.14 160.80L302.04 160.81L299.42 161.01L296.79 161.10L296.68 161.10L296.58 161.10L293.95 161.07L293.85 161.06L291.22 160.92L291.12 160.91L288.50 160.65L288.40 160.64L285.79 160.27L283.21 159.79L283.10 159.77L283.00 159.75L280.44 159.15L280.34 159.13L277.80 158.42L277.71 158.39L275.20 157.58L272.74 156.66L272.64 156.62L272.55 156.58L270.13 155.55L270.03 155.51L267.66 154.38L267.57 154.33L265.24 153.10L262.97 151.77L262.88 151.71L262.80 151.66L260.59 150.23L260.50 150.17L258.36 148.65L258.28 148.58L256.20 146.97L254.20 145.26L254.12 145.20L254.04 145.13L252.11 143.34L250.26 141.47L250.19 141.40L248.42 139.45L248.35 139.37L246.67 137.35L246.60 137.27L246.54 137.18L244.95 135.09L243.45 132.93L243.39 132.84L243.34 132.76L241.93 130.53L241.88 130.44L240.57 128.16L240.52 128.07L239.32 125.73L239.27 125.64L238.17 123.25L238.13 123.15L237.13 120.72L237.09 120.62L236.20 118.15L236.17 118.05L235.38 115.54L235.36 115.44L234.68 112.90L234.66 112.80L234.09 110.23L234.08 110.12L233.62 107.53L233.61 107.43L233.27 104.82L233.26 104.72L233.03 102.10L233.03 102.00L232.91 99.37L232.91 99.26' fill='none' stroke='#111' stroke-width='0.25'/>
+<path d='M277.56 98.55L277.58 98.90L277.62 99.65L277.67 100.00L277.76 100.75L277.89 101.49L277.95 101.84L278.04 102.18L278.21 102.91L278.32 103.25L278.54 103.96L278.66 104.29L278.93 105.00L279.07 105.32L279.38 106.01L279.72 106.67L279.89 106.98L280.07 107.29L280.45 107.93L280.65 108.22L281.07 108.84L281.29 109.12L281.75 109.72L281.98 109.98L282.48 110.55L282.72 110.80L283.25 111.34L283.51 111.57L284.07 112.07L284.35 112.29L284.93 112.76L285.55 113.19L285.84 113.40L286.14 113.58L286.77 113.98L287.09 114.15L287.75 114.50L288.07 114.65L288.75 114.97L289.08 115.09L289.78 115.37L290.49 115.60L290.83 115.71L291.17 115.80L291.89 115.99L292.63 116.13L292.98 116.20L293.33 116.25L294.07 116.35L294.42 116.38L295.17 116.43L295.92 116.44L296.28 116.45L296.63 116.43L297.38 116.40L297.73 116.36L298.48 116.28L298.82 116.23L299.57 116.10L299.91 116.02L300.64 115.86L300.98 115.76L301.70 115.55L302.03 115.43L302.74 115.17L303.07 115.04L303.76 114.74L304.43 114.41L304.74 114.25L305.05 114.07L305.70 113.70L306.33 113.28L306.62 113.09L307.22 112.64L307.50 112.42L307.77 112.20L308.35 111.71L308.89 111.19L309.14 110.95L309.38 110.69L309.89 110.14L310.12 109.87L310.60 109.29L311.04 108.68L311.24 108.39L311.43 108.10L311.84 107.46L312.01 107.15L312.38 106.50L312.70 105.82L312.85 105.50L312.99 105.18L313.27 104.48L313.39 104.15L313.63 103.44L313.83 102.71L313.92 102.37L314.08 101.64L314.15 101.29L314.21 100.95L314.32 100.20L314.35 99.85L314.42 99.10L314.44 98.35L314.45 98.00L314.43 97.25L314.42 96.90L314.35 96.15L314.32 95.80L314.21 95.05L314.15 94.71L314.00 93.97L313.92 93.63L313.72 92.90L313.63 92.56L313.39 91.85L313.27 91.52L312.99 90.82L312.85 90.50L312.53 89.82L312.38 89.50L312.01 88.85L311.84 88.54L311.43 87.90L311.24 87.61L310.80 87.00L310.60 86.71L310.12 86.13L309.89 85.86L309.38 85.31L309.14 85.05L308.60 84.53L308.35 84.29L307.77 83.80L307.50 83.58L306.90 83.12L306.62 82.91L305.99 82.50L305.70 82.30L305.39 82.13L304.74 81.75L304.07 81.42L303.76 81.26L303.43 81.12L302.74 80.83L302.03 80.57L301.70 80.45L301.36 80.35L300.64 80.14L300.30 80.06L299.57 79.90L299.22 79.84L298.48 79.72L298.13 79.68L297.38 79.60L297.03 79.59L296.28 79.55L295.92 79.56L295.17 79.57L294.42 79.62L294.07 79.65L293.72 79.70L292.98 79.80L292.63 79.87L291.89 80.01L291.55 80.10L290.83 80.29L290.49 80.40L289.78 80.63L289.45 80.76L288.75 81.03L288.43 81.18L287.75 81.50L287.44 81.67L286.77 82.02L286.47 82.21L285.84 82.60L285.22 83.03L284.93 83.24L284.66 83.46L284.07 83.93L283.81 84.16L283.25 84.66L283.00 84.92L282.48 85.45L282.24 85.72L281.75 86.28L281.53 86.56L281.07 87.16L280.87 87.45L280.45 88.07L280.27 88.37L279.89 89.02L279.72 89.33L279.38 89.99L279.23 90.32L278.93 91.00L278.80 91.33L278.54 92.04L278.32 92.75L278.21 93.09L278.04 93.82L277.95 94.16L277.89 94.51L277.76 95.25L277.71 95.60L277.62 96.35L277.60 96.70L277.56 97.45L277.56 97.80L277.56 98.55' fill='none' stroke='#111' stroke-width='0.25'/>
+<line x1='225.40' y1='98.00' x2='366.60' y2='98.00' stroke='#a33' stroke-width='0.13' stroke-dasharray="6 1 1 1" stroke-linecap='butt'/>
+<line x1='296.00' y1='168.60' x2='296.00' y2='27.40' stroke='#a33' stroke-width='0.13' stroke-dasharray="6 1 1 1" stroke-linecap='butt'/>
+<text x='118.00' y='28.90' font-size='2.3' text-anchor='middle' font-weight='400' fill='#555'>Section, upper and lower half at different angles</text>
+<text x='296.00' y='28.90' font-size='2.3' text-anchor='middle' font-weight='400' fill='#555'>Seen from the output side</text>
+<line x1='12.00' y1='219.00' x2='232.00' y2='219.00' stroke='#111' stroke-width='0.3' stroke-linecap='butt'/>
+<text x='12.00' y='217.00' font-size='2.8' text-anchor='start' font-weight='600' fill='#111'>Fits (limits from ISO 286-1)</text>
+<text x='12.00' y='223.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#555'>size</text>
+<text x='28.00' y='223.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#555'>class</text>
+<text x='39.00' y='223.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#555'>limits, um</text>
+<text x='60.00' y='223.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#555'>where</text>
+<text x='142.00' y='223.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#555'>why</text>
+<text x='12.00' y='226.90' font-size='2.4' text-anchor='start' font-weight='600' fill='#111'>⌀12.3</text>
+<text x='28.00' y='226.90' font-size='2.4' text-anchor='start' font-weight='600' fill='#111'>H8</text>
+<text x='39.00' y='226.90' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>+27 / +0</text>
+<text x='60.00' y='226.90' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>running bore over the rotor sleeve, gap 0.15 at the side</text>
+<text x='142.00' y='226.90' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>three grooves throw the grease back</text>
+<text x='12.00' y='262.00' font-size='2.8' text-anchor='start' font-weight='600' fill='#111'>Why it is this thick</text>
+<text x='12.00' y='266.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>Plastic, because it is also the thrust face behind stage one.</text>
+<text x='12.00' y='285.00' font-size='2.3' text-anchor='start' font-weight='400' fill='#444'>General tolerance ISO 2768-f. Edges broken 0.2 unless drawn. Turned faces Ra 1.6, seats Ra 0.8. Positions from the seat named first.</text>
+<rect x='8' y='8' width='404' height='281' fill='none' stroke='#111' stroke-width='0.5'/>
+<rect x='240' y='231' width='172' height='58' fill='#fff' stroke='#111' stroke-width='0.35'/>
+<text x='243.00' y='238.00' font-size='5' text-anchor='start' font-weight='600' fill='#111'>Grease shield</text>
+<text x='243.00' y='242.60' font-size='2.5' text-anchor='start' font-weight='400' fill='#444'>1 per machine, 1.34 g each (computed: volume x density)</text>
+<line x1='240.00' y1='245.00' x2='412.00' y2='245.00' stroke='#111' stroke-width='0.18' stroke-linecap='butt'/>
+<text x='243.00' y='249.00' font-size='2.3' text-anchor='start' font-weight='400' fill='#555'>Material</text>
+<text x='265.00' y='249.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>PEEK 450G</text>
+<text x='243.00' y='252.50' font-size='2.3' text-anchor='start' font-weight='400' fill='#555'>Made by</text>
+<text x='265.00' y='252.50' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>turned or moulded</text>
+<text x='243.00' y='256.00' font-size='2.3' text-anchor='start' font-weight='400' fill='#555'>Located by</text>
+<text x='265.00' y='256.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>counterbore in ring 1</text>
+<text x='243.00' y='259.50' font-size='2.3' text-anchor='start' font-weight='400' fill='#555'>Held by</text>
+<text x='265.00' y='259.50' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>snap and Loctite 401</text>
+<line x1='240.00' y1='281.60' x2='412.00' y2='281.60' stroke='#111' stroke-width='0.18' stroke-linecap='butt'/>
+<text x='243.00' y='286.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>Sheet 10 of 28</text>
+<text x='274.00' y='286.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>Scale 3:1</text>
+<text x='300.00' y='286.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>the knee, version 7</text>
+<text x='409.00' y='286.00' font-size='2.4' text-anchor='end' font-weight='400' fill='#111'>mm. Computed drawing: nothing here has been made yet</text></svg>

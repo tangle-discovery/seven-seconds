@@ -1,0 +1,206 @@
+{
+ "_about": "Frozen result of too_short.py on design version 1 (layout one, 14 turns in series, 18 mm stack), commit c7de829. Straight-line inductance. Kept because the row tells what the first drawing did.",
+ "winding_ohm": 0.1738,
+ "strongest_drag_Nm": 60,
+ "at_knee_speed_rad_s": {
+  "0 x winding resistance added": 1.8,
+  "1 x winding resistance added": 3.6,
+  "2 x winding resistance added": 5.4,
+  "3 x winding resistance added": 7.1,
+  "4 x winding resistance added": 8.9,
+  "5 x winding resistance added": 10.7,
+  "7 x winding resistance added": 14.3,
+  "10 x winding resistance added": 19.6
+ },
+ "drag_at_8_rad_s_Nm": {
+  "0": 25.5,
+  "1": 44.7,
+  "2": 55.6,
+  "3": 59.7,
+  "4": 59.8,
+  "5": 57.7,
+  "7": 51.3,
+  "10": 42.1
+ },
+ "resistor_always_in": {
+  "already folding at 8 rad/s, two legs": {
+   "0": {
+    "seconds": 0.13,
+    "body_speed_at_the_end_m_s": 1.87,
+    "heat_in_winding_J": 25,
+    "heat_in_resistor_J": 0
+   },
+   "1": {
+    "seconds": 0.16,
+    "body_speed_at_the_end_m_s": 1.16,
+    "heat_in_winding_J": 24,
+    "heat_in_resistor_J": 24
+   },
+   "2": {
+    "seconds": 0.18,
+    "body_speed_at_the_end_m_s": 1.02,
+    "heat_in_winding_J": 17,
+    "heat_in_resistor_J": 34
+   },
+   "3": {
+    "seconds": 0.18,
+    "body_speed_at_the_end_m_s": 1.12,
+    "heat_in_winding_J": 12,
+    "heat_in_resistor_J": 36
+   },
+   "4": {
+    "seconds": 0.17,
+    "body_speed_at_the_end_m_s": 1.24,
+    "heat_in_winding_J": 9,
+    "heat_in_resistor_J": 36
+   },
+   "5": {
+    "seconds": 0.16,
+    "body_speed_at_the_end_m_s": 1.35,
+    "heat_in_winding_J": 7,
+    "heat_in_resistor_J": 35
+   },
+   "7": {
+    "seconds": 0.15,
+    "body_speed_at_the_end_m_s": 1.53,
+    "heat_in_winding_J": 5,
+    "heat_in_resistor_J": 33
+   },
+   "10": {
+    "seconds": 0.14,
+    "body_speed_at_the_end_m_s": 1.72,
+    "heat_in_winding_J": 3,
+    "heat_in_resistor_J": 28
+   }
+  },
+  "standing, two legs": {
+   "0": {
+    "seconds": 3.19,
+    "body_speed_at_the_end_m_s": 0.33,
+    "heat_in_winding_J": 56,
+    "heat_in_resistor_J": 0
+   },
+   "1": {
+    "seconds": 1.65,
+    "body_speed_at_the_end_m_s": 0.57,
+    "heat_in_winding_J": 27,
+    "heat_in_resistor_J": 27
+   },
+   "2": {
+    "seconds": 1.15,
+    "body_speed_at_the_end_m_s": 0.76,
+    "heat_in_winding_J": 17,
+    "heat_in_resistor_J": 34
+   },
+   "3": {
+    "seconds": 0.91,
+    "body_speed_at_the_end_m_s": 0.91,
+    "heat_in_winding_J": 12,
+    "heat_in_resistor_J": 37
+   },
+   "4": {
+    "seconds": 0.76,
+    "body_speed_at_the_end_m_s": 1.03,
+    "heat_in_winding_J": 9,
+    "heat_in_resistor_J": 37
+   },
+   "5": {
+    "seconds": 0.67,
+    "body_speed_at_the_end_m_s": 1.13,
+    "heat_in_winding_J": 7,
+    "heat_in_resistor_J": 37
+   },
+   "7": {
+    "seconds": 0.55,
+    "body_speed_at_the_end_m_s": 1.3,
+    "heat_in_winding_J": 5,
+    "heat_in_resistor_J": 35
+   },
+   "10": {
+    "seconds": 0.46,
+    "body_speed_at_the_end_m_s": 1.48,
+    "heat_in_winding_J": 3,
+    "heat_in_resistor_J": 32
+   }
+  },
+  "standing, one leg": {
+   "0": {
+    "seconds": 1.22,
+    "body_speed_at_the_end_m_s": 1.39,
+    "heat_in_winding_J": 75,
+    "heat_in_resistor_J": 0
+   },
+   "1": {
+    "seconds": 0.77,
+    "body_speed_at_the_end_m_s": 1.28,
+    "heat_in_winding_J": 41,
+    "heat_in_resistor_J": 41
+   },
+   "2": {
+    "seconds": 0.6,
+    "body_speed_at_the_end_m_s": 1.36,
+    "heat_in_winding_J": 26,
+    "heat_in_resistor_J": 51
+   },
+   "3": {
+    "seconds": 0.51,
+    "body_speed_at_the_end_m_s": 1.45,
+    "heat_in_winding_J": 18,
+    "heat_in_resistor_J": 54
+   },
+   "4": {
+    "seconds": 0.46,
+    "body_speed_at_the_end_m_s": 1.53,
+    "heat_in_winding_J": 13,
+    "heat_in_resistor_J": 53
+   },
+   "5": {
+    "seconds": 0.42,
+    "body_speed_at_the_end_m_s": 1.6,
+    "heat_in_winding_J": 10,
+    "heat_in_resistor_J": 52
+   },
+   "7": {
+    "seconds": 0.38,
+    "body_speed_at_the_end_m_s": 1.72,
+    "heat_in_winding_J": 7,
+    "heat_in_resistor_J": 47
+   },
+   "10": {
+    "seconds": 0.34,
+    "body_speed_at_the_end_m_s": 1.84,
+    "heat_in_winding_J": 4,
+    "heat_in_resistor_J": 41
+   }
+  }
+ },
+ "resistor_first_then_bare_join": {
+  "added_over_winding": 2,
+  "added_ohm": 0.348,
+  "taken_out_below_rad_s": 3.1,
+  "cases": {
+   "already folding at 8 rad/s, two legs": {
+    "seconds": 0.18,
+    "body_speed_at_the_end_m_s": 1.02,
+    "heat_in_winding_J": 17,
+    "heat_in_resistor_J": 34
+   },
+   "standing, two legs": {
+    "seconds": 3.19,
+    "body_speed_at_the_end_m_s": 0.33,
+    "heat_in_winding_J": 56,
+    "heat_in_resistor_J": 0
+   },
+   "standing, one leg": {
+    "seconds": 1.23,
+    "body_speed_at_the_end_m_s": 1.28,
+    "heat_in_winding_J": 62,
+    "heat_in_resistor_J": 19
+   }
+  }
+ },
+ "wires_open_same_fall": {
+  "body_speed_at_the_end_m_s": 2.44
+ },
+ "kind": "computed; motor constants from knee/em.py, friction and gear loss left out, the first swing of the current left out, the resistor not chosen as a part"
+}

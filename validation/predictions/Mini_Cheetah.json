@@ -1,0 +1,120 @@
+{
+ "group": "T-Motor",
+ "results": {
+  "kM": {
+   "predicted": 0.247474068831243,
+   "low": 0.20259506737372066,
+   "high": 0.2771571806245779,
+   "target": 0.18456115656556912,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "kT": {
+   "predicted": 0.0815,
+   "low": 0.08149999999999998,
+   "high": 0.0815,
+   "target": 0.0815,
+   "target_kind": "measured",
+   "spent": true
+  },
+  "R_LL": {
+   "predicted": 0.1445199523550871,
+   "low": 0.11524327132615153,
+   "high": 0.21590181031746775,
+   "target": 0.26,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "L_LL": {
+   "predicted": 0.00011805987333203439,
+   "low": 0.00010350121349058411,
+   "high": 0.0001406538657349634,
+   "target": 6e-05,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "T_at_Ipk": {
+   "predicted": 2.716336767603166,
+   "low": 2.4624197906806584,
+   "high": 2.9632613179348755,
+   "target": 2.74,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "J_kgcm2": {
+   "predicted": 0.6191889166513828,
+   "low": 0.5530308959479178,
+   "high": 0.6614984396511641,
+   "target": 0.64,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "mass_g": {
+   "predicted": 172.41106862955303,
+   "low": 161.8190938164371,
+   "high": 181.14788194677016,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "Tcont": {
+   "predicted": 1.4902190960159971,
+   "low": 1.2761533739254833,
+   "high": 1.6373371202081501,
+   "target": 1.15,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "cogging_pp": {
+   "predicted": 0.02157531180530486,
+   "low": 0.0,
+   "high": 0.0,
+   "target": 0.09,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "sat_ratio": {
+   "predicted": 0.8332321373015847,
+   "low": 0.7553434940738217,
+   "high": 0.9089758643972012,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "turns_eff": {
+   "predicted": 14.734923305310378,
+   "low": 13.308440312182116,
+   "high": 17.21828287664812,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "B_tooth": {
+   "predicted": 1.366819168170701,
+   "low": 1.1012269440567128,
+   "high": 1.4977691785048743,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "copper_g": {
+   "predicted": 59.77496910826906,
+   "low": 49.11499175478797,
+   "high": 70.2933884206161,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "magnet_g": {
+   "predicted": 21.139633128932918,
+   "low": 17.70043922462873,
+   "high": 25.72720143611801,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  }
+ },
+ "note": "cross-section borrowed from GL80: a weak test. Cogging measured at the rotor is dominated by build errors (1 and 12 per electrical turn), which a perfect cross-section cannot show",
+ "thermal_error": null,
+ "seconds": 12.9
+}

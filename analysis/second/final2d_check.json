@@ -1,0 +1,24 @@
+{
+ "_what": "analysis/second/check_final.py",
+ "kind": "computed",
+ "design": "the knee",
+ "rows": [
+  {
+   "ampere_turns": 294.4,
+   "phase_A": 42.05,
+   "ours_2d_Nm": 3.099,
+   "second_2d_Nm": 2.926,
+   "gap_pct": 5.91
+  },
+  {
+   "ampere_turns": 588.7,
+   "phase_A": 84.1,
+   "ours_2d_Nm": 5.895,
+   "second_2d_Nm": 5.624,
+   "gap_pct": 4.83
+  }
+ ],
+ "motor_torque_needed_Nm": 5.71,
+ "dofs": 13984,
+ "seconds": 85
+}

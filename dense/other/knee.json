@@ -1,0 +1,129 @@
+{
+ "version": 1,
+ "name": "elbow",
+ "_kind": "computed: remix.py picked it from the search for the numbers in spec.json",
+ "motor": {
+  "type": "in",
+  "slots": 36,
+  "poles": 40,
+  "stator_od_mm": 67.559,
+  "stator_id_mm": 53.121,
+  "rotor_od_mm": 52.439,
+  "rotor_id_mm": 43.776,
+  "gap_mm": 0.341,
+  "magnet_t_mm": 2.931,
+  "magnet_arc": 0.963,
+  "magnet_shape": "parallel",
+  "magnet_grade": "N48SH",
+  "tooth_w_mm": 1.881,
+  "yoke_t_mm": 1.076,
+  "back_iron_mm": 1.4,
+  "slot_open_mm": 1.794,
+  "tip_h_mm": 0.595,
+  "tip_taper_mm": 0.682,
+  "lam": "M235-35A",
+  "lam_t_mm": 0.35,
+  "end_sat_mm": 1.4437499999999999,
+  "stack_mm": 12.89,
+  "magnet_len_mm": 13.89,
+  "fill": 0.45,
+  "turns": 13,
+  "parallel": 2,
+  "slot_liner_mm": 0.25,
+  "strands": 2,
+  "strand_mm": 0.427,
+  "connection": "star",
+  "yoke_joint_mm": 0.02
+ },
+ "gear": {
+  "kind": "planetary2",
+  "ratio": 24.42105263157895,
+  "material": "18CrNiMo7-6",
+  "sun_bore_mm": 6.5,
+  "stage1": {
+   "m_mm": 0.5,
+   "z_sun": 19,
+   "z_planet": 24,
+   "z_ring": 68,
+   "planets": 3,
+   "face_mm": 4.0,
+   "x_sun": 0.333,
+   "x_planet": 0.208,
+   "x_ring": 0.208,
+   "centre_mm": 11.0,
+   "od_mm": 38.257859086295475
+  },
+  "stage2": {
+   "m_mm": 0.5,
+   "z_sun": 24,
+   "z_planet": 40,
+   "z_ring": 104,
+   "planets": 4,
+   "face_mm": 7.0,
+   "x_sun": 0.12,
+   "x_planet": -0.12,
+   "x_ring": -0.12,
+   "centre_mm": 16.0,
+   "od_mm": 56.63
+  }
+ },
+ "mech": {
+  "output_bearing": {
+   "id": "RAU4005",
+   "d_mm": 40.0,
+   "D_mm": 51.0,
+   "B_mm": 5.0,
+   "pitch_mm": 44.7,
+   "shoulder_shaft_mm": 42.5,
+   "shoulder_housing_mm": 47.0,
+   "safety_flat_landing": 1.17,
+   "safety_sideways": 0.68
+  },
+  "rotor_bearing": {
+   "id": "6700ZZ",
+   "d_mm": 10.0,
+   "D_mm": 15.0,
+   "B_mm": 4.0
+  },
+  "wall_barrel_mm": 1.221,
+  "wall_min_mm": 0.8,
+  "wire_tube_id_mm": 5.0,
+  "wire_tube_wall_mm": 0.5,
+  "board_t_mm": 1.2,
+  "bus_plug": {
+   "id": "XT30PW22",
+   "long_mm": 12.5,
+   "wide_mm": 15.5,
+   "high_mm": 5.0,
+   "count": 2
+  },
+  "thigh_screws": {
+   "size": "M2.5",
+   "count": 8
+  },
+  "thigh_dowels": {
+   "d_mm": 3.0,
+   "count": 4
+  },
+  "joint_screws": {
+   "size": "M2",
+   "count": 8
+  },
+  "cover_screws": {
+   "size": "M2",
+   "count": 6
+  },
+  "keeper_screws": {
+   "size": "M2",
+   "count": 10
+  },
+  "shank_screws": {
+   "size": "M4",
+   "count": 8
+  },
+  "shank_dowels": {
+   "d_mm": 3.0,
+   "count": 4
+  }
+ }
+}

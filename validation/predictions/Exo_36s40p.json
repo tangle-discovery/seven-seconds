@@ -1,0 +1,96 @@
+{
+ "group": "University",
+ "results": {
+  "kM": {
+   "predicted": 0.17523746995885445,
+   "low": 0.1565709290559169,
+   "high": 0.19365109844522851,
+   "target": 0.15869871328861682,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "kT": {
+   "predicted": 0.11199544622191583,
+   "low": 0.10485889544301315,
+   "high": 0.1164549376932754,
+   "target": 0.10062049096970241,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "R_LL": {
+   "predicted": 0.5465420074202791,
+   "low": 0.4818926600606879,
+   "high": 0.5964921767402843,
+   "target": 0.536,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "L_LL": {
+   "predicted": 0.00025831368363433624,
+   "low": 0.00022010886663838231,
+   "high": 0.00027047344077705637,
+   "target": 0.000205,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "J_kgcm2": {
+   "predicted": 0.6924503862327553,
+   "low": 0.6867527305410329,
+   "high": 0.7024601317723084,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "mass_g": {
+   "predicted": 120.64834676659476,
+   "low": 117.70935378730533,
+   "high": 124.48075678654045,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "cogging_pp": {
+   "predicted": 0.01589456447117038,
+   "low": 0.0,
+   "high": 0.0,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "turns_eff": {
+   "predicted": 13,
+   "low": 13.0,
+   "high": 13.0,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "B_tooth": {
+   "predicted": 1.7333984930626207,
+   "low": 1.6869531622333582,
+   "high": 1.7216407236113946,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "copper_g": {
+   "predicted": 29.742487779481152,
+   "low": 26.597532083727554,
+   "high": 33.90328594914432,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "magnet_g": {
+   "predicted": 20.96541411195566,
+   "low": 20.156208170004543,
+   "high": 21.449177356594777,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  }
+ },
+ "note": "published copper 27.4 to 28.7 g and magnets 21.2 g are extra checks",
+ "thermal_error": null,
+ "seconds": 49.5
+}

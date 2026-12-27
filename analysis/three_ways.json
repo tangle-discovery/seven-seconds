@@ -1,0 +1,114 @@
+{
+ "_what": "analysis/three_ways.py",
+ "kind": "computed",
+ "rows": [
+  {
+   "name": "motor constant at 20 C, small current",
+   "unit": "N·m/√W",
+   "hand": 0.39711028340744553,
+   "ours": 0.3154,
+   "second": 0.29779296547273315,
+   "second_is": "NGSolve, 2-D, own mesh and steel curve",
+   "hand_gap_pct": 25.9,
+   "second_gap_pct": -5.6,
+   "why": "By hand no iron ever fills: the sum puts 2.74 T in the tooth and 2.00 T in the yoke, more than this sheet carries at any current we use, so the real field is smaller.",
+   "files": "analysis/hand/hand.py, knee/em.py, analysis/second/check_final.py"
+  },
+  {
+   "name": "motor torque at the peak current, plain 2-D",
+   "unit": "N·m",
+   "hand": 8.080547305478031,
+   "ours": 5.895,
+   "second": 5.624,
+   "second_is": "NGSolve, 2-D",
+   "hand_gap_pct": 37.1,
+   "second_gap_pct": -4.6,
+   "why": "By hand the torque keeps rising with the current; the iron does not allow it. The factor between the two is the saturation the codes find (1.26 in copper heat).",
+   "files": "analysis/second/final2d_check.json"
+  },
+  {
+   "name": "copper heat in the G1's walk, copper at 20 C",
+   "unit": "W",
+   "hand": 3.68,
+   "ours": 3.97,
+   "second": null,
+   "second_is": "",
+   "hand_gap_pct": -7.3,
+   "second_gap_pct": null,
+   "why": "",
+   "files": "analysis/thermal/results.json"
+  },
+  {
+   "name": "copper above the room in that walk",
+   "unit": "K",
+   "hand": 14.2,
+   "ours": 15.2,
+   "second": null,
+   "second_is": "FEniCSx slice",
+   "hand_gap_pct": -6.6,
+   "second_gap_pct": null,
+   "why": "",
+   "files": "analysis/thermal/results.json, slice.json"
+  },
+  {
+   "name": "seconds at 140 N·m, dead still",
+   "unit": "s",
+   "hand": 4.08,
+   "ours": 7.84,
+   "second": null,
+   "second_is": "FEniCSx slice, own mesh",
+   "hand_gap_pct": -48.0,
+   "second_gap_pct": null,
+   "why": "The hand sum lets no heat leave the copper. In the network the teeth, the yoke and the housing ring take some of it while the peak lasts.",
+   "files": "analysis/thermal/results.json, slice.json"
+  },
+  {
+   "name": "root stress of the first sun, no load factors",
+   "unit": "MPa",
+   "hand": 627.4022501343665,
+   "ours": 513.9371519734109,
+   "second": 513.0507946091411,
+   "second_is": "NGSolve, own mesher, whole gears",
+   "hand_gap_pct": 22.1,
+   "second_gap_pct": -0.2,
+   "why": "ISO 6336-3 is written for every gear of a kind and takes the cautious side of its notch and lever factors; the drawing's own outline is kinder. gear.py keeps the ISO figure, so the margin we print is the smaller one.",
+   "files": "analysis/gear/tooth_fe.md"
+  },
+  {
+   "name": "root stress of the second sun, no load factors",
+   "unit": "MPa",
+   "hand": 802.0715328227925,
+   "ours": 635.105057610424,
+   "second": 630.8318936933313,
+   "second_is": "NGSolve, own mesher, whole gears",
+   "hand_gap_pct": 26.3,
+   "second_gap_pct": -0.7,
+   "why": "ISO 6336-3 is written for every gear of a kind and takes the cautious side of its notch and lever factors; the drawing's own outline is kinder. gear.py keeps the ISO figure, so the margin we print is the smaller one.",
+   "files": "analysis/gear/tooth_fe.md"
+  },
+  {
+   "name": "housing, 1.5 times the peak torque, mean stress over the ligament at the slot end 0 deg",
+   "unit": "MPa",
+   "hand": 191.09746608519018,
+   "ours": 114.77426749970837,
+   "second": 115.45439348105886,
+   "second_is": "NGSolve, Netgen",
+   "hand_gap_pct": 66.5,
+   "second_gap_pct": 0.6,
+   "why": "",
+   "files": "analysis/structure/housing.json"
+  },
+  {
+   "name": "housing, one foot landing on its edge, mean stress over the ligament at the slot end 180 deg",
+   "unit": "MPa",
+   "hand": 144.2342496623779,
+   "ours": 86.53964404767984,
+   "second": 86.58365932333253,
+   "second_is": "NGSolve, Netgen",
+   "hand_gap_pct": 66.7,
+   "second_gap_pct": 0.1,
+   "why": "",
+   "files": "analysis/structure/housing.json"
+  }
+ ]
+}

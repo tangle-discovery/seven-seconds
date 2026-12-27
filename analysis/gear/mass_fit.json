@@ -1,0 +1,44 @@
+{
+ "before": {
+  "sun1": 1.8,
+  "planets1": 7.2,
+  "ring1": 25.7,
+  "carrier1": 10.8,
+  "sun2": 10.1,
+  "planets2": 35.4,
+  "ring2": 37.7,
+  "carrier2": 36.4,
+  "pins_bearings": 38.1,
+  "grease_retainers": 4.5
+ },
+ "model": {
+  "sun1": 4.82,
+  "planets1": 8.82,
+  "ring1": 26.24,
+  "carrier1": 26.24,
+  "sun2": 10.22,
+  "planets2": 35.44,
+  "ring2": 43.71,
+  "carrier2": 49.35,
+  "pins_bearings": 43.92,
+  "grease_retainers": 4.53
+ },
+ "drawing": {
+  "sun1": 4.2179985920139975,
+  "planets1": 8.513368987376586,
+  "ring1": 25.387954879419336,
+  "carrier1": 26.31538742645602,
+  "sun2": 10.595389136282847,
+  "planets2": 34.458286931403535,
+  "ring2": 42.69563695780469,
+  "carrier2": 46.47571425935317,
+  "pins_bearings": 44.32461401823943,
+  "grease_retainers": 4.2870669891499915
+ },
+ "total": {
+  "before": 207.7,
+  "model": 253.29,
+  "drawing": 247.2714181774996
+ },
+ "kind": "computed"
+}

@@ -1,0 +1,77 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='420mm' height='297mm' viewBox='0 0 420 297' font-family='Inter, DejaVu Sans, Arial, sans-serif'><title>wire_tube</title><defs><pattern id='h' width='1.5' height='1.5' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'><rect width='1.5' height='1.5' fill='#f2f2ef'/><line x1='0' y1='0' x2='0' y2='1.5' stroke='#777' stroke-width='0.18'/></pattern></defs><rect width='420' height='297' fill='#fff'/><path d='M90.74 100.49L90.74 95.51' fill='none' stroke='#111' stroke-width='0.16'/>
+<path d='M144.48 100.49L144.48 95.51' fill='none' stroke='#111' stroke-width='0.16'/>
+<path d='M145.26 100.49L145.26 95.51' fill='none' stroke='#111' stroke-width='0.16'/>
+<path d='M104.41 100.50L145.26 100.50L145.26 101.51L145.26 102.00L145.08 102.00L144.48 102.00L144.48 101.71L144.48 101.00L131.01 101.00L90.74 101.00L90.74 100.86L90.74 100.50ZM131.67 95.50L90.74 95.50L90.74 95.39L90.74 95.00L104.15 95.00L144.48 95.00L144.48 94.29L144.48 94.00L145.08 94.00L145.26 94.00L145.26 94.49L145.26 95.50Z' fill='url(#h)' fill-rule='evenodd' stroke='#111' stroke-width='0.32' stroke-linejoin='round'/>
+<line x1='88.24' y1='98.00' x2='147.76' y2='98.00' stroke='#a33' stroke-width='0.13' stroke-dasharray="6 1 1 1" stroke-linecap='butt'/>
+<line x1='89.94' y1='95.00' x2='83.54' y2='95.00' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='89.94' y1='101.00' x2='83.54' y2='101.00' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='84.74' y1='95.00' x2='84.74' y2='101.00' stroke='#111' stroke-width='0.13' stroke-linecap='butt'/>
+<polygon points='84.74,95.00 85.07,97.00 84.41,97.00' fill='#111'/>
+<polygon points='84.74,101.00 84.41,99.00 85.07,99.00' fill='#111'/>
+<rect x='83.24' y='89.50' width='3' height='4.10' fill='#fff'/>
+<text x='85.64' y='91.55' font-size='2.5' text-anchor='middle' font-weight='400' fill='#111' transform="rotate(-90 85.64 91.55)">⌀6</text>
+<line x1='146.06' y1='95.50' x2='152.46' y2='95.50' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='146.06' y1='100.50' x2='152.46' y2='100.50' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='151.26' y1='95.50' x2='151.26' y2='100.50' stroke='#111' stroke-width='0.13' stroke-linecap='butt'/>
+<rect x='149.76' y='90.00' width='3' height='4.10' fill='#fff'/>
+<text x='152.16' y='92.05' font-size='2.5' text-anchor='middle' font-weight='400' fill='#111' transform="rotate(-90 152.16 92.05)">⌀5</text>
+<line x1='146.06' y1='94.00' x2='158.66' y2='94.00' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='146.06' y1='102.00' x2='158.66' y2='102.00' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='157.46' y1='94.00' x2='157.46' y2='102.00' stroke='#111' stroke-width='0.13' stroke-linecap='butt'/>
+<polygon points='157.46,94.00 157.79,96.00 157.13,96.00' fill='#111'/>
+<polygon points='157.46,102.00 157.13,100.00 157.79,100.00' fill='#111'/>
+<rect x='155.96' y='95.95' width='3' height='4.10' fill='#fff'/>
+<text x='158.36' y='98.00' font-size='2.5' text-anchor='middle' font-weight='400' fill='#111' transform="rotate(-90 158.36 98.00)">⌀8</text>
+<line x1='90.74' y1='102.80' x2='90.74' y2='107.00' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='90.74' y1='107.00' x2='89.58' y2='111.00' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='89.58' y1='111.00' x2='89.58' y2='113.00' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<text x='90.48' y='114.00' font-size='2.4' text-anchor='end' font-weight='400' fill='#111' transform="rotate(-90 90.48 114.00)">0</text>
+<line x1='144.48' y1='102.80' x2='144.48' y2='107.00' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='144.48' y1='107.00' x2='143.32' y2='111.00' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='143.32' y1='111.00' x2='143.32' y2='113.00' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<text x='144.22' y='114.00' font-size='2.4' text-anchor='end' font-weight='400' fill='#111' transform="rotate(-90 144.22 114.00)">53.74</text>
+<line x1='145.26' y1='102.80' x2='145.26' y2='107.00' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='145.26' y1='107.00' x2='146.42' y2='111.00' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<line x1='146.42' y1='111.00' x2='146.42' y2='113.00' stroke='#667' stroke-width='0.09' stroke-linecap='butt'/>
+<text x='147.32' y='114.00' font-size='2.4' text-anchor='end' font-weight='400' fill='#111' transform="rotate(-90 147.32 114.00)">54.52</text>
+<path d='M292.00 98.11L292.00 97.88L292.00 97.87L292.02 97.64L292.02 97.63L292.04 97.40L292.05 97.40L292.09 97.17L292.14 96.95L292.14 96.94L292.15 96.93L292.21 96.71L292.22 96.70L292.30 96.48L292.39 96.27L292.40 96.27L292.40 96.26L292.51 96.05L292.62 95.86L292.63 95.85L292.63 95.84L292.76 95.65L292.77 95.64L292.91 95.46L293.06 95.29L293.07 95.28L293.07 95.28L293.23 95.11L293.24 95.10L293.41 94.95L293.42 94.95L293.60 94.80L293.79 94.67L293.79 94.66L293.80 94.66L294.00 94.54L294.00 94.53L294.21 94.42L294.22 94.42L294.42 94.32L294.43 94.32L294.65 94.24L294.65 94.23L294.87 94.16L294.88 94.16L295.11 94.10L295.33 94.06L295.34 94.05L295.35 94.05L295.58 94.02L295.59 94.02L295.81 94.00L296.05 94.00L296.05 94.00L296.06 94.00L296.29 94.01L296.30 94.01L296.53 94.04L296.76 94.07L296.77 94.07L296.78 94.08L297.00 94.13L297.01 94.13L297.23 94.19L297.24 94.20L297.45 94.27L297.46 94.28L297.67 94.37L297.68 94.37L297.89 94.47L297.90 94.48L298.10 94.59L298.10 94.60L298.30 94.72L298.30 94.73L298.49 94.87L298.66 95.02L298.67 95.02L298.68 95.03L298.84 95.19L298.85 95.19L299.01 95.36L299.01 95.37L299.16 95.55L299.16 95.55L299.30 95.74L299.30 95.75L299.43 95.94L299.43 95.95L299.55 96.15L299.55 96.16L299.65 96.36L299.65 99.52L299.65 99.64L299.65 99.64L299.55 99.85L299.54 99.86L299.43 100.06L299.42 100.07L299.30 100.26L299.29 100.27L299.16 100.45L299.15 100.46L299.01 100.64L299.00 100.65L298.84 100.81L298.84 100.82L298.67 100.98L298.66 100.98L298.49 101.13L298.30 101.27L298.30 101.28L298.29 101.28L298.10 101.41L297.90 101.52L297.89 101.53L297.88 101.53L297.67 101.63L297.67 101.64L297.45 101.73L297.45 101.73L297.23 101.81L297.01 101.87L297.00 101.87L296.99 101.88L296.77 101.93L296.76 101.93L296.53 101.96L296.30 101.99L296.29 101.99L296.28 101.99L296.05 102.00L296.05 102.00L295.81 102.00L295.81 102.00L295.58 101.98L295.57 101.98L295.34 101.95L295.33 101.94L295.11 101.90L295.10 101.90L294.87 101.84L294.87 101.84L294.65 101.76L294.43 101.68L294.42 101.68L294.42 101.67L294.21 101.58L294.20 101.57L294.00 101.46L293.80 101.34L293.79 101.34L293.79 101.33L293.60 101.20L293.59 101.19L293.41 101.05L293.40 101.04L293.23 100.89L293.23 100.88L293.07 100.72L293.06 100.71L292.91 100.54L292.90 100.53L292.76 100.35L292.76 100.34L292.63 100.15L292.62 100.14L292.51 99.95L292.50 99.94L292.40 99.73L292.39 99.73L292.30 99.52L292.30 99.51L292.21 99.29L292.21 99.28L292.14 99.06L292.14 99.05L292.09 98.83L292.09 98.82L292.04 98.60L292.04 98.59L292.02 98.36L292.02 98.35L292.00 98.12L292.00 98.11' fill='none' stroke='#111' stroke-width='0.25'/>
+<path d='M293.50 98.07L293.50 98.07L293.51 98.22L293.51 98.22L293.53 98.37L293.55 98.52L293.55 98.52L293.59 98.67L293.59 98.67L293.59 98.67L293.63 98.81L293.63 98.81L293.69 98.95L293.69 98.95L293.75 99.08L293.75 99.08L293.82 99.22L293.89 99.35L293.89 99.35L293.89 99.35L293.98 99.47L293.98 99.47L294.07 99.59L294.17 99.70L294.17 99.70L294.17 99.70L294.27 99.81L294.38 99.91L294.38 99.91L294.38 99.91L294.50 100.00L294.50 100.00L294.62 100.09L294.62 100.09L294.75 100.17L294.75 100.17L294.88 100.24L295.02 100.30L295.02 100.30L295.02 100.30L295.16 100.35L295.30 100.40L295.30 100.40L295.30 100.40L295.44 100.44L295.44 100.44L295.59 100.47L295.59 100.47L295.74 100.49L295.74 100.49L295.89 100.50L295.89 100.50L296.04 100.50L296.04 100.50L296.19 100.49L296.19 100.49L296.34 100.48L296.34 100.48L296.48 100.45L296.48 100.45L296.63 100.42L296.63 100.42L296.77 100.38L296.77 100.38L296.91 100.33L296.91 100.33L297.05 100.27L297.05 100.27L297.18 100.20L297.18 100.20L297.31 100.13L297.44 100.04L297.44 100.04L297.44 100.04L297.56 99.95L297.56 99.95L297.67 99.86L297.67 99.86L297.78 99.75L297.78 99.75L297.88 99.64L297.88 99.64L297.98 99.53L297.98 99.53L298.07 99.41L298.07 99.41L298.15 99.28L298.15 99.28L298.22 99.15L298.22 99.15L298.28 99.02L298.28 99.02L298.34 98.88L298.34 98.88L298.39 98.74L298.39 98.74L298.43 98.59L298.43 98.59L298.46 98.45L298.46 98.45L298.48 98.30L298.50 98.15L298.50 98.15L298.50 98.15L298.50 98.00L298.50 97.85L298.50 97.85L298.50 97.85L298.48 97.70L298.48 97.70L298.46 97.55L298.46 97.55L298.43 97.41L298.39 97.26L298.39 97.26L298.39 97.26L298.34 97.12L298.28 96.98L298.28 96.98L298.28 96.98L298.22 96.85L298.15 96.72L298.15 96.72L298.15 96.72L298.07 96.59L298.07 96.59L297.98 96.47L297.98 96.47L297.88 96.36L297.78 96.25L297.78 96.25L297.78 96.25L297.67 96.14L297.56 96.05L297.56 96.05L297.44 95.96L297.44 95.96L297.31 95.87L297.31 95.87L297.31 95.87L297.18 95.80L297.18 95.80L297.05 95.73L297.05 95.73L296.91 95.67L296.91 95.67L296.77 95.62L296.77 95.62L296.63 95.58L296.63 95.58L296.48 95.55L296.48 95.55L296.34 95.52L296.19 95.51L296.19 95.51L296.19 95.51L296.04 95.50L296.04 95.50L295.89 95.50L295.74 95.51L295.74 95.51L295.74 95.51L295.59 95.53L295.59 95.53L295.44 95.56L295.44 95.56L295.30 95.60L295.16 95.65L295.16 95.65L295.16 95.65L295.02 95.70L294.88 95.76L294.88 95.76L294.88 95.76L294.75 95.83L294.75 95.83L294.62 95.91L294.50 96.00L294.50 96.00L294.50 96.00L294.38 96.09L294.38 96.09L294.27 96.19L294.27 96.19L294.17 96.30L294.17 96.30L294.07 96.41L294.07 96.41L293.98 96.53L293.98 96.53L293.89 96.65L293.89 96.65L293.82 96.78L293.82 96.78L293.75 96.92L293.75 96.92L293.69 97.05L293.69 97.05L293.63 97.19L293.63 97.19L293.59 97.33L293.59 97.33L293.55 97.48L293.55 97.48L293.53 97.63L293.53 97.63L293.51 97.78L293.51 97.78L293.50 97.93L293.50 97.93L293.50 98.07' fill='none' stroke='#111' stroke-width='0.25'/>
+<line x1='289.50' y1='98.00' x2='302.50' y2='98.00' stroke='#a33' stroke-width='0.13' stroke-dasharray="6 1 1 1" stroke-linecap='butt'/>
+<line x1='296.00' y1='104.50' x2='296.00' y2='91.50' stroke='#a33' stroke-width='0.13' stroke-dasharray="6 1 1 1" stroke-linecap='butt'/>
+<text x='118.00' y='88.00' font-size='2.3' text-anchor='middle' font-weight='400' fill='#555'>Section, upper and lower half at different angles</text>
+<text x='296.00' y='88.00' font-size='2.3' text-anchor='middle' font-weight='400' fill='#555'>Seen from the output side</text>
+<line x1='12.00' y1='219.00' x2='232.00' y2='219.00' stroke='#111' stroke-width='0.3' stroke-linecap='butt'/>
+<text x='12.00' y='217.00' font-size='2.8' text-anchor='start' font-weight='600' fill='#111'>Fits (limits from ISO 286-1)</text>
+<text x='12.00' y='223.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#555'>size</text>
+<text x='28.00' y='223.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#555'>class</text>
+<text x='39.00' y='223.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#555'>limits, um</text>
+<text x='60.00' y='223.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#555'>where</text>
+<text x='142.00' y='223.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#555'>why</text>
+<text x='12.00' y='226.90' font-size='2.4' text-anchor='start' font-weight='600' fill='#111'>⌀6</text>
+<text x='28.00' y='226.90' font-size='2.4' text-anchor='start' font-weight='600' fill='#111'>h8</text>
+<text x='39.00' y='226.90' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>+0 / -18</text>
+<text x='60.00' y='226.90' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>outside, runs in the tube guide</text>
+<text x='142.00' y='226.90' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>turns with the output, so the ankle wires never twist at the gears</text>
+<text x='12.00' y='262.00' font-size='2.8' text-anchor='start' font-weight='600' fill='#111'>Why it is this thick</text>
+<text x='12.00' y='266.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>0.5 mm is the thinnest drawn tube that stays round when pushed in. A flat on the collar stops it from turning.</text>
+<text x='12.00' y='285.00' font-size='2.3' text-anchor='start' font-weight='400' fill='#444'>General tolerance ISO 2768-f. Edges broken 0.2 unless drawn. Turned faces Ra 1.6, seats Ra 0.8. Positions from the seat named first.</text>
+<rect x='8' y='8' width='404' height='281' fill='none' stroke='#111' stroke-width='0.5'/>
+<rect x='240' y='231' width='172' height='58' fill='#fff' stroke='#111' stroke-width='0.35'/>
+<text x='243.00' y='238.00' font-size='5' text-anchor='start' font-weight='600' fill='#111'>Wire tube</text>
+<text x='243.00' y='242.60' font-size='2.5' text-anchor='start' font-weight='400' fill='#444'>1 per machine, 1.32 g each (computed: volume x density)</text>
+<line x1='240.00' y1='245.00' x2='412.00' y2='245.00' stroke='#111' stroke-width='0.18' stroke-linecap='butt'/>
+<text x='243.00' y='249.00' font-size='2.3' text-anchor='start' font-weight='400' fill='#555'>Material</text>
+<text x='265.00' y='249.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>EN AW-6082-T6</text>
+<text x='243.00' y='252.50' font-size='2.3' text-anchor='start' font-weight='400' fill='#555'>Made by</text>
+<text x='265.00' y='252.50' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>drawn tube 6 x 0.5, hard anodised, PTFE lined</text>
+<text x='243.00' y='256.00' font-size='2.3' text-anchor='start' font-weight='400' fill='#555'>Located by</text>
+<text x='265.00' y='256.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>output flange bore, tube guide</text>
+<text x='243.00' y='259.50' font-size='2.3' text-anchor='start' font-weight='400' fill='#555'>Held by</text>
+<text x='265.00' y='259.50' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>collar in the flange, Loctite 222</text>
+<text x='243.00' y='263.00' font-size='2.3' text-anchor='start' font-weight='400' fill='#555'>Tool</text>
+<text x='265.00' y='263.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>from the front, pushed out from the rear</text>
+<line x1='240.00' y1='281.60' x2='412.00' y2='281.60' stroke='#111' stroke-width='0.18' stroke-linecap='butt'/>
+<text x='243.00' y='286.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>Sheet 23 of 28</text>
+<text x='274.00' y='286.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>Scale 1:1</text>
+<text x='300.00' y='286.00' font-size='2.4' text-anchor='start' font-weight='400' fill='#111'>the knee, version 7</text>
+<text x='409.00' y='286.00' font-size='2.4' text-anchor='end' font-weight='400' fill='#111'>mm. Computed drawing: nothing here has been made yet</text></svg>

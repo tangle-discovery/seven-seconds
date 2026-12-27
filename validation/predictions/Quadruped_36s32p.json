@@ -1,0 +1,147 @@
+{
+ "group": "University",
+ "results": {
+  "kM": {
+   "predicted": 0.4754739865231228,
+   "low": 0.43931979554937495,
+   "high": 0.501095340494327,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "kT": {
+   "predicted": 0.1414072229140722,
+   "low": 0.1414072229140722,
+   "high": 0.1414072229140722,
+   "target": 0.1414072229140722,
+   "target_kind": "measured",
+   "spent": true
+  },
+  "R_LL": {
+   "predicted": 0.1178687115613186,
+   "low": 0.1061239916612738,
+   "high": 0.13808599482104922,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "L_LL": {
+   "predicted": 9.801521218292905e-05,
+   "low": 8.538885870880707e-05,
+   "high": 0.00010716982987295949,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "T_at_Ipk": {
+   "predicted": 17.778206604079042,
+   "low": 17.200014333390932,
+   "high": 18.991520826921082,
+   "target": 17.01,
+   "target_kind": "measured",
+   "spent": false
+  },
+  "J_kgcm2": {
+   "predicted": 1.7550031109024424,
+   "low": 1.7267374103735593,
+   "high": 1.8017020472921286,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "mass_g": {
+   "predicted": 436.55771871892864,
+   "low": 421.6174999689333,
+   "high": 453.01739374614493,
+   "target": 367.1,
+   "target_kind": "published",
+   "spent": false
+  },
+  "cogging_pp": {
+   "predicted": 0.012427988866214336,
+   "low": 0.0,
+   "high": 0.0,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "sat_ratio": {
+   "predicted": 0.6634322199442051,
+   "low": 0.641855725180713,
+   "high": 0.7087096636299639,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "turns_eff": {
+   "predicted": 5.565114948570146,
+   "low": 5.351623715124514,
+   "high": 5.861679735654714,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "B_tooth": {
+   "predicted": 1.73633354405467,
+   "low": 1.7021968225092263,
+   "high": 1.7532194433027075,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "copper_g": {
+   "predicted": 92.76588310020011,
+   "low": 78.76959396701741,
+   "high": 103.66867190316488,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "magnet_g": {
+   "predicted": 83.71692382632375,
+   "low": 81.22230703656753,
+   "high": 83.45595659427893,
+   "target": null,
+   "target_kind": "",
+   "spent": false
+  },
+  "TI": {
+   "I_A": [
+    21.213203435596427,
+    42.42640687119285,
+    63.63961030678928,
+    84.8528137423857,
+    107.48023074035522,
+    127.27922061357856,
+    151.32085117392117,
+    171.11984104714452,
+    189.50461735799476
+   ],
+   "outside_Nm": [
+    2.85,
+    5.25,
+    7.71,
+    9.97,
+    11.91,
+    13.59,
+    15.05,
+    16.17,
+    17.01
+   ],
+   "ours_Nm": [
+    2.9697766417333105,
+    5.738395457465467,
+    8.241821228138376,
+    10.577156755012483,
+    12.517982814510175,
+    14.14521661938417,
+    15.626784122885608,
+    16.84689853753385,
+    17.778206604079042
+   ]
+  }
+ },
+ "note": "no resistance printed, so kM cannot be scored; the torque curve to 190 A peak is the test",
+ "thermal_error": null,
+ "seconds": 31.2
+}
