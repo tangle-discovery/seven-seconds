@@ -10,6 +10,8 @@ This is the knee of a walking robot: a motor, two sets of gears, a bearing and t
 
 **Open [`page/index.html`](page/index.html)**: one file, no network. Download it first, GitHub shows only its text. The knee walks in its leg. Cut it, pull it apart in the order it is built, load its shoulders until it gives up, or watch the current, the heat and the force. Behind [`parts.csv`](parts.csv) and [`cad/out/parts/`](cad/out/parts/) lies every part, ready to be measured, changed or argued with.
 
+The page was slow at first: on a quick computer it could get stuck in its mode for slow ones and finish 2 pictures a second. Since 27 December it keeps pace with the screen; [`page/repair_speed.py`](page/repair_speed.py) is that change. No shape and no number moved.
+
 | ![The closed knee standing on its own drawing, with a steel rule in front that shows 80 mm](renders/size.png) | ![A robot's leg standing on a workshop floor: the knee at the top, a white shin with a black push rod beside it, and a flat foot](renders/leg.png) |
 |---|---|
 | Closed, on its own drawing | In its leg. Only the knee is calculated in full. The leg is drawn around it |
